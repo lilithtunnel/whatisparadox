@@ -11,17 +11,16 @@
   var bar = document.createElement('div');
   bar.className = 'deck-bar';
   bar.innerHTML =
-    '<span class="deck-nav"><button type="button" data-prev aria-label="Previous frame">← Before</button>' +
-    '<span class="deck-count" aria-live="polite"></span>' +
-    '<button type="button" data-next aria-label="Next frame">Next →</button></span>' +
-    '<button type="button" data-mode aria-pressed="false">Scroll view</button>';
+    '<button type="button" data-prev aria-label="Previous frame">← Before</button>' +
+    '<button type="button" data-mode aria-pressed="false">Scroll view</button>' +
+    '<button type="button" data-next aria-label="Next frame">Next →</button>' +
+    '<span class="deck-count sr-only" aria-live="polite"></span>';
   deck.insertBefore(bar, frames);
 
   var prev = bar.querySelector('[data-prev]');
   var next = bar.querySelector('[data-next]');
   var count = bar.querySelector('.deck-count');
   var modeBtn = bar.querySelector('[data-mode]');
-  var nav = bar.querySelector('.deck-nav');
 
   function idx() { return Math.max(0, Math.min(n - 1, Math.round(frames.scrollLeft / frames.clientWidth))); }
   function update() {
@@ -37,7 +36,7 @@
   }
   function setSwipe(on) {
     deck.classList.toggle('is-swipe', on);
-    nav.style.visibility = on ? 'visible' : 'hidden';
+    prev.style.visibility = next.style.visibility = on ? 'visible' : 'hidden';
     modeBtn.textContent = on ? 'Scroll view' : 'Swipe view';
     modeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
     if (on) { frames.scrollLeft = 0; update(); }

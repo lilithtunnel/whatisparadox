@@ -259,10 +259,10 @@ h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}
 figcaption{margin-top:.75rem}
 .why{border-left:3px solid var(--fg);padding:.25rem 0 .25rem 1rem;margin-top:2rem}.why h2{margin-top:0}
 .sources ul{padding-left:1.1rem;font-size:.9rem;color:var(--mute)}.sources li{margin:.35rem 0}
-.deck-bar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin:1rem 0 0;font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.deck-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.75rem;margin:1rem 0 0;font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .deck-bar button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--fg);border-radius:999px;padding:.3rem .7rem;cursor:pointer}
 .deck-bar button[disabled]{opacity:.35;cursor:default}.deck-bar button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
-.deck-nav{display:flex;align-items:center;gap:.4rem}.deck-count{color:var(--mute);min-width:2.8rem;text-align:center}
+.deck-bar [data-prev]{justify-self:start}.deck-bar [data-next]{justify-self:end}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .deck.is-swipe .frames{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:.75rem 0}
 .deck.is-swipe .frames::-webkit-scrollbar{display:none}
 .deck.is-swipe .frame{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}

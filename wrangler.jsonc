@@ -1,0 +1,15 @@
+{
+  // Assets-only Worker: no code runs, Cloudflare serves ./dist directly.
+  "name": "whatisparadox",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  // Domain is registered at Cloudflare, so DNS lives in the same account.
+  // Custom domains create the DNS records and certificates automatically.
+  "routes": [
+    { "pattern": "whatisparadox.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

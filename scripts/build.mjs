@@ -1,0 +1,249 @@
+// whatisparadox.com static build. No dependencies.
+// Reads content/cards/*.json + content/site.json, writes dist/.
+//   node scripts/build.mjs            production: only status "yayında" cards, validated, build fails on errors
+//   PREVIEW=1 node scripts/build.mjs  preview: drafts included, noindex everywhere, never deploy this output
+//   node scripts/build.mjs --check    validate only, write nothing
+
+import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = join(ROOT, 'dist');
+const PREVIEW = process.env.PREVIEW === '1';
+const CHECK_ONLY = process.argv.includes('--check');
+const SITE_URL = 'https://whatisparadox.com';
+const BADGES = ['solved', 'debated', 'open'];
+
+const site = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
+const cardsDir = join(ROOT, 'content/cards');
+const cards = readdirSync(cardsDir)
+  .filter((f) => f.endsWith('.json'))
+  .sort()
+  .map((f) => ({ ...JSON.parse(readFileSync(join(cardsDir, f), 'utf8')), _file: f }));
+
+// ---------- helpers ----------
+const esc = (s) =>
+  String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const words = (s) => (String(s ?? '').match(/[\p{L}\p{N}][\p{L}\p{N}'’/.-]*/gu) ?? []).length;
+const isUrl = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
+
+// ---------- schema validation (sema.md v0.2 §6) ----------
+function validate(card) {
+  const e = [];
+  const need = (ok, msg) => { if (!ok) e.push(msg); };
+  need(/^[a-z0-9-]+$/.test(card.slug ?? ''), 'slug must be lowercase letters, digits, hyphens');
+  need(card.title, 'title missing');
+  need(BADGES.includes(card.badge), 'badge must be solved | debated | open');
+  need(card.badge_reason, 'badge_reason missing');
+  need(Array.isArray(card.sources) && card.sources.length > 0, 'sources empty');
+  (card.sources ?? []).forEach((s, i) => {
+    need(s.title, `source ${i + 1}: title missing`);
+    need(s.url === null || isUrl(s.url), `source ${i + 1}: url must be https or null`);
+  });
+  need(Array.isArray(card.frames) && card.frames.length === 7, 'frames must be exactly 7');
+  (card.frames ?? []).forEach((f, i) => {
+    const n = i + 1;
+    need(f.n === n, `frame ${n}: n must be ${n}`);
+    if (!f.svg) { e.push(`frame ${n}: svg missing`); }
+    else {
+      need(/viewBox="0 0 1080 1080"/.test(f.svg), `frame ${n}: svg needs viewBox="0 0 1080 1080"`);
+      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(f.svg),
+        `frame ${n}: svg contains script, event handler, foreignObject or external link`);
+    }
+    need(f.alt, `frame ${n}: alt missing`);
+    const ws = words(f.text_site);
+    need(ws >= 40 && ws <= 50, `frame ${n}: text_site is ${ws} words, must be 40-50`);
+    const wi = words(f.text_ig);
+    need(wi >= 1 && wi <= 30, `frame ${n}: text_ig is ${wi} words, must be 1-30`);
+  });
+  need(!card.hashtags || card.hashtags.length <= 5, 'hashtags: at most 5');
+  return e;
+}
+
+const problems = [];
+for (const c of cards) {
+  if (c.status === 'yayında') validate(c).forEach((m) => problems.push(`${c._file}: ${m}`));
+}
+if (problems.length) {
+  console.error('BUILD FAILED. A card marked "yayında" does not meet the schema:\n  ' + problems.join('\n  '));
+  process.exit(1);
+}
+const visible = cards.filter((c) => PREVIEW || c.status === 'yayında');
+console.log(`cards: ${cards.length} total, ${visible.length} in this build (${PREVIEW ? 'PREVIEW' : 'PRODUCTION'})`);
+if (CHECK_ONLY) process.exit(0);
+
+// ---------- templates ----------
+const pageVisible = (p) => PREVIEW || !p.draft;
+const nav = () => {
+  const items = [
+    ...BADGES.map((b) => [`/${b}/`, site.badges[b].label]),
+    ...(pageVisible(site.about) ? [['/about/', 'About']] : []),
+    ...(pageVisible(site.calendar) ? [['/calendar/', 'Calendar']] : [])
+  ];
+  return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('');
+};
+
+const layout = ({ title, description, path, body }) => `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="canonical" href="${SITE_URL}${path}">`}
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+${PREVIEW ? '<div class="preview">PREVIEW BUILD · drafts visible · not for deploy</div>' : ''}
+<header class="top"><a class="brand" href="/">What is Paradox?</a><nav>${nav()}</nav></header>
+<main>
+${body}
+</main>
+<footer class="foot">What is Paradox? · whatisparadox.com</footer>
+</body>
+</html>
+`;
+
+const badgePill = (b) =>
+  `<span class="pill pill-${b}" title="${esc(site.badges[b].blurb)}"><span aria-hidden="true">${site.badges[b].glyph}</span> ${esc(site.badges[b].label)}</span>`;
+
+const cardRow = (c) =>
+  `<li><a href="/p/${c.slug}/"><span class="row-title">${esc(c.title)}</span> ${badgePill(c.badge)}${
+    PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
+
+function frameHtml(f) {
+  const n = f.n;
+  if (!f.svg) {
+    return `<figure class="frame pending"><div class="art"><span>Frame ${n}<br>waiting for Athena</span></div><figcaption>${
+      f.text_site ? esc(f.text_site) : '<em>Text waiting for Hermes.</em>'}</figcaption></figure>`;
+  }
+  return `<figure class="frame"><div class="art" role="img" aria-label="${esc(f.alt)}">${f.svg}</div><figcaption>${esc(f.text_site)}</figcaption></figure>`;
+}
+
+function cardPage(c) {
+  const sources = c.sources
+    .map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.title)}</a>` : esc(s.title)}</li>`)
+    .join('');
+  const body = `<article>
+<p class="meta">${badgePill(c.badge)} <span class="cat">${esc(c.category)}</span>${PREVIEW ? ` <span class="draft">${esc(c.status)}</span>` : ''}</p>
+<h1>${esc(c.title)}</h1>
+<div class="frames">${c.frames.map(frameHtml).join('')}</div>
+<aside class="why"><h2>Why this badge?</h2><p>${c.badge_reason ? esc(c.badge_reason) : '<em>Waiting for the badge note.</em>'}</p></aside>
+<section class="sources"><h2>Sources</h2><ul>${sources}</ul></section>
+</article>`;
+  return layout({
+    title: `${c.title} · What is Paradox?`,
+    description: c.frames[0]?.text_site ? c.frames[0].text_site.slice(0, 155) : `${c.title}, explained like you're five.`,
+    path: `/p/${c.slug}/`,
+    body
+  });
+}
+
+function homePage() {
+  const sections = BADGES.map((b) => {
+    const list = visible.filter((c) => c.badge === b);
+    return `<section class="col"><h2>${badgePill(b)}</h2><p class="blurb">${esc(site.badges[b].blurb)}</p>${
+      list.length ? `<ul class="list">${list.map(cardRow).join('')}</ul>` : '<p class="empty">Nothing here yet.</p>'}</section>`;
+  }).join('');
+  const body = `<section class="hero"><h1>${esc(site.tagline)}</h1><p>${esc(site.intro)}</p></section>
+${visible.length ? '' : '<p class="soon">The first paradox lands soon.</p>'}
+<div class="cols">${sections}</div>`;
+  return layout({ title: 'What is Paradox?', description: site.tagline, path: '/', body });
+}
+
+function badgePage(b) {
+  const list = visible.filter((c) => c.badge === b);
+  const body = `<h1>${badgePill(b)}</h1><p class="blurb">${esc(site.badges[b].blurb)}</p>${
+    list.length ? `<ul class="list">${list.map(cardRow).join('')}</ul>` : '<p class="empty">Nothing here yet.</p>'}`;
+  return layout({ title: `${site.badges[b].label} paradoxes · What is Paradox?`, description: site.badges[b].blurb, path: `/${b}/`, body });
+}
+
+function textPage(key, path, extra = '') {
+  const p = site[key];
+  const body = `<h1>${esc(p.title)}</h1>${PREVIEW && p.draft ? `<p class="draft-note">${esc(p.note)}</p>` : ''}${
+    p.paragraphs.map((t) => `<p>${esc(t)}</p>`).join('')}${extra}`;
+  return layout({ title: `${p.title} · What is Paradox?`, description: p.paragraphs[0], path, body });
+}
+
+const calendarExtra = () => {
+  const rows = visible.map((c) => `<li><a href="/p/${c.slug}/">${esc(c.title)}</a> ${badgePill(c.badge)} <span class="cat">${esc(c.slot)}</span></li>`).join('');
+  return rows ? `<ul class="list">${rows}</ul>` : '';
+};
+
+const notFound = layout({
+  title: 'Not found · What is Paradox?',
+  description: 'This page does not exist.',
+  path: '/404.html',
+  body: '<h1>Not found</h1><p>This page does not exist. <a href="/">Back to the start.</a></p>'
+});
+
+const css = `:root{--bg:#fff;--fg:#111;--mute:#666;--line:#d9d9d9;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0e0e;--fg:#f2f2f2;--mute:#999;--line:#333}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+.top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:baseline;justify-content:space-between;max-width:42rem;margin:0 auto;padding:1.25rem}
+.top nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.9rem}
+.top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--fg)}
+.brand{font:700 1.05rem Georgia,"Times New Roman",serif;text-decoration:none}
+h1{font:700 2rem/1.2 Georgia,"Times New Roman",serif;margin:.5rem 0 1.25rem}
+h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}
+.hero h1{font-size:2.4rem}.hero p{color:var(--mute)}
+.pill{display:inline-block;border:1px solid var(--fg);border-radius:999px;padding:.05rem .65rem;font:400 .8rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap}
+.pill-open{border-style:dashed}
+.meta{display:flex;gap:.75rem;align-items:center;color:var(--mute);font-size:.9rem;margin:0}
+.frames{display:grid;gap:2.5rem;margin:1.5rem 0}
+.frame{margin:0}
+.art{aspect-ratio:1/1;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;background:var(--bg)}
+.art svg{width:100%;height:100%;display:block}
+.pending .art{border-style:dashed;color:var(--mute);text-align:center;font-size:.9rem}
+figcaption{margin-top:.75rem}
+.why{border-left:3px solid var(--fg);padding:.25rem 0 .25rem 1rem;margin-top:2rem}.why h2{margin-top:0}
+.sources ul{padding-left:1.1rem;font-size:.9rem;color:var(--mute)}.sources li{margin:.35rem 0}
+.cols{display:grid;gap:2rem;margin-top:2rem}
+.blurb{color:var(--mute);margin-top:0}
+.list{list-style:none;padding:0;margin:0}.list li{border-top:1px solid var(--line);padding:.6rem 0}
+.list a{text-decoration:none;display:flex;gap:.75rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.row-title{font-weight:600}
+.empty,.soon{color:var(--mute)}
+.cat{color:var(--mute);font-size:.85rem}
+.draft{border:1px dashed var(--mute);color:var(--mute);border-radius:4px;padding:0 .4rem;font-size:.75rem}
+.draft-note{border:1px dashed var(--mute);color:var(--mute);padding:.5rem .75rem;font-size:.85rem}
+.preview{background:var(--fg);color:var(--bg);text-align:center;font:600 .75rem system-ui;padding:.35rem;letter-spacing:.04em}
+.foot{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
+@media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}}
+`;
+
+// ---------- write ----------
+rmSync(DIST, { recursive: true, force: true });
+const out = (rel, data) => {
+  const p = join(DIST, rel);
+  mkdirSync(dirname(p), { recursive: true });
+  writeFileSync(p, data);
+};
+out('index.html', homePage());
+out('404.html', notFound);
+out('style.css', css);
+for (const b of BADGES) out(`${b}/index.html`, badgePage(b));
+for (const c of visible) out(`p/${c.slug}/index.html`, cardPage(c));
+if (pageVisible(site.about)) out('about/index.html', textPage('about', '/about/'));
+if (pageVisible(site.calendar)) out('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
+
+if (PREVIEW) {
+  out('robots.txt', 'User-agent: *\nDisallow: /\n');
+} else {
+  const urls = ['/', ...BADGES.map((b) => `/${b}/`),
+    ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
+    ...visible.map((c) => `/p/${c.slug}/`)];
+  out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+  out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
+    urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+}
+const pub = join(ROOT, 'public');
+if (existsSync(pub)) cpSync(pub, DIST, { recursive: true });
+console.log('dist/ written');

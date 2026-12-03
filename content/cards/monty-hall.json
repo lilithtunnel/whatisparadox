@@ -1,0 +1,34 @@
+{
+  "slug": "monty-hall",
+  "title": "Monty Hall problem",
+  "badge": "solved",
+  "badge_reason": null,
+  "category": "Probability",
+  "slot": "Week 1 · Tuesday",
+  "status": "taslak",
+  "frames": [
+    { "n": 1, "svg": null, "alt": null, "text_site": null, "text_ig": null },
+    { "n": 2, "svg": null, "alt": null, "text_site": null, "text_ig": null },
+    { "n": 3, "svg": null, "alt": null, "text_site": null, "text_ig": null },
+    { "n": 4, "svg": null, "alt": null, "text_site": null, "text_ig": null },
+    { "n": 5, "svg": null, "alt": null, "text_site": null, "text_ig": null },
+    { "n": 6, "svg": null, "alt": null, "text_site": null, "text_ig": null },
+    { "n": 7, "svg": null, "alt": null, "text_site": null, "text_ig": null }
+  ],
+  "engagement": null,
+  "ig_caption": null,
+  "hashtags": ["#whatisparadox", "#paradox", "#montyhall", "#probability", "#mathematics"],
+  "sources": [
+    { "title": "Monty Hall problem (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem" },
+    { "title": "Richard D. Gill, The Monty Hall Problem (StatProb)", "url": "https://pub.math.leidenuniv.nl/~gillrd/mhp-statprob.pdf" },
+    { "title": "Richard D. Gill, The Monty Hall Problem is not a Probability Puzzle", "url": "https://ar5iv.arxiv.org/html/1002.0651" },
+    { "title": "John Tierney, Behind Monty Hall's Doors, The New York Times, 21 July 1991", "url": "https://academicweb.nd.edu/~rwilliam/stats1/appendices/Monty-NYTimes.pdf" },
+    { "title": "Steve Selvin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Steve_Selvin" },
+    { "title": "Marilyn vos Savant (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marilyn_vos_Savant" },
+    { "title": "Morgan, Chaganty, Dahiya and Doviak, Let's Make a Deal: The Player's Dilemma, The American Statistician 45(4), 1991", "url": null },
+    { "title": "Mueser and Granberg, The Monty Hall Dilemma Revisited, 1999", "url": "https://econwpa.ub.uni-muenchen.de/econ-wp/exp/papers/9906/9906001.html" },
+    { "title": "Herbranson and Schroeder, Are Birds Smarter Than Mathematicians?, Journal of Comparative Psychology, 2010", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3086893" },
+    { "title": "Philip B. Stark, The Let's Make a Deal (Monty Hall) Problem", "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/montyHall.htm" }
+  ],
+  "risk_notes_ref": "claude/kart/monty-hall.kaynak.md §8 (internal, never rendered)"
+}

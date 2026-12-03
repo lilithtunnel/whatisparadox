@@ -1,0 +1,40 @@
+{
+  "tagline": "Every paradox, explained like you're five.",
+  "intro": "Seven small pictures and a few plain sentences for each paradox. Pick a badge to start.",
+  "badges": {
+    "solved": {
+      "label": "Solved",
+      "glyph": "●",
+      "blurb": "Feels wrong, but holds up. Once the rules are clear, the answer is settled."
+    },
+    "debated": {
+      "label": "Debated",
+      "glyph": "◐",
+      "blurb": "Thoughtful people still disagree about the answer, or about what is really being asked."
+    },
+    "open": {
+      "label": "Open",
+      "glyph": "○",
+      "blurb": "No resolution that everyone accepts, yet."
+    }
+  },
+  "about": {
+    "draft": true,
+    "note": "Draft copy by Hephaestus from decisions in what-is-paradox. Hermes and Pandora to approve before this page goes live.",
+    "title": "About",
+    "paragraphs": [
+      "\"All the world's paradoxes\" is a direction, not a scope. We start with the famous ones and keep walking.",
+      "Every paradox gets one of three badges, because \"paradox\" covers very different things. Some are puzzles whose answer is now settled (Solved). Some still split careful thinkers (Debated). Some have no accepted resolution at all (Open).",
+      "Posts rotate through the badges, one badge per week."
+    ]
+  },
+  "calendar": {
+    "draft": true,
+    "note": "Draft. Dates are not set; Pandora owns the slots.",
+    "title": "Calendar",
+    "paragraphs": [
+      "New paradoxes land on Tuesday, Thursday and Saturday. Monday is off.",
+      "Each week has one badge: a Solved week, then a Debated week, then an Open week, and around again."
+    ]
+  }
+}

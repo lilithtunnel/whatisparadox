@@ -46,10 +46,13 @@
   next.addEventListener('click', function () { go(idx() + 1); });
   frames.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
-  deck.addEventListener('keydown', function (e) {
+  document.addEventListener('keydown', function (e) {
     if (!deck.classList.contains('is-swipe')) return;
+    if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    var t = e.target;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
     if (e.key === 'ArrowRight') { go(idx() + 1); e.preventDefault(); }
-    if (e.key === 'ArrowLeft') { go(idx() - 1); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft') { go(idx() - 1); e.preventDefault(); }
   });
   modeBtn.addEventListener('click', function () { setSwipe(!deck.classList.contains('is-swipe')); });
 

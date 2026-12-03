@@ -8,7 +8,7 @@
     "build": "node scripts/build.mjs",
     "build:preview": "PREVIEW=1 node scripts/build.mjs",
     "preview": "PREVIEW=1 node scripts/build.mjs && wrangler dev",
-    "deploy": "node scripts/build.mjs && wrangler deploy"
+    "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "wrangler": "^4"

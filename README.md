@@ -22,6 +22,6 @@ A card marked `yayında` must have: 7 frames, each with `svg` (viewBox 0 0 1080 
 
 ## Deploy
 1. Push to GitHub, then Cloudflare dashboard → Workers & Pages → Create → Import a repository.
-2. Build command `npm run build`, deploy command `npx wrangler deploy`.
+2. Build command: leave empty or `npm run build`; deploy command: `npx wrangler deploy`. `wrangler.jsonc` runs the build itself before every deploy, because `dist/` is not committed (without it Wrangler stops with "assets.directory does not exist").
 3. The custom domain in `wrangler.jsonc` attaches on first deploy (domain and DNS are already in this Cloudflare account). If the dashboard shows a conflict, remove the empty placeholder DNS record it names, then redeploy.
 4. `www.whatisparadox.com` is not routed yet; decide on a redirect later.

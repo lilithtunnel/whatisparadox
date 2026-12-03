@@ -11,5 +11,7 @@
   "routes": [
     { "pattern": "whatisparadox.com", "custom_domain": true }
   ],
+  // Runs before every deploy, so dist/ always exists even when the build command in the dashboard is empty.
+  "build": { "command": "node scripts/build.mjs" },
   "observability": { "enabled": true }
 }

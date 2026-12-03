@@ -410,7 +410,7 @@ function categoryPage(cat) {
 }
 
 function homePage() {
-  const body = `<section class="hero"><h1>${esc(site.tagline).replace(/, /, ',<br>')}</h1><p>${esc(site.intro)}</p></section>
+  const body = `<section class="hero"><h1>${esc(site.tagline).replace(/, /, ',<br>')}</h1><p>${esc(site.intro).replace(/\. /, '.<br>')}</p></section>
 ${visible.length ? '' : `<p class="soon">${esc(ui.soon)}</p>`}
 ${tabs('all')}
 ${randomButton()}

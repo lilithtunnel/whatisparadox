@@ -121,6 +121,7 @@ const pageVisible = (p) => PREVIEW || !p.draft;
 const nav = () => {
   const items = [
     ...BADGES.map((b) => [`/${b}/`, site.badges[b].label]),
+    ...(visible.length ? [['/random/', 'Random']] : []),
     ...(pageVisible(site.about) ? [['/about/', 'About']] : []),
     ...(pageVisible(site.calendar) ? [['/calendar/', 'Calendar']] : [])
   ];
@@ -161,6 +162,20 @@ const badgePill = (b) =>
 const cardRow = (c) =>
   `<li><a href="/p/${c.slug}/"><span class="row-title">${esc(c.title)}</span> ${badgePill(c.badge)}${
     PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
+
+const DAY = { Tuesday: 0, Thursday: 1, Saturday: 2 };
+const slotKey = (c) => {
+  const m = /Week (\d+) · (\w+)/.exec(c.slot ?? '');
+  return m ? Number(m[1]) * 10 + (DAY[m[2]] ?? 0) : 999;
+};
+const bySlot = (list) => [...list].sort((a, b) => slotKey(a) - slotKey(b));
+const thumb = (c) => (c.frames[0]?.svg ?? '').replace(/ id="(art|text)"/g, '');
+const cardTile = (c) =>
+  `<li><a class="tile" href="/p/${c.slug}/"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span>${badgePill(c.badge)}${
+    PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
+const grid = (list) => `<ul class="grid">${bySlot(list).map(cardTile).join('')}</ul>`;
+const randomButton = () =>
+  visible.length ? `<p class="rand"><a class="btn" href="/random/" data-random>Random paradox ⤳</a></p>` : '';
 
 function frameHtml(f) {
   const n = f.n;
@@ -219,27 +234,29 @@ const tabs = (current) => {
 
 function categoryPage([slug, name, blurb]) {
   const list = visible.filter((c) => c.category === name);
-  const body = `<h1>${esc(name)}</h1><p class="blurb">${esc(blurb)}</p>${tabs(slug)}<ul class="list">${list.map(cardRow).join('')}</ul>`;
+  const body = `<h1>${esc(name)}</h1><p class="blurb">${esc(blurb)}</p>${tabs(slug)}${randomButton()}${grid(list)}`;
   return layout({ title: `${name} · WHAT IS PARADOX?`, description: blurb, path: `/c/${slug}/`, body });
 }
 
 function homePage() {
-  const sections = BADGES.map((b) => {
-    const list = visible.filter((c) => c.badge === b);
-    return `<section class="col"><h2>${badgePill(b)}</h2><p class="blurb">${esc(site.badges[b].blurb)}</p>${
-      list.length ? `<ul class="list">${list.map(cardRow).join('')}</ul>` : '<p class="empty">Nothing here yet.</p>'}</section>`;
-  }).join('');
   const body = `<section class="hero"><h1>${esc(site.tagline)}</h1><p>${esc(site.intro)}</p></section>
 ${visible.length ? '' : '<p class="soon">The first paradox lands soon.</p>'}
 ${tabs('all')}
-<div class="cols">${sections}</div>`;
+${randomButton()}
+${visible.length ? grid(visible) : ''}`;
   return layout({ title: 'WHAT IS PARADOX?', description: site.tagline, path: '/', body });
+}
+
+function randomPage() {
+  const slugs = visible.map((c) => c.slug);
+  const body = `<h1>Random paradox</h1><p>Picking one for you… <a href="/p/${slugs[0]}/">Open the first paradox</a> if nothing happens.</p><div hidden data-slugs="${slugs.join(',')}"></div><script src="/random.js" defer></script>`;
+  return layout({ title: 'Random paradox · WHAT IS PARADOX?', description: 'Open a random paradox.', path: '/random/', body });
 }
 
 function badgePage(b) {
   const list = visible.filter((c) => c.badge === b);
   const body = `<h1>${badgePill(b)}</h1><p class="blurb">${esc(site.badges[b].blurb)}</p>${
-    list.length ? `<ul class="list">${list.map(cardRow).join('')}</ul>` : '<p class="empty">Nothing here yet.</p>'}`;
+    list.length ? grid(list) : '<p class="empty">Nothing here yet.</p>'}`;
   return layout({ title: `${site.badges[b].label} paradoxes · WHAT IS PARADOX?`, description: site.badges[b].blurb, path: `/${b}/`, body });
 }
 
@@ -300,6 +317,14 @@ figcaption{margin-top:.75rem}
 .tabs a{text-decoration:none;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:.15rem .75rem}
 .tabs a:hover{color:var(--accent);border-color:var(--accent)}
 .tabs a[aria-current="page"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
+.grid{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:1.25rem 1rem;grid-template-columns:repeat(auto-fill,minmax(8.25rem,1fr))}
+.tile{display:flex;flex-direction:column;gap:.5rem;align-items:flex-start;text-decoration:none;height:100%}
+.tile .thumb{width:100%;max-width:none;margin:0;transition:border-color .15s}
+.tile:hover .thumb,.tile:focus-visible .thumb{border-color:var(--accent)}
+.tile-title{font:700 1.05rem/1.25 Georgia,"Times New Roman",serif}
+.rand{margin:1.25rem 0 0}
+.btn{display:inline-block;text-decoration:none;color:var(--bg);background:var(--accent);border-radius:999px;padding:.4rem 1.1rem;font-size:.95rem}
+.btn:hover{filter:brightness(1.1)}
 .cols{display:grid;gap:2rem;margin-top:2rem}
 .blurb{color:var(--mute);margin-top:0}
 .list{list-style:none;padding:0;margin:0}.list li{border-top:1px solid var(--line);padding:.6rem 0}
@@ -321,7 +346,7 @@ main:has(.igrow){max-width:1180px}
 .ig-q{position:absolute;left:90px;right:90px;top:70px;margin:0;font-size:50px;line-height:1.28;font-weight:600;text-align:center}
 .ig-empty{display:grid;place-items:center;border:2px dashed #999}
 .foot{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
-@media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}}
+@media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}.grid{grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr))}}
 `;
 
 // ---------- write ----------
@@ -333,6 +358,7 @@ const out = (rel, data) => {
 };
 out('index.html', homePage());
 out('404.html', notFound);
+if (visible.length) out('random/index.html', randomPage());
 out('style.css', css);
 for (const b of BADGES) out(`${b}/index.html`, badgePage(b));
 for (const c of CATEGORIES) if (visible.some((v) => v.category === c[1])) out(`c/${c[0]}/index.html`, categoryPage(c));

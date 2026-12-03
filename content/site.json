@@ -47,6 +47,14 @@
       {
         "title": "What we won't do",
         "text": "We won't call a puzzle solved while experts still argue about it. We won't pick a winner where they disagree; we will show you where the disagreement is. We don't treat comment votes as proof. And we don't add made-up details to make a story sound better."
+      },
+      {
+        "title": "Prefer your feed?",
+        "text": "Follow us on Instagram: ",
+        "link": {
+          "label": "@whatisparadox",
+          "url": "https://www.instagram.com/whatisparadox/"
+        }
       }
     ]
   },

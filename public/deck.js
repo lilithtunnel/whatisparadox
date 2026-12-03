@@ -13,7 +13,7 @@
   // Labels: English defaults, overridden by data-l-* attributes on the deck (set on translated pages).
   var L = deck.dataset || {};
   var T = {
-    prev: L.lPrev || '\u2190 Before', next: L.lNext || 'Next \u2192',
+    prev: L.lPrev || '\u2190 Back', next: L.lNext || 'Next \u2192',
     scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view',
     prevAria: L.lPrevAria || 'Previous frame', nextAria: L.lNextAria || 'Next frame'
   };

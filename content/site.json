@@ -1,6 +1,6 @@
 {
   "tagline": "Every paradox, explained like you're five.",
-  "intro": "Seven small pictures and a few plain sentences for each paradox. Pick a badge to start.",
+  "intro": "Seven small pictures and a few plain sentences for each paradox.",
   "badges": {
     "solved": {
       "label": "Solved",
@@ -66,5 +66,9 @@
       "New paradoxes land on Tuesday, Thursday and Saturday. Monday is off.",
       "Each week has one badge: a Solved week, then a Debated week, then an Open week, and around again."
     ]
+  },
+  "instagram": {
+    "handle": "whatisparadox",
+    "url": "https://www.instagram.com/whatisparadox/"
   }
 }

@@ -211,9 +211,9 @@ const UI_EN = {
   randomDesc: 'Open a random paradox.',
   randomBody: 'Picking one for you… {link} if nothing happens.', randomLink: 'Open the first paradox',
   all: 'All', categories: 'Categories', why: 'Why this badge?', whyWaiting: 'Waiting for the badge note.',
-  sources: 'Sources', empty: 'Nothing here yet.', soon: 'The first paradox lands soon.',
+  sources: 'Sources', nextParadox: 'Next paradox', empty: 'Nothing here yet.', soon: 'The first paradox lands soon.',
   badgeTitle: '{label} paradoxes', cardDesc: "{title}, explained like you're five.",
-  prev: '← Before', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
+  prev: '← Back', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
   prevAria: 'Previous frame', nextAria: 'Next frame'
 };
 const LANG_NAME = { en: 'English', tr: 'Türkçe' };
@@ -260,7 +260,16 @@ const nav = () => {
   return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('') + '<!--LANGSWITCH-->';
 };
 
-const layout = ({ title, description, path, body }) => `<!doctype html>
+const ogUrl = (name) => existsSync(join(ROOT, 'public', 'og', `${name}.png`)) ? `${SITE_URL}/og/${name}.png` : null;
+const footer = () => {
+  const links = [
+    pageVisible(site.about) ? `<a href="${u('/about/')}">${esc(site.about.title)}</a>` : '',
+    SITE_EN.instagram ? `<a href="${esc(SITE_EN.instagram.url)}" rel="noopener">Instagram</a>` : ''
+  ].filter(Boolean).join('');
+  return `<footer class="foot"><span>WHAT IS PARADOX? · whatisparadox.com</span>${links ? `<span class="foot-links">${links}</span>` : ''}</footer>`;
+};
+
+const layout = ({ title, description, path, body, image }) => `<!doctype html>
 <html lang="${LANG}">
 <head>
 <meta charset="utf-8">
@@ -270,7 +279,15 @@ const layout = ({ title, description, path, body }) => `<!doctype html>
 ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="canonical" href="${SITE_URL}${PFX}${path}">`}<!--HREFLANG-->
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="website">${(() => {
+  const img = image ?? ogUrl('default');
+  return img ? `
+<meta property="og:image" content="${img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${img}">` : '';
+})()}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -282,14 +299,19 @@ ${PREVIEW ? '<div class="preview">PREVIEW BUILD · drafts visible · not for dep
 <main>
 ${body}
 </main>
-<footer class="foot">WHAT IS PARADOX? · whatisparadox.com</footer>
+${footer()}
 <script src="/deck.js" defer></script>
 </body>
 </html>
 `;
 
+const GLYPH = {
+  solved: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4.6" fill="currentColor"/></svg>',
+  debated: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6 2A4 4 0 0 0 6 10Z" fill="currentColor"/></svg>',
+  open: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
+};
 const badgePill = (b) =>
-  `<span class="pill pill-${b}" title="${esc(site.badges[b].blurb)}"><span aria-hidden="true">${site.badges[b].glyph}</span> ${esc(site.badges[b].label)}</span>`;
+  `<span class="pill pill-${b}" title="${esc(site.badges[b].blurb)}">${GLYPH[b]} ${esc(site.badges[b].label)}</span>`;
 
 const cardRow = (c) =>
   `<li><a href="${u(`/p/${c.slug}/`)}"><span class="row-title">${esc(c.title)}</span> ${badgePill(c.badge)}${
@@ -301,7 +323,11 @@ const slotKey = (c) => {
   return m ? Number(m[1]) * 10 + (DAY[m[2]] ?? 0) : 999;
 };
 const bySlot = (list) => [...list].sort((a, b) => slotKey(a) - slotKey(b));
-const thumb = (c) => (c.frames[0]?.svg ?? '').replace(/ id="(art|text)"/g, '');
+const thumb = (c) => (c.frames[0]?.svg ?? '')
+  .replace(/ id="(art|text)"/g, '')
+  .replace(/<text[^>]*>(?:\d+ \/ \d+|\+)<\/text>/g, '')
+  .replace(/<path d="M\d+,112 L\d+,112"[^>]*\/>/g, '')
+  .replace('viewBox="0 0 1080 1080"', 'viewBox="70 100 940 940"');
 const cardTile = (c) =>
   `<li><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span>${badgePill(c.badge)}${
     PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
@@ -322,6 +348,13 @@ function frameHtml(f) {
 const deckAttrs = () => LANG === 'en' ? '' :
   ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-swipe="${esc(ui.swipe)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
 
+function moreBlock(c) {
+  const order = bySlot(visible);
+  if (order.length < 2) return '';
+  const nxt = order[(order.findIndex((v) => v.slug === c.slug) + 1) % order.length];
+  return `<nav class="more" aria-label="${esc(ui.nextParadox)}"><p class="more-label">${esc(ui.nextParadox)}</p><a class="more-next" href="${u(`/p/${nxt.slug}/`)}"><span class="row-title">${esc(nxt.title)}</span> ${badgePill(nxt.badge)}</a><a class="more-rand" href="${u('/random/')}" data-random>${esc(ui.random)}</a></nav>`;
+}
+
 function cardPage(c) {
   const sources = c.sources
     .map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.title)}</a>` : esc(s.title)}</li>`)
@@ -331,13 +364,15 @@ function cardPage(c) {
 <h1>${esc(c.title)}</h1>
 <div class="deck" data-deck${deckAttrs()}><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
 <aside class="why"><h2>${esc(ui.why)}</h2><p>${c.badge_reason ? esc(c.badge_reason) : `<em>${esc(ui.whyWaiting)}</em>`}</p></aside>
-<section class="sources"><h2>${esc(ui.sources)}</h2><ul>${sources}</ul></section>
+<details class="sources"><summary>${esc(ui.sources)} (${c.sources.length})</summary><ul>${sources}</ul></details>
+${moreBlock(c)}
 </article>`;
   return layout({
     title: `${c.title} · WHAT IS PARADOX?`,
     description: c.frames[0]?.text_site ? c.frames[0].text_site.slice(0, 155) : ui.cardDesc.replace('{title}', c.title),
     path: `/p/${c.slug}/`,
-    body
+    body,
+    image: ogUrl(c.slug)
   });
 }
 
@@ -438,13 +473,19 @@ h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}
 .meta{display:flex;gap:.75rem;align-items:center;color:var(--mute);font-size:.9rem;margin:0}
 .frames{display:grid;gap:2.5rem;margin:.75rem 0}
 .frame{margin:0}
-.art{aspect-ratio:1/1;max-width:min(100%,max(20rem,calc(100svh - 20rem)));margin-inline:auto;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;background:var(--bg)}
+.art{aspect-ratio:1/1;max-width:min(100%,max(20rem,calc(100svh - 20rem)));margin-inline:0;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;background:var(--bg)}
 .art svg{width:100%;height:100%;display:block}
 .pending .art{border-style:dashed;color:var(--mute);text-align:center;font-size:.9rem}
 figcaption{margin-top:.75rem}
 .why{border-left:3px solid var(--accent);padding:.25rem 0 .25rem 1rem;margin-top:2rem}.why h2{margin-top:0}
+.pill svg{width:.72em;height:.72em;vertical-align:-.06em}
+.sources{margin-top:2.5rem}.sources summary{font:700 1.1rem Georgia,"Times New Roman",serif;cursor:pointer}
+.more{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
+.more-label{margin:0 0 .4rem;color:var(--mute);font-size:.85rem}
+.more-next{display:flex;gap:.75rem;align-items:baseline;flex-wrap:wrap;text-decoration:none;font-size:1.15rem}.more-next:hover .row-title{color:var(--accent)}
+.more-rand{display:inline-block;margin-top:.75rem;color:var(--accent);font-size:.9rem}
 .sources ul{padding-left:1.1rem;font-size:.9rem;color:var(--mute)}.sources li{margin:.35rem 0}
-.deck-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.75rem;margin:.75rem auto 0;max-width:min(100%,max(20rem,calc(100svh - 20rem)));font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.deck-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.75rem;margin:.75rem 0 0;max-width:min(100%,max(20rem,calc(100svh - 20rem)));font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .deck-bar button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--fg);border-radius:999px;padding:.3rem .7rem;cursor:pointer}
 .deck-bar button[disabled]{opacity:.35;cursor:default}.deck-bar button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .deck-bar [data-prev]{justify-self:start}.deck-bar [data-next]{justify-self:end}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -457,8 +498,8 @@ figcaption{margin-top:.75rem}
 .tabs a[aria-current="page"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
 .grid{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:1.25rem 1rem;grid-template-columns:repeat(auto-fill,minmax(8.25rem,1fr))}
 .tile{display:flex;flex-direction:column;gap:.5rem;align-items:flex-start;text-decoration:none;height:100%}
-.tile .thumb{width:100%;max-width:none;margin:0;transition:border-color .15s}
-.tile:hover .thumb,.tile:focus-visible .thumb{border-color:var(--accent)}
+.tile .thumb{width:100%;max-width:none;margin:0;border:0;transition:opacity .15s}
+.tile:hover .thumb,.tile:focus-visible .thumb{opacity:.75}
 .tile-title{font:700 1.05rem/1.25 Georgia,"Times New Roman",serif;flex:1 1 auto}
 .rand{margin:1.25rem 0 0}
 .btn{display:inline-block;text-decoration:none;color:var(--bg);background:var(--accent);border-radius:999px;padding:.4rem 1.1rem;font-size:.95rem}
@@ -483,7 +524,8 @@ main:has(.igrow){max-width:1180px}
 .ig-art-full{position:absolute;inset:0}.ig-art-full svg{width:100%;height:100%;display:block}
 .ig-q{position:absolute;left:90px;right:90px;top:70px;margin:0;font-size:50px;line-height:1.28;font-weight:600;text-align:center}
 .ig-empty{display:grid;place-items:center;border:2px dashed #999}
-.foot{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
+.foot{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between}
+.foot-links{display:flex;gap:1.25rem}.foot a{color:inherit}.foot a:hover{color:var(--accent)}
 @media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}.grid{grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr))}}
 `;
 

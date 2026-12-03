@@ -17,6 +17,15 @@ const CHECK_ONLY = process.argv.includes('--check') || process.argv.includes('--
 const STRICT = process.argv.includes('--strict'); // validate every card, drafts included
 const SITE_URL = 'https://whatisparadox.com';
 const BADGES = ['solved', 'debated', 'open'];
+const CATEGORIES = [
+  ['chance-statistics', 'Chance & Statistics', 'How numbers fool us.'],
+  ['infinity-numbers', 'Infinity & Numbers', 'When size and measure surprise us.'],
+  ['logic-language', 'Logic & Language', 'What happens when sentences turn back on themselves.'],
+  ['identity-meaning', 'Identity & Meaning', 'What do "same", "real" and "possible" mean?'],
+  ['choice-strategy', 'Choice & Strategy', 'Why choosing wisely is hard.'],
+  ['cosmos-time', 'Cosmos & Time', 'Why the universe and time seem to contradict themselves.']
+];
+const catSlug = (name) => CATEGORIES.find((c) => c[1] === name)?.[0];
 
 const site = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
 const cardsDir = join(ROOT, 'content/cards');
@@ -43,6 +52,7 @@ function validate(card) {
   need(card.title, 'title missing');
   need(BADGES.includes(card.badge), 'badge must be solved | debated | open');
   need(card.badge_reason, 'badge_reason missing');
+  need(catSlug(card.category), `category must be one of: ${CATEGORIES.map((c) => c[1]).join(' | ')}`);
   need(Array.isArray(card.sources) && card.sources.length > 0, 'sources empty');
   (card.sources ?? []).forEach((s, i) => {
     need(s.title, `source ${i + 1}: title missing`);
@@ -166,7 +176,7 @@ function cardPage(c) {
     .map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.title)}</a>` : esc(s.title)}</li>`)
     .join('');
   const body = `<article>
-<p class="meta">${badgePill(c.badge)} <span class="cat">${esc(c.category)}</span>${PREVIEW ? ` <span class="draft">${esc(c.status)}</span> <a class="cat" href="/ig/${c.slug}/">Instagram preview</a>` : ''}</p>
+<p class="meta">${badgePill(c.badge)} <a class="cat" href="/c/${catSlug(c.category)}/">${esc(c.category)}</a>${PREVIEW ? ` <span class="draft">${esc(c.status)}</span> <a class="cat" href="/ig/${c.slug}/">Instagram preview</a>` : ''}</p>
 <h1>${esc(c.title)}</h1>
 <div class="deck" data-deck><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
 <aside class="why"><h2>Why this badge?</h2><p>${c.badge_reason ? esc(c.badge_reason) : '<em>Waiting for the badge note.</em>'}</p></aside>
@@ -200,6 +210,19 @@ function igPage(c) {
   return layout({ title: `IG preview · ${c.title}`, description: 'Instagram preview', path: `/ig/${c.slug}/`, body });
 }
 
+const tabs = (current) => {
+  const used = CATEGORIES.filter(([, name]) => visible.some((c) => c.category === name));
+  if (!used.length) return '';
+  const item = (href, label, key) => `<a href="${href}"${current === key ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
+  return `<nav class="tabs" aria-label="Categories">${item('/', 'All', 'all')}${used.map(([slug, name]) => item(`/c/${slug}/`, name, slug)).join('')}</nav>`;
+};
+
+function categoryPage([slug, name, blurb]) {
+  const list = visible.filter((c) => c.category === name);
+  const body = `<h1>${esc(name)}</h1><p class="blurb">${esc(blurb)}</p>${tabs(slug)}<ul class="list">${list.map(cardRow).join('')}</ul>`;
+  return layout({ title: `${name} · WHAT IS PARADOX?`, description: blurb, path: `/c/${slug}/`, body });
+}
+
 function homePage() {
   const sections = BADGES.map((b) => {
     const list = visible.filter((c) => c.badge === b);
@@ -208,6 +231,7 @@ function homePage() {
   }).join('');
   const body = `<section class="hero"><h1>${esc(site.tagline)}</h1><p>${esc(site.intro)}</p></section>
 ${visible.length ? '' : '<p class="soon">The first paradox lands soon.</p>'}
+${tabs('all')}
 <div class="cols">${sections}</div>`;
   return layout({ title: 'WHAT IS PARADOX?', description: site.tagline, path: '/', body });
 }
@@ -242,6 +266,7 @@ const css = `:root{--bg:#F6F3EC;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;--acc
 @media (prefers-color-scheme:dark){:root{--bg:#1b1a17;--fg:#e8e3d6;--mute:#9a9588;--line:#34322c;--accent:#7FB5B5;--accent2:#D9936F}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+p,li,figcaption{text-wrap:pretty}h1,h2{text-wrap:balance}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 main p a,.sources a,.empty a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -271,6 +296,10 @@ figcaption{margin-top:.75rem}
 .deck.is-swipe .frames{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:.75rem 0}
 .deck.is-swipe .frames::-webkit-scrollbar{display:none}
 .deck.is-swipe .frame{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;font-size:.85rem}
+.tabs a{text-decoration:none;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:.15rem .75rem}
+.tabs a:hover{color:var(--accent);border-color:var(--accent)}
+.tabs a[aria-current="page"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
 .cols{display:grid;gap:2rem;margin-top:2rem}
 .blurb{color:var(--mute);margin-top:0}
 .list{list-style:none;padding:0;margin:0}.list li{border-top:1px solid var(--line);padding:.6rem 0}
@@ -306,6 +335,7 @@ out('index.html', homePage());
 out('404.html', notFound);
 out('style.css', css);
 for (const b of BADGES) out(`${b}/index.html`, badgePage(b));
+for (const c of CATEGORIES) if (visible.some((v) => v.category === c[1])) out(`c/${c[0]}/index.html`, categoryPage(c));
 for (const c of visible) out(`p/${c.slug}/index.html`, cardPage(c));
 if (pageVisible(site.about)) out('about/index.html', textPage('about', '/about/'));
 if (pageVisible(site.calendar)) out('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));

@@ -3,7 +3,7 @@
   "title": "Monty Hall problem",
   "badge": "solved",
   "badge_reason": "Once the rules are fixed, the math is settled: switching wins 2/3. The debate came from rules the question left unwritten.",
-  "category": "Probability",
+  "category": "Chance & Statistics",
   "slot": "Week 1 · Tuesday",
   "status": "yayında",
   "frames": [

@@ -119,7 +119,7 @@ ${PREVIEW ? '<div class="preview">PREVIEW BUILD · drafts visible · not for dep
 <main>
 ${body}
 </main>
-<footer class="foot">What is Paradox? · whatisparadox.com</footer>
+<footer class="foot"><span class="brand-foot">What is Paradox?</span> · whatisparadox.com</footer>
 <script src="/deck.js" defer></script>
 </body>
 </html>
@@ -227,7 +227,7 @@ main{max-width:42rem;margin:0 auto;padding:2rem 1.25rem 4rem}
 .top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:baseline;justify-content:space-between;max-width:42rem;margin:0 auto;padding:1.25rem}
 .top nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.9rem}
 .top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--fg)}
-.brand{font:700 1.05rem Georgia,"Times New Roman",serif;text-decoration:none}
+.brand{font:700 1.05rem Georgia,"Times New Roman",serif;text-decoration:none;text-transform:uppercase;letter-spacing:.08em}
 h1{font:700 2rem/1.2 Georgia,"Times New Roman",serif;margin:.5rem 0 1.25rem}
 h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}
 .hero h1{font-size:2.4rem}.hero p{color:var(--mute)}
@@ -269,6 +269,7 @@ main:has(.igrow){max-width:1180px}
 .ig-art-full{position:absolute;inset:0}.ig-art-full svg{width:100%;height:100%;display:block}
 .ig-q{position:absolute;left:90px;right:90px;top:70px;margin:0;font-size:50px;line-height:1.28;font-weight:600;text-align:center}
 .ig-empty{display:grid;place-items:center;border:2px dashed #999}
+.brand-foot{text-transform:uppercase;letter-spacing:.08em}
 .foot{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
 @media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}}
 `;

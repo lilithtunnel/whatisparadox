@@ -322,7 +322,7 @@ figcaption{margin-top:.75rem}
 .tile{display:flex;flex-direction:column;gap:.5rem;align-items:flex-start;text-decoration:none;height:100%}
 .tile .thumb{width:100%;max-width:none;margin:0;transition:border-color .15s}
 .tile:hover .thumb,.tile:focus-visible .thumb{border-color:var(--accent)}
-.tile-title{font:700 1.05rem/1.25 Georgia,"Times New Roman",serif}
+.tile-title{font:700 1.05rem/1.25 Georgia,"Times New Roman",serif;flex:1 1 auto}
 .rand{margin:1.25rem 0 0}
 .btn{display:inline-block;text-decoration:none;color:var(--bg);background:var(--accent);border-radius:999px;padding:.4rem 1.1rem;font-size:.95rem}
 .btn:hover{filter:brightness(1.1)}

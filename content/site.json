@@ -19,13 +19,35 @@
     }
   },
   "about": {
-    "draft": true,
-    "note": "Draft copy by Hephaestus from decisions in what-is-paradox. Hermes and Pandora to approve before this page goes live.",
     "title": "About",
     "paragraphs": [
-      "\"All the world's paradoxes\" is a direction, not a scope. We start with the famous ones and keep walking.",
-      "Every paradox gets one of three badges, because \"paradox\" covers very different things. Some are puzzles whose answer is now settled (Solved). Some still split careful thinkers (Debated). Some have no accepted resolution at all (Open).",
-      "Posts rotate through the badges, one badge per week."
+      "Paradoxes, explained simply, one idea at a time. \"All the world's paradoxes\" is a direction, not a scope: we start with the famous ones and keep walking."
+    ],
+    "sections": [
+      {
+        "title": "What counts as a paradox?",
+        "text": "Here, a paradox is a puzzle where careful reasoning ends up somewhere that feels wrong. Sometimes the feeling is the mistake. Sometimes the reasoning is. Sometimes nobody knows yet. Finding out which one you are looking at is the fun part."
+      },
+      {
+        "title": "What you'll find here",
+        "text": "One card per paradox. Each card tells the puzzle in seven short frames, one idea per frame, in plain words. You don't need any background. If a card uses numbers, the card shows where they come from."
+      },
+      {
+        "title": "How to read a card",
+        "text": "Swipe through the frames in order, or press the left and right arrow keys. The first frame is the hook. If you would rather read straight down, switch to Scroll view. Under every card you will find its badge, a short note on why it got that badge, and its sources."
+      },
+      {
+        "title": "What the badges mean",
+        "text": "Every paradox wears one of three badges. A badge says where the puzzle stands today, not how clever it is. Solved: the puzzle has an answer that holds up, and you can check the reasoning step by step. Debated: the puzzle has several serious answers, and thoughtful people still disagree. Open: the puzzle has no widely accepted answer yet. Every card has a \"Why this badge?\" note with the reason."
+      },
+      {
+        "title": "How we check our facts",
+        "text": "Each card starts from a source note: what we read and which claims are shaky. A second reader then goes through the finished card. A claim we can't confirm stays out, and the sources we actually used are listed on the card."
+      },
+      {
+        "title": "What we won't do",
+        "text": "We won't call a puzzle solved while experts still argue about it. We won't pick a winner where they disagree; we will show you where the disagreement is. We don't treat comment votes as proof. And we don't add made-up details to make a story sound better."
+      }
     ]
   },
   "calendar": {

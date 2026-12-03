@@ -263,7 +263,8 @@ function badgePage(b) {
 function textPage(key, path, extra = '') {
   const p = site[key];
   const body = `<h1>${esc(p.title)}</h1>${PREVIEW && p.draft ? `<p class="draft-note">${esc(p.note)}</p>` : ''}${
-    p.paragraphs.map((t) => `<p>${esc(t)}</p>`).join('')}${extra}`;
+    p.paragraphs.map((t) => `<p>${esc(t)}</p>`).join('')}${
+    (p.sections || []).map((s) => `<h2>${esc(s.title)}</h2><p>${esc(s.text)}</p>`).join('')}${extra}`;
   return layout({ title: `${p.title} · WHAT IS PARADOX?`, description: p.paragraphs[0], path, body });
 }
 

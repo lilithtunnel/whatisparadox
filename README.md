@@ -17,6 +17,14 @@ Schema and rules: `claude/sema.md` in the "What is Paradox?" Project (the Projec
 - `npm run preview` — preview build, then `wrangler dev`
 - `npm run deploy` — production build, then `wrangler deploy`
 
+## Turkish layer (dormant)
+English is the only live language. The build already supports an optional Turkish layer; without Turkish content the output is identical to English-only.
+- Card: optional `tr` block in `content/cards/<slug>.json`: `status`, `title`, `badge_reason`, `frames[7]` (`alt`, `text_site`, `text_ig`, optional `svg_ig`), `engagement` (`question`, `alt`, optional `svg_ig`), `ig_caption`, optional `hashtags`. Art (`svg`), sources, badge, category and slot are shared with the English record.
+- Site: optional `tr` block in `content/site.json`: `enabled`, `tagline`, `intro`, `badges` (label, blurb), `categories` (name, blurb per slug), optional `ui` strings, optional `about` / `calendar`.
+- Production shows `/tr/...` only when `site.tr.enabled` is true and the card and its `tr.status` are both `yayında`. Preview shows every card that has a `tr` block.
+- Turkish word limits are in `TR_LIMITS` in `scripts/build.mjs` (proposal: same as English, 40-50 site / 30 Instagram); to be confirmed.
+- English and Turkish pages link to each other (language switch, `hreflang`) only where both exist.
+
 ## Publish gate
 A card marked `yayında` must have: 7 frames, each with `svg` (viewBox 0 0 1080 1080, no script or external links), `alt`, `text_site` of 40-50 words and `text_ig` of at most 30 words; plus `badge_reason`, `sources`, at most 5 hashtags. Otherwise the build stops. `risk_notes` and ⚠ items never go into JSON that gets rendered.
 

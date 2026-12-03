@@ -5,6 +5,10 @@
 //   node scripts/build.mjs --check    validate only, write nothing
 //   node scripts/build.mjs --strict   validate ALL cards (drafts too) against the publish gate, write nothing
 // Output: dist/ (production), dist-preview/ (preview). Override with OUT=<dir>.
+//
+// Turkish layer (optional, dormant until content exists): a card may carry a `tr` block, and content/site.json a `tr` block.
+// English output is unchanged without them. Turkish pages (/tr/...) appear in production only when site.tr.enabled === true
+// AND a card has tr.status "yayında" (and the card itself is "yayında"). In preview every card with a `tr` block shows.
 
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -27,7 +31,11 @@ const CATEGORIES = [
 ];
 const catSlug = (name) => CATEGORIES.find((c) => c[1] === name)?.[0];
 
-const site = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
+// Word limits per language. Turkish values are a proposal (same as English) until Pandora / Yunus Emre confirm.
+const TR_LIMITS = { site: [40, 50], ig: 30 };
+
+const SITE_EN = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
+const TR = SITE_EN.tr ?? null;
 const cardsDir = join(ROOT, 'content/cards');
 const cards = readdirSync(cardsDir)
   .filter((f) => f.endsWith('.json'))
@@ -45,6 +53,7 @@ const isUrl = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
 const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}\/]+/gu, '');
 const svgText = (svg) => norm([...svg.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/g)].map((m) => m[1].replace(/<[^>]+>/g, ' ')).join(' '));
 const sameText = (svg, text) => svgText(svg).includes(norm(text));
+const UNSAFE_SVG = /<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i;
 function validate(card) {
   const e = [];
   const need = (ok, msg) => { if (!ok) e.push(msg); };
@@ -65,13 +74,13 @@ function validate(card) {
     if (!f.svg) { e.push(`frame ${n}: svg missing`); }
     else {
       need(/viewBox="0 0 1080 1080"/.test(f.svg), `frame ${n}: svg needs viewBox="0 0 1080 1080"`);
-      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(f.svg),
+      need(!UNSAFE_SVG.test(f.svg),
         `frame ${n}: svg contains script, event handler, foreignObject or external link`);
     }
     if (!f.svg_ig) { e.push(`frame ${n}: svg_ig missing`); }
     else {
       need(/viewBox="0 0 1080 1350"/.test(f.svg_ig), `frame ${n}: svg_ig needs viewBox="0 0 1080 1350"`);
-      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(f.svg_ig),
+      need(!UNSAFE_SVG.test(f.svg_ig),
         `frame ${n}: svg_ig contains script, event handler, foreignObject or external link`);
       need(sameText(f.svg_ig, f.text_ig), `frame ${n}: svg_ig text does not contain text_ig verbatim`);
     }
@@ -92,14 +101,74 @@ function validate(card) {
     if (!en.svg_ig) e.push('engagement.svg_ig missing');
     else {
       need(/viewBox="0 0 1080 1350"/.test(en.svg_ig), 'engagement.svg_ig needs viewBox="0 0 1080 1350"');
-      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(en.svg_ig), 'engagement.svg_ig contains script, event handler, foreignObject or external link');
+      need(!UNSAFE_SVG.test(en.svg_ig), 'engagement.svg_ig contains script, event handler, foreignObject or external link');
       need(sameText(en.svg_ig, en.question), 'engagement.svg_ig text does not contain engagement.question verbatim');
     }
     if (!en.svg) e.push('engagement.svg missing');
     else {
       need(/viewBox="0 0 1080 1080"/.test(en.svg), 'engagement.svg needs viewBox="0 0 1080 1080"');
-      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(en.svg), 'engagement.svg contains script, event handler, foreignObject or external link');
+      need(!UNSAFE_SVG.test(en.svg), 'engagement.svg contains script, event handler, foreignObject or external link');
     }
+  }
+  return e;
+}
+
+// Turkish layer of a card: card.tr = { status, title, badge_reason, frames[7]: { alt, text_site, text_ig, svg_ig? },
+//   engagement: { question, alt, svg_ig? }, ig_caption, hashtags? }. The language-neutral art (svg), sources, badge,
+//   category and slot are shared with the English record. svg_ig is optional until Turkish Instagram frames exist.
+function validateTr(card) {
+  const e = [];
+  const need = (ok, msg) => { if (!ok) e.push(msg); };
+  const t = card.tr;
+  need(t.title, 'title missing');
+  need(t.badge_reason, 'badge_reason missing');
+  need(Array.isArray(t.frames) && t.frames.length === 7, 'frames must be exactly 7');
+  (t.frames ?? []).forEach((f, i) => {
+    const n = i + 1;
+    need(f.alt, `frame ${n}: alt missing`);
+    const ws = words(f.text_site);
+    need(ws >= TR_LIMITS.site[0] && ws <= TR_LIMITS.site[1], `frame ${n}: text_site is ${ws} words, must be ${TR_LIMITS.site.join('-')}`);
+    const wi = words(f.text_ig);
+    need(wi >= 1 && wi <= TR_LIMITS.ig, `frame ${n}: text_ig is ${wi} words, must be 1-${TR_LIMITS.ig}`);
+    if (f.svg_ig) {
+      need(/viewBox="0 0 1080 1350"/.test(f.svg_ig), `frame ${n}: svg_ig needs viewBox="0 0 1080 1350"`);
+      need(!UNSAFE_SVG.test(f.svg_ig), `frame ${n}: svg_ig contains script, event handler, foreignObject or external link`);
+      need(sameText(f.svg_ig, f.text_ig), `frame ${n}: svg_ig text does not contain text_ig verbatim`);
+    }
+  });
+  need(t.ig_caption && !/#/.test(t.ig_caption), 'ig_caption missing or contains a hashtag');
+  if (t.hashtags) need(Array.isArray(t.hashtags) && t.hashtags.length >= 1 && t.hashtags.length <= 5, 'hashtags: 1 to 5');
+  const en = t.engagement;
+  if (!en) e.push('engagement missing');
+  else {
+    const wq = words(en.question);
+    need(wq >= 1 && wq <= TR_LIMITS.ig, `engagement.question is ${wq} words, must be 1-${TR_LIMITS.ig}`);
+    need(en.alt, 'engagement.alt missing');
+    if (en.svg_ig) {
+      need(/viewBox="0 0 1080 1350"/.test(en.svg_ig), 'engagement.svg_ig needs viewBox="0 0 1080 1350"');
+      need(!UNSAFE_SVG.test(en.svg_ig), 'engagement.svg_ig contains script, event handler, foreignObject or external link');
+      need(sameText(en.svg_ig, en.question), 'engagement.svg_ig text does not contain engagement.question verbatim');
+    }
+  }
+  return e;
+}
+
+// Turkish site layer: site.tr = { enabled, tagline, intro, badges{label, blurb}, categories{slug:{name, blurb}}, ui{}, about?, calendar? }
+function validateSiteTr() {
+  const e = [];
+  const need = (ok, msg) => { if (!ok) e.push(msg); };
+  need(TR.tagline, 'tagline missing');
+  need(TR.intro, 'intro missing');
+  for (const b of BADGES) {
+    need(TR.badges?.[b]?.label, `badges.${b}.label missing`);
+    need(TR.badges?.[b]?.blurb, `badges.${b}.blurb missing`);
+  }
+  for (const [slug] of CATEGORIES) {
+    need(TR.categories?.[slug]?.name, `categories.${slug}.name missing`);
+    need(TR.categories?.[slug]?.blurb, `categories.${slug}.blurb missing`);
+  }
+  for (const k of ['about', 'calendar']) {
+    if (TR[k]) need(TR[k].title && Array.isArray(TR[k].paragraphs) && TR[k].paragraphs.length, `${k}: title and paragraphs required`);
   }
   return e;
 }
@@ -107,35 +176,98 @@ function validate(card) {
 const problems = [];
 for (const c of cards) {
   if (STRICT || c.status === 'yayında') validate(c).forEach((m) => problems.push(`${c._file}: ${m}`));
+  if (c.tr && (STRICT || (c.status === 'yayında' && c.tr.status === 'yayında'))) {
+    validateTr(c).forEach((m) => problems.push(`${c._file} [tr]: ${m}`));
+  }
 }
+if (TR && (STRICT || TR.enabled)) validateSiteTr().forEach((m) => problems.push(`site.json [tr]: ${m}`));
 if (problems.length) {
   console.error(`${STRICT ? 'STRICT CHECK FAILED' : 'BUILD FAILED. A card marked "yayında"'} does not meet the schema:\n  ` + problems.join('\n  '));
   process.exit(1);
 }
-const visible = cards.filter((c) => PREVIEW || c.status === 'yayında');
-console.log(`cards: ${cards.length} total, ${visible.length} in this build (${PREVIEW ? 'PREVIEW' : 'PRODUCTION'})${STRICT ? ', strict check passed' : ''}`);
+const visibleEn = cards.filter((c) => PREVIEW || c.status === 'yayında');
+
+// Turkish view of a card: Turkish text laid over the shared English record.
+const localize = (c) => ({
+  ...c,
+  title: c.tr.title,
+  badge_reason: c.tr.badge_reason,
+  frames: c.frames.map((f, i) => ({ ...f, ...c.tr.frames[i], n: f.n, svg: f.svg, svg_ig: c.tr.frames[i].svg_ig ?? f.svg_ig })),
+  engagement: { ...c.engagement, ...c.tr.engagement, svg: c.engagement?.svg, svg_ig: c.tr.engagement?.svg_ig ?? c.engagement?.svg_ig },
+  ig_caption: c.tr.ig_caption,
+  hashtags: c.tr.hashtags ?? c.hashtags
+});
+const visibleTr = TR && (PREVIEW || TR.enabled)
+  ? cards.filter((c) => c.tr && (PREVIEW || (c.status === 'yayında' && c.tr.status === 'yayında'))).map(localize)
+  : [];
+const trActive = visibleTr.length > 0;
+console.log(`cards: ${cards.length} total, ${visibleEn.length} in this build (${PREVIEW ? 'PREVIEW' : 'PRODUCTION'})${STRICT ? ', strict check passed' : ''}${
+  TR ? `; Turkish: ${visibleTr.length} cards${trActive ? '' : ' (layer dormant)'}` : ''}`);
 if (CHECK_ONLY) process.exit(0);
 
+// ---------- language context ----------
+const UI_EN = {
+  random: 'Random paradox ⤳', randomNav: 'Random', randomTitle: 'Random paradox',
+  randomDesc: 'Open a random paradox.',
+  randomBody: 'Picking one for you… {link} if nothing happens.', randomLink: 'Open the first paradox',
+  all: 'All', categories: 'Categories', why: 'Why this badge?', whyWaiting: 'Waiting for the badge note.',
+  sources: 'Sources', empty: 'Nothing here yet.', soon: 'The first paradox lands soon.',
+  badgeTitle: '{label} paradoxes', cardDesc: "{title}, explained like you're five.",
+  prev: '← Before', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
+  prevAria: 'Previous frame', nextAria: 'Next frame'
+};
+const LANG_NAME = { en: 'English', tr: 'Türkçe' };
+let LANG = 'en';
+let PFX = '';
+let site = SITE_EN;
+let ui = UI_EN;
+let CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: key, blurb }));
+let visible = visibleEn;
+const u = (p) => PFX + p;
+function useLang(lang) {
+  LANG = lang;
+  PFX = lang === 'en' ? '' : `/${lang}`;
+  if (lang === 'en') {
+    site = SITE_EN;
+    ui = UI_EN;
+    CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: key, blurb }));
+    visible = visibleEn;
+  } else {
+    site = {
+      ...SITE_EN,
+      tagline: TR.tagline,
+      intro: TR.intro,
+      badges: Object.fromEntries(BADGES.map((b) => [b, { ...SITE_EN.badges[b], ...TR.badges[b] }])),
+      about: TR.about ?? null,
+      calendar: TR.calendar ?? null
+    };
+    ui = { ...UI_EN, ...(TR.ui ?? {}) };
+    CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: TR.categories?.[slug]?.name ?? key, blurb: TR.categories?.[slug]?.blurb ?? blurb }));
+    visible = visibleTr;
+  }
+}
+const catLabel = (key) => CATS.find((c) => c.key === key)?.name ?? key;
+
 // ---------- templates ----------
-const pageVisible = (p) => PREVIEW || !p.draft;
+const pageVisible = (p) => !!p && (PREVIEW || !p.draft);
 const nav = () => {
   const items = [
-    ...BADGES.map((b) => [`/${b}/`, site.badges[b].label]),
-    ...(visible.length ? [['/random/', 'Random']] : []),
-    ...(pageVisible(site.about) ? [['/about/', 'About']] : []),
-    ...(pageVisible(site.calendar) ? [['/calendar/', 'Calendar']] : [])
+    ...BADGES.map((b) => [u(`/${b}/`), site.badges[b].label]),
+    ...(visible.length ? [[u('/random/'), ui.randomNav]] : []),
+    ...(pageVisible(site.about) ? [[u('/about/'), site.about.title]] : []),
+    ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : [])
   ];
-  return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('');
+  return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('') + '<!--LANGSWITCH-->';
 };
 
 const layout = ({ title, description, path, body }) => `<!doctype html>
-<html lang="en">
+<html lang="${LANG}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="canonical" href="${SITE_URL}${path}">`}
+${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="canonical" href="${SITE_URL}${PFX}${path}">`}<!--HREFLANG-->
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
@@ -146,7 +278,7 @@ ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="can
 </head>
 <body>
 ${PREVIEW ? '<div class="preview">PREVIEW BUILD · drafts visible · not for deploy</div>' : ''}
-<header class="top"><a class="brand" href="/">WHAT IS PARADOX?</a><nav>${nav()}</nav></header>
+<header class="top"><a class="brand" href="${u('/')}">WHAT IS PARADOX?</a><nav>${nav()}</nav></header>
 <main>
 ${body}
 </main>
@@ -160,7 +292,7 @@ const badgePill = (b) =>
   `<span class="pill pill-${b}" title="${esc(site.badges[b].blurb)}"><span aria-hidden="true">${site.badges[b].glyph}</span> ${esc(site.badges[b].label)}</span>`;
 
 const cardRow = (c) =>
-  `<li><a href="/p/${c.slug}/"><span class="row-title">${esc(c.title)}</span> ${badgePill(c.badge)}${
+  `<li><a href="${u(`/p/${c.slug}/`)}"><span class="row-title">${esc(c.title)}</span> ${badgePill(c.badge)}${
     PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
 
 const DAY = { Tuesday: 0, Thursday: 1, Saturday: 2 };
@@ -171,11 +303,11 @@ const slotKey = (c) => {
 const bySlot = (list) => [...list].sort((a, b) => slotKey(a) - slotKey(b));
 const thumb = (c) => (c.frames[0]?.svg ?? '').replace(/ id="(art|text)"/g, '');
 const cardTile = (c) =>
-  `<li><a class="tile" href="/p/${c.slug}/"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span>${badgePill(c.badge)}${
+  `<li><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span>${badgePill(c.badge)}${
     PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
 const grid = (list) => `<ul class="grid">${bySlot(list).map(cardTile).join('')}</ul>`;
 const randomButton = () =>
-  visible.length ? `<p class="rand"><a class="btn" href="/random/" data-random>Random paradox ⤳</a></p>` : '';
+  visible.length ? `<p class="rand"><a class="btn" href="${u('/random/')}" data-random>${esc(ui.random)}</a></p>` : '';
 
 function frameHtml(f) {
   const n = f.n;
@@ -186,20 +318,24 @@ function frameHtml(f) {
   return `<figure class="frame"><div class="art" role="img" aria-label="${esc(f.alt)}">${f.svg}</div><figcaption>${esc(f.text_site)}</figcaption></figure>`;
 }
 
+// Button labels for deck.js; English is built into the script, so English pages carry no extra attributes.
+const deckAttrs = () => LANG === 'en' ? '' :
+  ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-swipe="${esc(ui.swipe)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
+
 function cardPage(c) {
   const sources = c.sources
     .map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.title)}</a>` : esc(s.title)}</li>`)
     .join('');
   const body = `<article>
-<p class="meta">${badgePill(c.badge)} <a class="cat" href="/c/${catSlug(c.category)}/">${esc(c.category)}</a>${PREVIEW ? ` <span class="draft">${esc(c.status)}</span> <a class="cat" href="/ig/${c.slug}/">Instagram preview</a>` : ''}</p>
+<p class="meta">${badgePill(c.badge)} <a class="cat" href="${u(`/c/${catSlug(c.category)}/`)}">${esc(catLabel(c.category))}</a>${PREVIEW && LANG === 'en' ? ` <span class="draft">${esc(c.status)}</span> <a class="cat" href="/ig/${c.slug}/">Instagram preview</a>` : (PREVIEW ? ` <span class="draft">${esc(c.tr?.status ?? c.status)}</span>` : '')}</p>
 <h1>${esc(c.title)}</h1>
-<div class="deck" data-deck><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
-<aside class="why"><h2>Why this badge?</h2><p>${c.badge_reason ? esc(c.badge_reason) : '<em>Waiting for the badge note.</em>'}</p></aside>
-<section class="sources"><h2>Sources</h2><ul>${sources}</ul></section>
+<div class="deck" data-deck${deckAttrs()}><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
+<aside class="why"><h2>${esc(ui.why)}</h2><p>${c.badge_reason ? esc(c.badge_reason) : `<em>${esc(ui.whyWaiting)}</em>`}</p></aside>
+<section class="sources"><h2>${esc(ui.sources)}</h2><ul>${sources}</ul></section>
 </article>`;
   return layout({
     title: `${c.title} · WHAT IS PARADOX?`,
-    description: c.frames[0]?.text_site ? c.frames[0].text_site.slice(0, 155) : `${c.title}, explained like you're five.`,
+    description: c.frames[0]?.text_site ? c.frames[0].text_site.slice(0, 155) : ui.cardDesc.replace('{title}', c.title),
     path: `/p/${c.slug}/`,
     body
   });
@@ -226,21 +362,21 @@ function igPage(c) {
 }
 
 const tabs = (current) => {
-  const used = CATEGORIES.filter(([, name]) => visible.some((c) => c.category === name));
+  const used = CATS.filter((x) => visible.some((c) => c.category === x.key));
   if (!used.length) return '';
   const item = (href, label, key) => `<a href="${href}"${current === key ? ' aria-current="page"' : ''}>${esc(label)}</a>`;
-  return `<nav class="tabs" aria-label="Categories">${item('/', 'All', 'all')}${used.map(([slug, name]) => item(`/c/${slug}/`, name, slug)).join('')}</nav>`;
+  return `<nav class="tabs" aria-label="${esc(ui.categories)}">${item(u('/'), ui.all, 'all')}${used.map((x) => item(u(`/c/${x.slug}/`), x.name, x.slug)).join('')}</nav>`;
 };
 
-function categoryPage([slug, name, blurb]) {
-  const list = visible.filter((c) => c.category === name);
-  const body = `<h1>${esc(name)}</h1><p class="blurb">${esc(blurb)}</p>${tabs(slug)}${randomButton()}${grid(list)}`;
-  return layout({ title: `${name} · WHAT IS PARADOX?`, description: blurb, path: `/c/${slug}/`, body });
+function categoryPage(cat) {
+  const list = visible.filter((c) => c.category === cat.key);
+  const body = `<h1>${esc(cat.name)}</h1><p class="blurb">${esc(cat.blurb)}</p>${tabs(cat.slug)}${randomButton()}${grid(list)}`;
+  return layout({ title: `${cat.name} · WHAT IS PARADOX?`, description: cat.blurb, path: `/c/${cat.slug}/`, body });
 }
 
 function homePage() {
   const body = `<section class="hero"><h1>${esc(site.tagline)}</h1><p>${esc(site.intro)}</p></section>
-${visible.length ? '' : '<p class="soon">The first paradox lands soon.</p>'}
+${visible.length ? '' : `<p class="soon">${esc(ui.soon)}</p>`}
 ${tabs('all')}
 ${randomButton()}
 ${visible.length ? grid(visible) : ''}`;
@@ -249,15 +385,16 @@ ${visible.length ? grid(visible) : ''}`;
 
 function randomPage() {
   const slugs = visible.map((c) => c.slug);
-  const body = `<h1>Random paradox</h1><p>Picking one for you… <a href="/p/${slugs[0]}/">Open the first paradox</a> if nothing happens.</p><div hidden data-slugs="${slugs.join(',')}"></div><script src="/random.js" defer></script>`;
-  return layout({ title: 'Random paradox · WHAT IS PARADOX?', description: 'Open a random paradox.', path: '/random/', body });
+  const link = `<a href="${u(`/p/${slugs[0]}/`)}">${esc(ui.randomLink)}</a>`;
+  const body = `<h1>${esc(ui.randomTitle)}</h1><p>${esc(ui.randomBody).replace('{link}', () => link)}</p><div hidden data-slugs="${slugs.join(',')}"${LANG === 'en' ? '' : ` data-prefix="${PFX}"`}></div><script src="/random.js" defer></script>`;
+  return layout({ title: `${ui.randomTitle} · WHAT IS PARADOX?`, description: ui.randomDesc, path: '/random/', body });
 }
 
 function badgePage(b) {
   const list = visible.filter((c) => c.badge === b);
   const body = `<h1>${badgePill(b)}</h1><p class="blurb">${esc(site.badges[b].blurb)}</p>${
-    list.length ? grid(list) : '<p class="empty">Nothing here yet.</p>'}`;
-  return layout({ title: `${site.badges[b].label} paradoxes · WHAT IS PARADOX?`, description: site.badges[b].blurb, path: `/${b}/`, body });
+    list.length ? grid(list) : `<p class="empty">${esc(ui.empty)}</p>`}`;
+  return layout({ title: `${ui.badgeTitle.replace('{label}', site.badges[b].label)} · WHAT IS PARADOX?`, description: site.badges[b].blurb, path: `/${b}/`, body });
 }
 
 function textPage(key, path, extra = '') {
@@ -269,11 +406,11 @@ function textPage(key, path, extra = '') {
 }
 
 const calendarExtra = () => {
-  const rows = visible.map((c) => `<li><a href="/p/${c.slug}/">${esc(c.title)}</a> ${badgePill(c.badge)} <span class="cat">${esc(c.slot)}</span></li>`).join('');
+  const rows = visible.map((c) => `<li><a href="${u(`/p/${c.slug}/`)}">${esc(c.title)}</a> ${badgePill(c.badge)} <span class="cat">${esc(c.slot)}</span></li>`).join('');
   return rows ? `<ul class="list">${rows}</ul>` : '';
 };
 
-const notFound = layout({
+const notFoundPage = () => layout({
   title: 'Not found · WHAT IS PARADOX?',
   description: 'This page does not exist.',
   path: '/404.html',
@@ -357,26 +494,56 @@ const out = (rel, data) => {
   mkdirSync(dirname(p), { recursive: true });
   writeFileSync(p, data);
 };
-out('index.html', homePage());
-out('404.html', notFound);
-if (visible.length) out('random/index.html', randomPage());
+
+// Render every language into memory first, so each page can link to its counterpart (language switch + hreflang).
+const pages = { en: new Map(), tr: new Map() };
+const sitemapPaths = { en: [], tr: [] };
+function renderSite() {
+  const emit = (rel, html) => pages[LANG].set(rel, html);
+  emit('index.html', homePage());
+  if (LANG === 'en') emit('404.html', notFoundPage());
+  if (visible.length) emit('random/index.html', randomPage());
+  for (const b of BADGES) emit(`${b}/index.html`, badgePage(b));
+  for (const c of CATS) if (visible.some((v) => v.category === c.key)) emit(`c/${c.slug}/index.html`, categoryPage(c));
+  for (const c of visible) emit(`p/${c.slug}/index.html`, cardPage(c));
+  if (pageVisible(site.about)) emit('about/index.html', textPage('about', '/about/'));
+  if (pageVisible(site.calendar)) emit('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
+  if (PREVIEW && LANG === 'en') for (const c of visible) emit(`ig/${c.slug}/index.html`, igPage(c));
+  sitemapPaths[LANG] = ['/', ...BADGES.map((b) => `/${b}/`),
+    ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
+    ...visible.map((c) => `/p/${c.slug}/`)].map(u);
+}
+const langs = trActive ? ['en', 'tr'] : ['en'];
+for (const lang of langs) { useLang(lang); renderSite(); }
+
+const OTHER = { en: 'tr', tr: 'en' };
+const PREFIX = { en: '', tr: '/tr' };
+for (const lang of langs) {
+  const other = OTHER[lang];
+  for (const [rel, html] of pages[lang]) {
+    const paired = rel.endsWith('index.html') && pages[other].has(rel);
+    const path = '/' + rel.replace(/index\.html$/, '');
+    let switchLink = '';
+    let hreflang = '';
+    if (paired) {
+      switchLink = `<a class="lang" href="${PREFIX[other]}${path}" hreflang="${other}" lang="${other}">${LANG_NAME[other]}</a>`;
+      if (!PREVIEW) {
+        hreflang = ['en', 'tr'].map((l) => `\n<link rel="alternate" hreflang="${l}" href="${SITE_URL}${PREFIX[l]}${path}">`).join('') +
+          `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}${path}">`;
+      }
+    }
+    out(`${lang === 'en' ? '' : 'tr/'}${rel}`, html.replace('<!--LANGSWITCH-->', () => switchLink).replace('<!--HREFLANG-->', () => hreflang));
+  }
+}
 out('style.css', css);
-for (const b of BADGES) out(`${b}/index.html`, badgePage(b));
-for (const c of CATEGORIES) if (visible.some((v) => v.category === c[1])) out(`c/${c[0]}/index.html`, categoryPage(c));
-for (const c of visible) out(`p/${c.slug}/index.html`, cardPage(c));
-if (pageVisible(site.about)) out('about/index.html', textPage('about', '/about/'));
-if (pageVisible(site.calendar)) out('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
 
 if (PREVIEW) {
-  for (const c of visible) out(`ig/${c.slug}/index.html`, igPage(c));
   out('robots.txt', 'User-agent: *\nDisallow: /\n');
 } else {
-  const urls = ['/', ...BADGES.map((b) => `/${b}/`),
-    ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
-    ...visible.map((c) => `/p/${c.slug}/`)];
+  const urls = [...sitemapPaths.en, ...sitemapPaths.tr];
   out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`);
   out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
-    urls.map((u) => `  <url><loc>${SITE_URL}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+    urls.map((p) => `  <url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
 }
 const pub = join(ROOT, 'public');
 if (existsSync(pub)) cpSync(pub, DIST, { recursive: true });

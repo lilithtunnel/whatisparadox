@@ -10,11 +10,23 @@
 
   var bar = document.createElement('div');
   bar.className = 'deck-bar';
+  // Labels: English defaults, overridden by data-l-* attributes on the deck (set on translated pages).
+  var L = deck.dataset || {};
+  var T = {
+    prev: L.lPrev || '\u2190 Before', next: L.lNext || 'Next \u2192',
+    scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view',
+    prevAria: L.lPrevAria || 'Previous frame', nextAria: L.lNextAria || 'Next frame'
+  };
   bar.innerHTML =
-    '<button type="button" data-prev aria-label="Previous frame">← Before</button>' +
-    '<button type="button" data-mode aria-pressed="false">Scroll view</button>' +
-    '<button type="button" data-next aria-label="Next frame">Next →</button>' +
+    '<button type="button" data-prev></button>' +
+    '<button type="button" data-mode aria-pressed="false"></button>' +
+    '<button type="button" data-next></button>' +
     '<span class="deck-count sr-only" aria-live="polite"></span>';
+  bar.querySelector('[data-prev]').textContent = T.prev;
+  bar.querySelector('[data-prev]').setAttribute('aria-label', T.prevAria);
+  bar.querySelector('[data-next]').textContent = T.next;
+  bar.querySelector('[data-next]').setAttribute('aria-label', T.nextAria);
+  bar.querySelector('[data-mode]').textContent = T.scroll;
   deck.insertBefore(bar, frames);
 
   var prev = bar.querySelector('[data-prev]');
@@ -37,7 +49,7 @@
   function setSwipe(on) {
     deck.classList.toggle('is-swipe', on);
     prev.style.visibility = next.style.visibility = on ? 'visible' : 'hidden';
-    modeBtn.textContent = on ? 'Scroll view' : 'Swipe view';
+    modeBtn.textContent = on ? T.scroll : T.swipe;
     modeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
     if (on) { frames.scrollLeft = 0; update(); }
   }

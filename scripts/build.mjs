@@ -1,17 +1,20 @@
 // whatisparadox.com static build. No dependencies.
 // Reads content/cards/*.json + content/site.json, writes dist/.
 //   node scripts/build.mjs            production: only status "yayında" cards, validated, build fails on errors
-//   PREVIEW=1 node scripts/build.mjs  preview: drafts included, noindex everywhere, never deploy this output
+//   node scripts/build.mjs --preview  (or PREVIEW=1) preview: drafts included, noindex everywhere, never deploy this output
 //   node scripts/build.mjs --check    validate only, write nothing
+//   node scripts/build.mjs --strict   validate ALL cards (drafts too) against the publish gate, write nothing
+// Output: dist/ (production), dist-preview/ (preview). Override with OUT=<dir>.
 
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DIST = join(ROOT, 'dist');
-const PREVIEW = process.env.PREVIEW === '1';
-const CHECK_ONLY = process.argv.includes('--check');
+const PREVIEW = process.env.PREVIEW === '1' || process.argv.includes('--preview');
+const DIST = join(ROOT, process.env.OUT || (PREVIEW ? 'dist-preview' : 'dist'));
+const CHECK_ONLY = process.argv.includes('--check') || process.argv.includes('--strict');
+const STRICT = process.argv.includes('--strict'); // validate every card, drafts included
 const SITE_URL = 'https://whatisparadox.com';
 const BADGES = ['solved', 'debated', 'open'];
 
@@ -57,20 +60,33 @@ function validate(card) {
     const wi = words(f.text_ig);
     need(wi >= 1 && wi <= 30, `frame ${n}: text_ig is ${wi} words, must be 1-30`);
   });
-  need(!card.hashtags || card.hashtags.length <= 5, 'hashtags: at most 5');
+  need(Array.isArray(card.hashtags) && card.hashtags.length >= 1 && card.hashtags.length <= 5, 'hashtags: 1 to 5');
+  need(card.ig_caption && !/#/.test(card.ig_caption), 'ig_caption missing or contains a hashtag (hashtags live in hashtags[])');
+  const en = card.engagement;
+  if (!en) e.push('engagement missing');
+  else {
+    const wq = words(en.question);
+    need(wq >= 1 && wq <= 30, `engagement.question is ${wq} words, must be 1-30`);
+    need(en.alt, 'engagement.alt missing');
+    if (!en.svg) e.push('engagement.svg missing');
+    else {
+      need(/viewBox="0 0 1080 1080"/.test(en.svg), 'engagement.svg needs viewBox="0 0 1080 1080"');
+      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(en.svg), 'engagement.svg contains script, event handler, foreignObject or external link');
+    }
+  }
   return e;
 }
 
 const problems = [];
 for (const c of cards) {
-  if (c.status === 'yayında') validate(c).forEach((m) => problems.push(`${c._file}: ${m}`));
+  if (STRICT || c.status === 'yayında') validate(c).forEach((m) => problems.push(`${c._file}: ${m}`));
 }
 if (problems.length) {
-  console.error('BUILD FAILED. A card marked "yayında" does not meet the schema:\n  ' + problems.join('\n  '));
+  console.error(`${STRICT ? 'STRICT CHECK FAILED' : 'BUILD FAILED. A card marked "yayında"'} does not meet the schema:\n  ` + problems.join('\n  '));
   process.exit(1);
 }
 const visible = cards.filter((c) => PREVIEW || c.status === 'yayında');
-console.log(`cards: ${cards.length} total, ${visible.length} in this build (${PREVIEW ? 'PREVIEW' : 'PRODUCTION'})`);
+console.log(`cards: ${cards.length} total, ${visible.length} in this build (${PREVIEW ? 'PREVIEW' : 'PRODUCTION'})${STRICT ? ', strict check passed' : ''}`);
 if (CHECK_ONLY) process.exit(0);
 
 // ---------- templates ----------
@@ -129,7 +145,7 @@ function cardPage(c) {
     .map((s) => `<li>${s.url ? `<a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.title)}</a>` : esc(s.title)}</li>`)
     .join('');
   const body = `<article>
-<p class="meta">${badgePill(c.badge)} <span class="cat">${esc(c.category)}</span>${PREVIEW ? ` <span class="draft">${esc(c.status)}</span>` : ''}</p>
+<p class="meta">${badgePill(c.badge)} <span class="cat">${esc(c.category)}</span>${PREVIEW ? ` <span class="draft">${esc(c.status)}</span> <a class="cat" href="/ig/${c.slug}/">Instagram preview</a>` : ''}</p>
 <h1>${esc(c.title)}</h1>
 <div class="frames">${c.frames.map(frameHtml).join('')}</div>
 <aside class="why"><h2>Why this badge?</h2><p>${c.badge_reason ? esc(c.badge_reason) : '<em>Waiting for the badge note.</em>'}</p></aside>
@@ -141,6 +157,26 @@ function cardPage(c) {
     path: `/p/${c.slug}/`,
     body
   });
+}
+
+const IG_BADGE_GLYPH = { solved: '●', debated: '◐', open: '○' };
+function igFrame(c, i) {
+  const f = c.frames[i];
+  if (!f.svg) return `<div class="ig ig-empty">Frame ${i + 1}: waiting</div>`;
+  const badge = i === 6 ? `<span class="ig-badge">${IG_BADGE_GLYPH[c.badge]} ${esc(site.badges[c.badge].label)}</span>` : '';
+  return `<div class="ig"><div class="ig-art">${f.svg}</div><p class="ig-text">${esc(f.text_ig)}</p>${badge}<span class="ig-n">${i + 1}/8</span></div>`;
+}
+function igPage(c) {
+  const en = c.engagement;
+  const frame8 = en?.svg
+    ? `<div class="ig ig-full"><div class="ig-art-full">${en.svg}</div><p class="ig-q">${esc(en.question)}</p><span class="ig-n">8/8</span></div>`
+    : '<div class="ig ig-empty">Frame 8: waiting</div>';
+  const tags = (c.hashtags ?? []).join(' ');
+  const body = `<h1>Instagram preview: ${esc(c.title)}</h1>
+<p class="draft-note">Preview only. Frames are 1080×1080. Frames 1-7 = art + text_ig; frame 7 carries the badge; frame 8 = engagement illustration with the question laid over its empty top.</p>
+<div class="igrow">${[0, 1, 2, 3, 4, 5, 6].map((i) => igFrame(c, i)).join('')}${frame8}</div>
+<h2>Caption</h2><p>${esc(c.ig_caption ?? '')}</p><p class="cat">${esc(tags)}</p>`;
+  return layout({ title: `IG preview · ${c.title}`, description: 'Instagram preview', path: `/ig/${c.slug}/`, body });
 }
 
 function homePage() {
@@ -215,6 +251,16 @@ figcaption{margin-top:.75rem}
 .draft{border:1px dashed var(--mute);color:var(--mute);border-radius:4px;padding:0 .4rem;font-size:.75rem}
 .draft-note{border:1px dashed var(--mute);color:var(--mute);padding:.5rem .75rem;font-size:.85rem}
 .preview{background:var(--fg);color:var(--bg);text-align:center;font:600 .75rem system-ui;padding:.35rem;letter-spacing:.04em}
+main:has(.igrow){max-width:1180px}
+.igrow{display:flex;flex-direction:column;gap:2rem;overflow-x:auto}
+.ig{position:relative;flex:none;width:1080px;height:1080px;background:#F6F3EC;color:#1E1E1E;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ig-art{position:absolute;left:150px;top:24px;width:780px;height:780px}.ig-art svg{width:100%;height:100%;display:block}
+.ig-text{position:absolute;left:80px;right:80px;top:820px;margin:0;font-size:40px;line-height:1.3;text-align:center}
+.ig-badge{position:absolute;left:48px;top:48px;border:3px solid #1E1E1E;border-radius:999px;padding:6px 26px;font-size:34px}
+.ig-n{position:absolute;right:40px;bottom:28px;font-size:28px;color:#666}
+.ig-art-full{position:absolute;inset:0}.ig-art-full svg{width:100%;height:100%;display:block}
+.ig-q{position:absolute;left:90px;right:90px;top:70px;margin:0;font-size:50px;line-height:1.28;font-weight:600;text-align:center}
+.ig-empty{display:grid;place-items:center;border:2px dashed #999}
 .foot{max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 3rem;color:var(--mute);font-size:.8rem;border-top:1px solid var(--line)}
 @media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}}
 `;
@@ -235,6 +281,7 @@ if (pageVisible(site.about)) out('about/index.html', textPage('about', '/about/'
 if (pageVisible(site.calendar)) out('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
 
 if (PREVIEW) {
+  for (const c of visible) out(`ig/${c.slug}/index.html`, igPage(c));
   out('robots.txt', 'User-agent: *\nDisallow: /\n');
 } else {
   const urls = ['/', ...BADGES.map((b) => `/${b}/`),
@@ -246,4 +293,4 @@ if (PREVIEW) {
 }
 const pub = join(ROOT, 'public');
 if (existsSync(pub)) cpSync(pub, DIST, { recursive: true });
-console.log('dist/ written');
+console.log(`${DIST.split('/').pop()}/ written`);

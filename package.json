@@ -2,13 +2,17 @@
   "name": "whatisparadox",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "check": "node scripts/build.mjs --check",
+    "check:strict": "node scripts/build.mjs --strict",
     "build": "node scripts/build.mjs",
-    "build:preview": "PREVIEW=1 node scripts/build.mjs",
-    "preview": "PREVIEW=1 node scripts/build.mjs && wrangler dev",
-    "deploy": "wrangler deploy"
+    "build:preview": "node scripts/build.mjs --preview",
+    "preview": "node scripts/build.mjs --preview && wrangler dev -c wrangler.preview.jsonc",
+    "deploy": "wrangler deploy",
+    "deploy:preview": "wrangler deploy -c wrangler.preview.jsonc"
   },
   "devDependencies": {
     "wrangler": "^4"

@@ -249,7 +249,7 @@ main{max-width:42rem;margin:0 auto;padding:.75rem 1.25rem 4rem}
 .top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:baseline;justify-content:space-between;max-width:42rem;margin:0 auto;padding:.75rem 1.25rem}
 .top nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.9rem}
 .top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--accent)}
-.brand{font:700 1.05rem Georgia,"Times New Roman",serif;text-decoration:none;letter-spacing:.08em}
+.brand{font:700 1.7rem Georgia,"Times New Roman",serif;text-decoration:none;letter-spacing:.08em}
 h1{font:700 2rem/1.2 Georgia,"Times New Roman",serif;margin:.3rem 0 .6rem}
 h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}
 .hero h1{font-size:2.4rem}.hero p{color:var(--mute)}

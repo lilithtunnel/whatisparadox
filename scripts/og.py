@@ -34,7 +34,7 @@ def card_html(c):
             f'<div class="pill {b}">{GLYPH[b]}{BADGE[b]}</div></div>')
 
 default = (f'<style>{CSS}body{{justify-content:center}}</style><div class="def" style="display:flex">'
-           '<div class="brand">WHAT IS PARADOX?</div><p>Every paradox, explained like you&rsquo;re five.</p></div>')
+           '<div class="brand">WHAT IS PARADOX?</div><p>Every paradox, explained simply.</p></div>')
 
 with sync_playwright() as p:
     br = p.chromium.launch(); pg = br.new_page(viewport={'width': 1200, 'height': 630})

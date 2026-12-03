@@ -212,7 +212,7 @@ const UI_EN = {
   randomBody: 'Picking one for you… {link} if nothing happens.', randomLink: 'Open the first paradox',
   all: 'All', categories: 'Categories', why: 'Why this badge?', whyWaiting: 'Waiting for the badge note.',
   sources: 'Sources', nextParadox: 'Next paradox', empty: 'Nothing here yet.', soon: 'The first paradox lands soon.',
-  badgeTitle: '{label} paradoxes', cardDesc: "{title}, explained like you're five.",
+  badgeTitle: '{label} paradoxes', cardDesc: '{title}, explained simply.',
   prev: '← Back', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
   prevAria: 'Previous frame', nextAria: 'Next frame'
 };
@@ -410,7 +410,7 @@ function categoryPage(cat) {
 }
 
 function homePage() {
-  const body = `<section class="hero"><h1>${esc(site.tagline)}</h1><p>${esc(site.intro)}</p></section>
+  const body = `<section class="hero"><h1>${esc(site.tagline).replace(/, /, ',<br>')}</h1><p>${esc(site.intro)}</p></section>
 ${visible.length ? '' : `<p class="soon">${esc(ui.soon)}</p>`}
 ${tabs('all')}
 ${randomButton()}

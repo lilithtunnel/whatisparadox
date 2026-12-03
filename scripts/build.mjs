@@ -238,8 +238,8 @@ const notFound = layout({
   body: '<h1>Not found</h1><p>This page does not exist. <a href="/">Back to the start.</a></p>'
 });
 
-const css = `:root{--bg:#F6F3EC;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#1b1a17;--fg:#e8e3d6;--mute:#9a9588;--line:#34322c}}
+const css = `:root{--bg:#F9D6E4;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#3a1c2a;--fg:#e8e3d6;--mute:#9a9588;--line:#34322c}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}

@@ -32,6 +32,10 @@ const words = (s) => (String(s ?? '').match(/[\p{L}\p{N}][\p{L}\p{N}'’/.-]*/gu
 const isUrl = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
 
 // ---------- schema validation (sema.md v0.2 §6) ----------
+// Visible text of an SVG, normalised, so we can check the baked-in text matches the source field.
+const norm = (t) => String(t).toLowerCase().replace(/[^\p{L}\p{N}\/]+/gu, '');
+const svgText = (svg) => norm([...svg.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/g)].map((m) => m[1].replace(/<[^>]+>/g, ' ')).join(' '));
+const sameText = (svg, text) => svgText(svg).includes(norm(text));
 function validate(card) {
   const e = [];
   const need = (ok, msg) => { if (!ok) e.push(msg); };
@@ -54,6 +58,13 @@ function validate(card) {
       need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(f.svg),
         `frame ${n}: svg contains script, event handler, foreignObject or external link`);
     }
+    if (!f.svg_ig) { e.push(`frame ${n}: svg_ig missing`); }
+    else {
+      need(/viewBox="0 0 1080 1350"/.test(f.svg_ig), `frame ${n}: svg_ig needs viewBox="0 0 1080 1350"`);
+      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(f.svg_ig),
+        `frame ${n}: svg_ig contains script, event handler, foreignObject or external link`);
+      need(sameText(f.svg_ig, f.text_ig), `frame ${n}: svg_ig text does not contain text_ig verbatim`);
+    }
     need(f.alt, `frame ${n}: alt missing`);
     const ws = words(f.text_site);
     need(ws >= 40 && ws <= 50, `frame ${n}: text_site is ${ws} words, must be 40-50`);
@@ -68,6 +79,12 @@ function validate(card) {
     const wq = words(en.question);
     need(wq >= 1 && wq <= 30, `engagement.question is ${wq} words, must be 1-30`);
     need(en.alt, 'engagement.alt missing');
+    if (!en.svg_ig) e.push('engagement.svg_ig missing');
+    else {
+      need(/viewBox="0 0 1080 1350"/.test(en.svg_ig), 'engagement.svg_ig needs viewBox="0 0 1080 1350"');
+      need(!/<script|<foreignObject|\son[a-z]+\s*=|javascript:|href\s*=\s*["']https?:/i.test(en.svg_ig), 'engagement.svg_ig contains script, event handler, foreignObject or external link');
+      need(sameText(en.svg_ig, en.question), 'engagement.svg_ig text does not contain engagement.question verbatim');
+    }
     if (!en.svg) e.push('engagement.svg missing');
     else {
       need(/viewBox="0 0 1080 1080"/.test(en.svg), 'engagement.svg needs viewBox="0 0 1080 1080"');
@@ -163,18 +180,18 @@ function cardPage(c) {
 const IG_BADGE_GLYPH = { solved: '●', debated: '◐', open: '○' };
 function igFrame(c, i) {
   const f = c.frames[i];
-  if (!f.svg) return `<div class="ig ig-empty">Frame ${i + 1}: waiting</div>`;
+  if (!f.svg_ig) return `<div class="ig ig-empty">Frame ${i + 1}: waiting</div>`;
   const badge = i === 6 ? `<span class="ig-badge">${IG_BADGE_GLYPH[c.badge]} ${esc(site.badges[c.badge].label)}</span>` : '';
-  return `<div class="ig"><div class="ig-art">${f.svg}</div><p class="ig-text">${esc(f.text_ig)}</p>${badge}<span class="ig-n">${i + 1}/8</span></div>`;
+  return `<div class="ig"><div class="ig-art-full" role="img" aria-label="${esc(f.alt)}">${f.svg_ig}</div>${badge}</div>`;
 }
 function igPage(c) {
   const en = c.engagement;
-  const frame8 = en?.svg
-    ? `<div class="ig ig-full"><div class="ig-art-full">${en.svg}</div><p class="ig-q">${esc(en.question)}</p><span class="ig-n">8/8</span></div>`
+  const frame8 = en?.svg_ig
+    ? `<div class="ig"><div class="ig-art-full" role="img" aria-label="${esc(en.alt)}">${en.svg_ig}</div></div>`
     : '<div class="ig ig-empty">Frame 8: waiting</div>';
   const tags = (c.hashtags ?? []).join(' ');
   const body = `<h1>Instagram preview: ${esc(c.title)}</h1>
-<p class="draft-note">Preview only. Frames are 1080×1080. Frames 1-7 = art + text_ig; frame 7 carries the badge; frame 8 = engagement illustration with the question laid over its empty top.</p>
+<p class="draft-note">Preview only. Frames are 1080×1350 (4:5): art 1080×1080 on top, text_ig in the 1080×270 strip, both inside one SVG. Frame 7 carries the badge (template overlay); frame 8 = engagement.</p>
 <div class="igrow">${[0, 1, 2, 3, 4, 5, 6].map((i) => igFrame(c, i)).join('')}${frame8}</div>
 <h2>Caption</h2><p>${esc(c.ig_caption ?? '')}</p><p class="cat">${esc(tags)}</p>`;
   return layout({ title: `IG preview · ${c.title}`, description: 'Instagram preview', path: `/ig/${c.slug}/`, body });
@@ -218,8 +235,8 @@ const notFound = layout({
   body: '<h1>Not found</h1><p>This page does not exist. <a href="/">Back to the start.</a></p>'
 });
 
-const css = `:root{--bg:#fff;--fg:#111;--mute:#666;--line:#d9d9d9;color-scheme:light dark}
-@media (prefers-color-scheme:dark){:root{--bg:#0e0e0e;--fg:#f2f2f2;--mute:#999;--line:#333}}
+const css = `:root{--bg:#F6F3EC;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1a17;--fg:#e8e3d6;--mute:#9a9588;--line:#34322c}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
@@ -261,7 +278,7 @@ figcaption{margin-top:.75rem}
 .preview{background:var(--fg);color:var(--bg);text-align:center;font:600 .75rem system-ui;padding:.35rem;letter-spacing:.04em}
 main:has(.igrow){max-width:1180px}
 .igrow{display:flex;flex-direction:column;gap:2rem;overflow-x:auto}
-.ig{position:relative;flex:none;width:1080px;height:1080px;background:#F6F3EC;color:#1E1E1E;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ig{position:relative;flex:none;width:1080px;height:1350px;background:#F6F3EC;color:#1E1E1E;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .ig-art{position:absolute;left:150px;top:24px;width:780px;height:780px}.ig-art svg{width:100%;height:100%;display:block}
 .ig-text{position:absolute;left:80px;right:80px;top:820px;margin:0;font-size:40px;line-height:1.3;text-align:center}
 .ig-badge{position:absolute;left:48px;top:48px;border:3px solid #1E1E1E;border-radius:999px;padding:6px 26px;font-size:34px}

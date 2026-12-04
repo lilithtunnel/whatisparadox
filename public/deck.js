@@ -14,7 +14,7 @@
   var L = deck.dataset || {};
   var T = {
     prev: L.lPrev || '\u2190 Back', next: L.lNext || 'Next \u2192',
-    scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view',
+    scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view', random: L.lRandom || 'Random \u2933',
     prevAria: L.lPrevAria || 'Back to previous frame', nextAria: L.lNextAria || 'Next frame',
     share: L.lShare || 'Share this frame', copied: L.lCopied || 'Link copied'
   };
@@ -34,6 +34,12 @@
   var next = bar.querySelector('[data-next]');
   var count = bar.querySelector('.deck-count');
   var modeBtn = bar.querySelector('[data-mode]');
+
+  // Arrived through Random: the middle button becomes "Random" again (press it for the next one) instead of the scroll switch.
+  var curSlug = (/\/p\/([^/]+)\/?$/.exec(location.pathname) || [])[1];
+  var viaRandom = false;
+  try { viaRandom = !!curSlug && sessionStorage.getItem('wip-rnd') === curSlug; } catch (e) {}
+  var randomPrefix = location.pathname.replace(/\/p\/[^/]+\/?$/, '');
 
   // Each frame has an address: /p/<card>/#frame-4 opens the card on frame 4. The address bar follows the swipe,
   // so copying the URL always points at the frame you are looking at.
@@ -62,8 +68,10 @@
   function setSwipe(on) {
     deck.classList.toggle('is-swipe', on);
     prev.style.visibility = next.style.visibility = on ? 'visible' : 'hidden';
-    modeBtn.textContent = on ? T.scroll : T.swipe;
-    modeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    if (!viaRandom) {
+      modeBtn.textContent = on ? T.scroll : T.swipe;
+      modeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    }
     if (on) { frames.scrollLeft = 0; shown = 0; update(); }
   }
 
@@ -79,7 +87,13 @@
     if (e.key === 'ArrowRight') { go(idx() + 1); e.preventDefault(); }
     else if (e.key === 'ArrowLeft') { go(idx() - 1); e.preventDefault(); }
   });
-  modeBtn.addEventListener('click', function () { setSwipe(!deck.classList.contains('is-swipe')); });
+  if (viaRandom) {
+    modeBtn.textContent = T.random;
+    modeBtn.removeAttribute('aria-pressed');
+    modeBtn.addEventListener('click', function () { location.assign(randomPrefix + '/random/'); });
+  } else {
+    modeBtn.addEventListener('click', function () { setSwipe(!deck.classList.contains('is-swipe')); });
+  }
 
   // Share: a share sheet on touch devices, copy-link elsewhere. Only offered when the browser can do either.
   var canShare = !!navigator.share && !!window.matchMedia && matchMedia('(pointer: coarse)').matches;

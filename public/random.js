@@ -25,12 +25,13 @@
   }
   function slugsOf(el) { return (el.getAttribute('data-slugs') || '').split(',').filter(Boolean); }
   function prefixOf(link) { return (link.getAttribute('href') || '').replace(/\/random\/?$/, ''); }
-  function go(slugs, prefix) { if (slugs.length) location.assign(prefix + '/p/' + pick(slugs) + '/'); }
+  function mark(slug) { try { sessionStorage.setItem('wip-rnd', slug); } catch (e) {} } // card page then shows Random instead of the scroll switch
+  function go(slugs, prefix) { if (slugs.length) { var p = pick(slugs); mark(p); location.assign(prefix + '/p/' + p + '/'); } }
 
   var holder = document.querySelector('div[data-slugs]');
   if (holder) { // the /random/ page itself
     var s = slugsOf(holder);
-    if (s.length) location.replace((holder.getAttribute('data-prefix') || '') + '/p/' + pick(s) + '/');
+    if (s.length) { var p0 = pick(s); mark(p0); location.replace((holder.getAttribute('data-prefix') || '') + '/p/' + p0 + '/'); }
     return;
   }
   var links = document.querySelectorAll('a[data-random][data-slugs]');

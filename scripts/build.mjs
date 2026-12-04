@@ -408,7 +408,7 @@ function frameHtml(f) {
 
 // Button labels for deck.js; English is built into the script, so English pages carry no extra attributes.
 const deckAttrs = () => LANG === 'en' ? '' :
-  ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-swipe="${esc(ui.swipe)}" data-l-share="${esc(ui.shareFrame)}" data-l-copied="${esc(ui.linkCopied)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
+  ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-random="${esc(ui.randomNav)} ⤳" data-l-swipe="${esc(ui.swipe)}" data-l-share="${esc(ui.shareFrame)}" data-l-copied="${esc(ui.linkCopied)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
 
 // Related cards: the hand-picked ones that are live (2-3); if fewer than 2 are live, topped up with neighbours from the same category.
 function relatedCards(c) {

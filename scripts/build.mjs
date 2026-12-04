@@ -241,6 +241,7 @@ function useLang(lang) {
       about: TR.about ?? null,
       versus: TR.versus ?? null,
       meaning: TR.meaning ?? null,
+      works: TR.works ?? null,
       calendar: TR.calendar ?? null
     };
     ui = { ...UI_EN, ...(TR.ui ?? {}) };
@@ -258,6 +259,7 @@ const nav = () => {
     ...(visible.length ? [[u('/random/'), ui.randomNav]] : []),
     ...(pageVisible(site.meaning) ? [[u('/meaning/'), site.meaning.nav ?? site.meaning.title]] : []),
     ...(pageVisible(site.versus) ? [[u('/versus/'), site.versus.nav ?? site.versus.title]] : []),
+    ...(pageVisible(site.works) ? [[u('/works/'), site.works.nav ?? site.works.title]] : []),
     ...(pageVisible(site.about) ? [[u('/about/'), site.about.title]] : []),
     ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : [])
   ];
@@ -563,11 +565,12 @@ function renderSite() {
   for (const c of visible) emit(`p/${c.slug}/index.html`, cardPage(c));
   if (pageVisible(site.meaning)) emit('meaning/index.html', textPage('meaning', '/meaning/'));
   if (pageVisible(site.versus)) emit('versus/index.html', textPage('versus', '/versus/'));
+  if (pageVisible(site.works)) emit('works/index.html', textPage('works', '/works/'));
   if (pageVisible(site.about)) emit('about/index.html', textPage('about', '/about/'));
   if (pageVisible(site.calendar)) emit('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
   if (PREVIEW && LANG === 'en') for (const c of visible) emit(`ig/${c.slug}/index.html`, igPage(c));
   sitemapPaths[LANG] = ['/', ...BADGES.map((b) => `/${b}/`),
-    ...(pageVisible(site.meaning) ? ['/meaning/'] : []), ...(pageVisible(site.versus) ? ['/versus/'] : []), ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
+    ...(pageVisible(site.meaning) ? ['/meaning/'] : []), ...(pageVisible(site.versus) ? ['/versus/'] : []), ...(pageVisible(site.works) ? ['/works/'] : []), ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
     ...visible.map((c) => `/p/${c.slug}/`)].map(u);
 }
 const langs = trActive ? ['en', 'tr'] : ['en'];

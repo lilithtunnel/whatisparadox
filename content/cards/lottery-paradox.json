@@ -89,5 +89,52 @@
       "url": "https://cambridge.org/core/product/identifier/CBO9781316275962A035/type/BOOK_PART"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti2.rapor.md §Lottery (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti2.rapor.md §Lottery (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Piyango paradoksu",
+    "badge_reason": "Filozoflar üç ilkenin birlikte geçerli olamayacağında hemfikir, ama hangisinden vazgeçileceği konusunda ayrışıyor. Rakip birçok çözüm etkin biçimde savunuluyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: numaralı bir bilet sırası ve bin biletli, tek kazananlı adil bir piyango üzerine alt yazı.",
+        "text_site": "Bin biletli ve tam bir kazananlı adil bir piyango düşün. Elinde bir numaralı bilet var. Kazanma olasılığının aleyhindeki oran dokuz yüz doksan dokuza bir. Çoğu kişi, gayet makul biçimde, biletinin kaybedeceğini söyler.",
+        "text_ig": "Adil bir piyango: bin bilet, tam bir kazanan. Elinde bir numaralı bilet var. Çoğu kişi kaybedeceğini söyler."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ilk bilet kalın çizilmiş ve 1 numaralı bilet kaybedecek alt yazılı bir bilet sırası.",
+        "text_site": "Filozof Henry Kyburg bunun üzerine 1961'de bir bulmaca kurdu. Bir şey ezici biçimde olasıysa onu doğru kabul etmek makul görünüyor. Bir numaralı bilet neredeyse kesin kaybedecek, bu yüzden şunu kabul etmek makul görünüyor: bir numaralı bilet kaybedecek.",
+        "text_ig": "Henry Kyburg'un 1961 bulmacası: ezici biçimde olası olanı kabul etmek makul görünür. O hâlde bir numaralı biletin kaybedeceğini kabul et."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her biri çarpıyla işaretlenmiş ve her bilet üzerine alt yazılar olan bir bilet sırası.",
+        "text_site": "Ama piyango adil, bu yüzden iki numaralı bilet tam aynı durumda ve her bilet öyle. Her bilet için ayrı ayrı şunu kabul ediyorsun: kaybedecek. Bu bin ifadenin her biri büyük olasılıkla doğru ve her birini kabul etmek makul görünüyor.",
+        "text_ig": "Piyango adil, yani her bilet aynı durumda. Her biri için kabul ediyorsun: kaybedecek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: çarpıyla işaretlenmiş biletler ve bütün biletler kaybedecek ve bir bilet kazanacak alt yazıları.",
+        "text_site": "Şimdi hepsini birleştir. Her ifadeyi kabul ediyorsan bütün biletlerin kaybedeceğini de kabul etmen gerekir gibi. Yine de piyangonun bir kazananı olduğundan bir biletin kazanacağını da biliyorsun. Yani hem hiçbirinin kazanmadığını hem birinin kazandığını kabul ettin.",
+        "text_ig": "Birleştir: bütün biletlerin kaybedeceğini kabul ediyorsun, yine de birinin kazanacağını biliyorsun. Bu bir çelişki."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kabul üzerine üç ilkeyi sıralayan ve hepsinin birlikte geçerli olamayacağını belirten bir not.",
+        "text_site": "Kyburg bulmacayı, rasyonel kabul üzerine üç çekici ilkenin çatıştığını göstermek için tasarladı. Birincisi, çok olası olanı kabul et. İkincisi, asla bir çelişkiyi kabul etme. Üçüncüsü, iki iddiayı kabul ediyorsan bileşimlerini de kabul et. Hepsi çelişkisiz birlikte duramaz.",
+        "text_ig": "Üç çekici ilke çatışıyor: çok olası olanı kabul et, çelişkiyi asla kabul etme, kabul ettiklerinin bileşimini kabul et."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: hangisini bırakmalı sorusu ve birleştirmeyi bırak, olasılığı bırak ve inancı yeniden düşün üç seçeneği.",
+        "text_site": "Bir şeyin gitmesi gerekiyor. Kyburg kendisi üçüncü ilkeyi bıraktı ve iddiaların ne zaman birleştirilebileceğini kısıtladı. Başkaları onu koruyup birincisini reddediyor, yüksek olasılığın inanç için yetmediğini savunuyor. Bazıları inancın ne olduğunu yeniden düşünüyor. Her yolun bir bedeli var.",
+        "text_ig": "Bir şey gitmeli. Kyburg birleştirme kuralını bıraktı. Başkaları ilk ilkeyi reddediyor ya da inancın ne olduğunu yeniden düşünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Kyburg, 1961 adı ve hâlâ tartışılıyor sözleriyle bir bilet sırası.",
+        "text_site": "Yani üzerinde uzlaşılmış bir çözüm yok. Piyango paradoksu, bilgi ve inanç çalışması olan epistemolojinin merkezî bir konusu oldu. Akrabası önsöz paradoksu, dikkatle kontrol edilmiş iddialarla dolu ve kabul edilmiş tek bir hata içeren bir kitap için aynı kaygıyı doğuruyor.",
+        "text_ig": "Uzlaşılmış bir çözüm yok. Piyango paradoksu epistemolojinin merkezî bir konusu. Akrabası önsöz paradoksu."
+      }
+    ],
+    "engagement": {
+      "question": "Bir numaralı biletin kaybedeceğini söyler miydin? Ve hepsinin kaybedeceğini? Nasıl karar verdiğini aşağıda anlat.",
+      "alt": "Çerçeveli bir sahne: bir bilet sırası ve 1 numaralı biletin kaybedip kaybetmeyeceğine dair bir soru."
+    },
+    "ig_caption": "Her bilet büyük olasılıkla kaybedecek. Ama bir bilet kazanacak. Neye inanmanın makul olduğuna dair bir bulmaca için kaydır."
+  }
 }

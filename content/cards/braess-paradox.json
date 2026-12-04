@@ -93,5 +93,52 @@
       "url": "https://www.futilitycloset.com/2016/03/08/braess-paradox/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/braess.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/braess.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Braess paradoksu",
+    "badge_reason": "Matematik kesin: bu tür bir trafik modelinde yeni bir yol eklemek her yolculuğu uzatabilir. Gerçek bir yolun bunu yapıp yapmadığı gerçek ağa ve sürücülerin nasıl seçtiğine bağlı, paradoksun kendisine değil.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: soldaki Başlangıç'tan sağdaki Varış'a dört ince yoldan oluşan bir baklava, Başlangıç'ta küçük noktalardan bir kalabalık ve ortadan geçen soru işaretli noktalı bir yol.",
+        "text_site": "Dört bin sürücü Başlangıç'tan Varış'a gitmek istiyor ve her biri en hızlı rotayı seçiyor. Sonra şehir onlara yardım etmek için yeni bir yol yapıyor. Elbette bu yolculuğu yalnızca hızlandırabilir. Yine de basit bir trafik modelinde tam tersini yapabilir.",
+        "text_ig": "4000 sürücü Başlangıç'tan Varış'a gidiyor. Şehir yardım etmek için yeni bir yol yapıyor. Yolculuklar hızlanır, değil mi? Her zaman değil."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: A ve B kasabalarından geçen Başlangıç'tan Varış'a bir baklava yol haritası; trafikle yavaşlayan kalın yollar, hep 45 dakika süren kesikli yollar ve altta küçük bir anahtar.",
+        "text_site": "İşte harita. Sürücüler A kasabasından ya da B kasabasından geçiyor. Her rotanın dolduğunda yavaşlayan bir yolu ve her zaman 45 dakika süren bir yolu var. Yavaş yol yüz araba başına bir dakika alıyor, yani 4000 araba 40 dakika gerektirir.",
+        "text_ig": "İki rota, A kasabasından ya da B kasabasından. Her birinin trafikle yavaşlayan bir yolu ve hep 45 dakika süren bir yolu var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her rotada aynı sayıda küçük araba bulunan, yol süreleri 20 ve 45 işaretli baklava yol haritası ve ortada 65 dakika sayısı.",
+        "text_site": "İki rotayla sürücüler eşit bölünüyor: her birinde 2000 araba. Yavaş yol o zaman 20 dakika alıyor, öbürü 45, yani her yolculuk 65 dakika sürüyor. Hiçbir sürücü değiştirerek zaman kazanamıyor, çünkü öbür rota tıpatıp aynı.",
+        "text_ig": "Sürücüler eşit bölünüyor: her rotada 2000. Her yolculuk 20 artı 45, yani 65 dakika. Değiştirmek bir şey kazandırmıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: A ve B kasabaları arasında sıfır dakika işaretli yeni bir kısa yol çizilmiş baklava yol haritası ve Başlangıç'tan A ve B üzerinden Varış'a rotayı gösteren oklar.",
+        "text_site": "Şimdi şehir A ile B arasına hiç zaman almayacak kadar hızlı kısa bir yol ekliyor. Bir sürücü Başlangıç'tan A'ya gidebilir, B'ye geçebilir, sonra Varış'a ilerleyebilir; iki yavaş yolu da kullanıp iki 45 dakikalık yolu atlayabilir. Bu bir kelepir gibi görünüyor.",
+        "text_ig": "A ile B'yi yeni bir yol birleştiriyor ve hiç zaman almıyor. Sürücüler artık iki yavaş yolu da kullanıp iki 45 dakikalık yolu atlayabilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bütün küçük arabaların Başlangıç'tan A'ya, B'ye geçip Varış'a gittiği baklava yol haritası; iki yavaş yol 40'ar işaretli, eski yollar noktalı ve kullanılmıyor, ortada 80 dakika.",
+        "text_site": "Her sürücü aynı şekilde akıl yürütüp kestirmeyi alıyor. Şimdi her yavaş yol 4000 arabanın hepsini taşıyor ve 40 dakika sürüyor, yani her yolculuk 80 dakika, öncekinin 65'inden kötü. Geri dönmek de yardımcı olmaz: eski rotalar 85 dakika sürerdi.",
+        "text_ig": "4000 sürücünün hepsi kestirmeyi alıyor. Her yavaş yol 40 dakika sürüyor, yani her yolculuk 65 değil 80. Geri dönmek 85 sürerdi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir okla bağlı iki küçük baklava yol haritası: solda kestirmesiz, 65 işaretli; sağda orta kasabalar arasında kestirmeli, 80 işaretli.",
+        "text_site": "Her sürücü kendisi için en iyisini seçiyor, ama grup daha kötü duruma düşüyor. Kestirme bütün arabaları aynı iki yavaş yola yönlendiriyor ve onlar tıkanıyor. Her sürücü yeni yolu görmezden gelmeyi kabul etseydi yolculuklar yine 65 dakikaya inerdi. Braess paradoksu bu çatışma.",
+        "text_ig": "Her sürücü kendisi için en iyisini seçiyor, yine de hepsi yavaşlıyor. Hepsi yeni yolu atlamayı kabul etse yolculuklar yine 65 dakika sürerdi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: tepesinde güneş olan kemerli bir kapı, ortasında kestirmeli küçük bir baklava yol haritası ve altında bir onay işareti.",
+        "text_site": "Peki neden Çözülmüş? Matematik kesin: Dietrich Braess bunu 1968'de tanımladı ve insanların rota seçme biçiminden çıkıyor. Yeni yolların her zaman zarar verdiğini söylemiyor. Gerçek yollar gerçek ağa ve sürücülerin nasıl seçtiğine bağlı, ama modelin sonucu geçerli.",
+        "text_ig": "Neden Çözülmüş? Matematik kesin. Yeni yolların her zaman zarar verdiğini söylemiyor, yalnızca sürücüler kendileri seçince neler olabileceğini söylüyor."
+      }
+    ],
+    "engagement": {
+      "question": "Kestirmeyi alır mıydın? Yorumlarda yaz, sonra bütün sürücüler alınca ne olduğunu görmek için 5. kareye bak.",
+      "alt": "Çerçeveli bir sahne: Başlangıç'ın üstünde dolu bir figür ve ortadan geçen büyük bir soru işaretli yeni bir yol olan baklava yol haritası."
+    },
+    "ig_caption": "Bir yol ekle ve her yolculuk yavaşlasın. Yanlış geliyor, ama basit bir trafik modelinde oluyor. Sayıları görmek için kaydır ve kestirmeyi alır mıydın yaz."
+  }
 }

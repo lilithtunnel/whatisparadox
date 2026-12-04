@@ -85,5 +85,52 @@
       "url": "https://iep.utm.edu/zenos-paradoxes/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/achilles.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/achilles.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Akhilleus ve kaplumbağa",
+    "badge_reason": "Sonsuz sayıda küçülen adımın sonlu bir süreye toplanabileceği yönündeki standart matematiksel cevap, yarış bulmacasını yanıtlıyor. Filozoflar bunun uzay, zaman ve hareket hakkındaki daha derin soruları çözüp çözmediğini hâlâ tartışıyor, bu yüzden burada Çözülmüş, yarış bulmacasının yanıtlandığı anlamına geliyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: bir çizgide bir koşucu ve bir kaplumbağa, kaplumbağa çok ileride; öndeki payı gösteren bir ayraç ve üstünde soru işareti.",
+        "text_site": "Akhilleus eski hikâyenin en hızlı koşucusu. Yavaş bir kaplumbağayla yarışıyor ve cömert davranıyor: kaplumbağaya ön avantaj veriyor. Kim kazanır? Akhilleus'un kazanacağı apaçık görünüyor. Yine de eski Yunan düşünürü Zenon onu asla yakalayamayacağını savundu.",
+        "text_ig": "Hızlı Akhilleus yavaş bir kaplumbağayla yarışıyor ve ona ön avantaj veriyor. Kim kazanır? Zenon, Akhilleus'un onu asla yakalayamayacağını savundu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: saniyede on metre yazan uzun oklu bir koşucu ve saniyede bir metre yazan kısa oklu bir kaplumbağa; aralarında yüz metre.",
+        "text_site": "Basit sayılar kullanalım. Kaplumbağa 100 metre ileriden başlıyor. Akhilleus on kat hızlı koşuyor, her saniye 10 metre, kaplumbağa ise her saniye 1 metre sürünüyor. İkisi de aynı anda yola çıkıyor. Akhilleus elbette hemen onu geçecek.",
+        "text_ig": "Kaplumbağa 100 metre ileriden başlıyor. Akhilleus saniyede 10 metre koşuyor. Kaplumbağa saniyede 1 metre sürünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir koşucu, kaplumbağanın durduğu yere noktalı kaplumbağanın olduğu yere tek uzun bir yayla sıçrıyor, gerçek kaplumbağa biraz daha ilerlemiş.",
+        "text_site": "Zenon'un ilk adımı: Akhilleus kaplumbağanın başladığı yere varmak zorunda. Bu ona 10 saniye sürüyor. Ama bu 10 saniyede kaplumbağa 10 metre daha sürünmüş. Hâlâ onun önünde, yalnızca aradaki mesafe daha küçük.",
+        "text_ig": "Birinci adım: Akhilleus kaplumbağanın başladığı yere 100 metre koşuyor. 10 saniye sürüyor. Kaplumbağa artık 10 metre önde."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yakınlaştırılmış, bir koşucu uzun bir sıçrayış yapıp sonra biraz daha ileri giden bir kaplumbağaya doğru gitgide küçülen sıçrayışlar yapıyor.",
+        "text_site": "Sonra Akhilleus 10 metre ileride yeni noktaya varmak zorunda. Bu 1 saniye sürüyor ve kaplumbağa 1 metre daha sürünüyor. Sonra o metreyi saniyenin onda birinde kat ediyor ve kaplumbağa biraz daha ilerliyor. Her seferinde hâlâ önde.",
+        "text_ig": "İkinci adım: 10 metre, 1 saniye. Kaplumbağa 1 metre önde. Üçüncü adım: 1 metre, saniyenin onda biri. Hâlâ önde."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir kaplumbağaya doğru her biri öncekinden kısa sıçrayışlar zinciri yapan bir koşucu; zincir sonsuza dek sürüyor.",
+        "text_site": "Adımlar hiç bitmiyor. Akhilleus kaplumbağanın olduğu yere her vardığında kaplumbağa biraz ilerlemiş oluyor. Zenon sonsuz sayıda adımı kimsenin bitiremeyeceğini, bu yüzden Akhilleus'un asla yetişemeyeceğini söyledi. Hatta bunun hareketin bir yanılsama olduğu anlamına geldiğini düşündü.",
+        "text_ig": "Adımlar hiç bitmiyor. Zenon sonsuz sayıda adımı kimsenin bitiremeyeceğini, bu yüzden Akhilleus'un asla yetişemeyeceğini söyledi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: on saniye işaretli uzun bir parça, bir saniye işaretli kısa bir parça ve gitgide küçülen parçalar içeren, hepsi on bir virgül bir saniye yazan bir işaretçide biten bir zaman çizelgesi.",
+        "text_site": "Şimdi sürelere bak: 10 saniye, sonra 1, sonra bir onda, sonra bir yüzde, her seferinde küçülerek. Toplandıklarında sonsuza kadar değil, yaklaşık 11,1 saniye ediyorlar. Sonsuz sayıda adım sonlu bir süreye sığabiliyor, yani Akhilleus kaplumbağayı yaklaşık 11,1 saniye sonra geçiyor.",
+        "text_ig": "Süreler küçülüyor: 10 saniye, 1, bir onda, bir yüzde. Toplandıklarında yaklaşık 11,1 saniye ediyor. Sonsuz sayıda adım sonlu bir süreye sığabilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir kaplumbağayı geçmiş bir koşucu, üstünde güneş ve altında bir onay işareti.",
+        "text_site": "Sonsuz sayıda küçülen adımın sonlu bir süreye toplanabileceği yönündeki standart matematiksel cevap yarışı yanıtlıyor, bu yüzden bulmaca çözülmüş sayılıyor. Filozoflar bunun hareketin, uzayın ve zamanın gerçekte ne olduğunu çözüp çözmediğini hâlâ soruyor. Yarışın matematiği şüpheli değil.",
+        "text_ig": "Standart matematik yarışı yanıtlıyor. Filozoflar bunun hareketin ve zamanın gerçekte ne olduğunu çözüp çözmediğini hâlâ soruyor. Matematik şüpheli değil."
+      }
+    ],
+    "engagement": {
+      "question": "Akhilleus saniyede 10 metre, kaplumbağa saniyede 1 metre gidiyor ve 100 metre ön avantajı var. Kaç saniye sonra onu yakalar? 6. kareden önce tahmin et.",
+      "alt": "Çerçeveli bir sahne: yüz metre arayla bir koşucu ve kaplumbağanın üstünde bir kronometre, aralarında bir soru işareti."
+    },
+    "ig_caption": "Hızlı bir koşucu, yavaş bir kaplumbağa ve bir ön avantaj. Eski bir düşünür neden koşucunun asla kazanamayacağını söyledi? Adımların nereye çıktığını görmek için kaydır, sonra sayıları kendin dene."
+  }
 }

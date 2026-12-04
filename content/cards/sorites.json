@@ -93,5 +93,52 @@
       "url": "https://en.wikipedia.org/wiki/Sorites_paradox"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/sorites.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/sorites.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Yığın paradoksu (Sorites)",
+    "badge_reason": "Argüman kusursuz görünüyor, yine de çoğu filozof bir kusuru olması gerektiği konusunda hemfikir. Kusurun nerede olduğu ve hangi çözümün doğru olduğu konusunda hâlâ ayrışıyorlar; tek bir cevap kabul görmüyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: solda bir zemin çizgisi üstünde tek nokta, sağda üçgen biçiminde büyük bir nokta yığını, ikisinin arasında bir soru işareti.",
+        "text_site": "Masaya tek bir buğday tanesi koy. Yığın mı? Elbette hayır. Şimdi yüksekçe yığılmış bir milyon tane düşün. O kesinlikle bir yığın. Demek ki bir tane ile bir milyon arasında bir yerde, bir küme yığına dönüşüyor. Ama nerede?",
+        "text_ig": "Bir buğday tanesi yığın değil. Bir milyon tane yığın. Arada bir yerde küme yığına dönüşüyor. Ama nerede?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: zemin çizgisinde duran iki nokta ve noktalı bir eğri boyunca onlara doğru düşen içi boş üçüncü bir nokta.",
+        "text_site": "Bir tane daha ekle, iki tane olsun. Yığın mı? Hayır. Masadaki iki tane yalnızca iki tane. Küçücük bir tanenin bir şeyi değiştirebileceğini söylemek saçma geliyor. Bir tane, yığın olmayanı yığına çevirmek için fazla küçük bir fark.",
+        "text_ig": "Bir tane ekle. İki tane yığın değil. Küçücük bir tane bunu değiştirmek için kesinlikle fazla küçük bir fark."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: küçük bir nokta yığını ve bir içi boş nokta, bir okla aynı yığına ve üstündeki o noktaya bağlanıyor; iki yığının da üstünde üstü çizili bir daire var.",
+        "text_site": "Bu bize makul görünen bir kural veriyor. Bir küme yığın değilse, ona tek bir tane eklemek onu yığın yapamaz. Buna kimse itiraz etmez. İki tane için de, on için de, bin için de doğru görünüyor. Bu kadar küçük ve adil bir kuraldan şüphe etmek zor.",
+        "text_ig": "İşte bir kural: bir küme yığın değilse, bir tane daha onu yığın yapamaz. Adil görünüyor. Şüphe etmesi zor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: soldan sağa birer artan nokta yığınları, küçük bir yay her yığını bir sonrakine taşıyor ve üç nokta devam ediyor.",
+        "text_site": "Şimdi kuralı tekrar tekrar kullan. Bir tane yığın değil, öyleyse iki tane de değil. İki değil, öyleyse üç de değil. Üç değil, öyleyse dört de değil. Her adım yerinde görünüyor ve adımlar hiç bitmiyor, bu yüzden küme asla yığın olmuyor.",
+        "text_ig": "Kuralı tekrar kullan. Bir tane yığın değil, öyleyse iki de değil. İki değil, öyleyse üç de değil. Adımlar hiç bitmiyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üstünde üstü çizili bir daire asılı duran çok büyük, üçgen bir nokta yığını.",
+        "text_site": "Ama adımları yeterince uzağa kadar izlersen bir milyon taneye varıyorsun ve kural onun da yığın olmadığını söylüyor. Bu saçma, çünkü bir milyon tane açıkça bir yığın. Doğru görünen adımlar bizi yanlış olduğunu bildiğimiz bir cevaba götürdü.",
+        "text_ig": "Adımları bir milyon taneye kadar izle. Kural hâlâ yığın değil diyor. Ama bir milyon tane açıkça bir yığın."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir noktadan büyük bir yığına kadar büyüyen beş nokta yığını, üçüncü ile dördüncü arasında soru işaretli noktalı bir çizgi ve altında sola dönen uzun bir ok.",
+        "text_site": "Nerede yanıldık? Belki tek bir tane gerçekten fark yaratıyor, ama kimse hangisi olduğunu söyleyemiyor. Ya da argüman başka bir yerde çöküyor. Bulmaca geriye doğru da çalışıyor: bir yığından taneleri teker teker al, hâlâ yığın gibi görünüyor.",
+        "text_ig": "Belki özel bir tane fark yaratıyor. Ama hangisi? Yığından taneleri teker teker al, hâlâ yığın gibi görünür."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dış noktaları yalnızca çizgi olan, bu yüzden kenarı bulanık görünen bir nokta yığını taşıyan kemerli bir kapı, üstünde güneş.",
+        "text_site": "Sorun yığın, kel ve uzun gibi keskin bir kenarı olmayan belirsiz sözcüklerden geliyor. Filozoflar çözüm konusunda hâlâ ayrışıyor. Bazıları bilemediğimiz gizli kesin bir çizgi olduğunu söylüyor. Diğerleri dereceleri ya da bağlamı gösteriyor. Hiçbir cevap kabul görmüyor.",
+        "text_ig": "“Yığın” ve “kel” gibi sözcüklerin kenarı bulanık. Bazı filozoflar gizli keskin bir çizgi var diyor, diğerleri dereceleri ya da bağlamı gösteriyor. Hiçbir cevap kabul görmüyor."
+      }
+    ],
+    "engagement": {
+      "question": "Sence bir yığın olması için kaç tane gerekir? Sayını yorumlarda yaz ve neden onu seçtiğini de.",
+      "alt": "Çerçeveli bir sahne: yalnızca noktalı bir çizgiyle çizilmiş, içinde büyük bir soru işareti olan bir yığın ve zemin çizgisinde birkaç tek nokta."
+    },
+    "ig_caption": "Bir tane yığın değil. Bir milyon tane yığın. Peki bir küme nerede yığına dönüşüyor? Filozofların hâlâ tartıştığı eski bir bulmaca. Nedenini görmek için kaydır ve çizgiyi nereye çekeceğini yaz."
+  }
 }

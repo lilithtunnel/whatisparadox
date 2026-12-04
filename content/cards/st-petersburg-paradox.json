@@ -89,5 +89,52 @@
       "url": "https://plato.stanford.edu/entries/paradox-stpetersburg/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/stpetersburg.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/stpetersburg.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "St. Petersburg paradoksu",
+    "badge_reason": "Hesaplar şüpheli değil, ama paranın azalan değeri, parası sınırlı bir kumarhane ve olası olmayan sonuçları göz ardı etmek gibi birkaç ciddi cevap var. Her birinin eleştirmenleri var ve hiçbiri üzerinde anlaşılmış değil.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: havada dönen, çevresinde noktalı oklar olan büyük bir madeni para ve altında bir çizgiyle bağlı bir yazı parası ile bir tura parası.",
+        "text_site": "Bir kumarhane sana bir oyun öneriyor. Adil bir parayı, para tura gelene kadar tekrar tekrar atıyor. Sonra oyun duruyor ve sana ödeme yapılıyor. Oynamadan önce katılmak için bir fiyat söylemen gerekiyor. Adil bir fiyat ne olurdu?",
+        "text_ig": "Bir kumarhane, tura gelene kadar adil bir para atıyor. Sonra oyun duruyor ve sana ödeme yapılıyor. Oynamanın adil fiyatı ne?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç sıra: bir tura 2 dolarlık ödüle, yazı sonra tura 4 dolara, iki yazı sonra tura 8 dolara çıkıyor, altta noktalar devam ediyor.",
+        "text_site": "Ödül oyunun ne kadar sürdüğüne bağlı. İlk atış turaysa 2 dolar kazanıyorsun. Önce yazı, sonra tura gelirse 4 dolar. İki yazı ve sonra tura 8 dolar ödüyor. Her yazı ödülü ikiye katlıyor, bu yüzden uzun yazı dizileri çok büyük ödüyor.",
+        "text_ig": "Önce tura: 2 dolar. Bir yazı, sonra tura: 4 dolar. İki yazı, sonra tura: 8 dolar. Her yazı ödülü ikiye katlıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her biri 1 dolar işaretli özdeş kutulardan oluşan bir sıranın üstünde bir sonsuz işareti, çizgilerle bağlı; noktalar sıranın sürdüğünü gösteriyor.",
+        "text_site": "Şimdi ortalama ödülü hesapla. Olası her sonlanma bir öncekinden yarı kadar olası ama iki kat ödüyor. Yani her sonlanma ortalamaya aynı miktarı, 1 doları ekliyor. Sonsuz sonlanma olduğundan ortalama ödülün hiçbir sınırı yok.",
+        "text_ig": "Her sonlanma yarı kadar olası ama iki kat ödüyor. Yani her biri ortalama ödüle 1 dolar ekliyor. Sonsuz sonlanmayla ortalama sonsuz."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: içinde sonsuz işareti olan bir daire, bir eşit değildir işareti ve üç madeni paralık küçük bir yığın; ortalama ödül ve insanların ödediği yazıyor.",
+        "text_site": "Ortalama ödül sonsuzsa adil fiyat da sonsuz olmalı. Yine de çoğu insan oynamak için yalnızca küçük bir miktar öderdi. Hesaplar sahip olduğun her şeyi ver diyor, iç sesimiz hayır diyor. Bu çatışma paradoks.",
+        "text_ig": "Sonsuz ortalama, sonsuz fiyat demek gibi. Yine de çoğu insan yalnızca küçük bir miktar öderdi. Hesaplar ve iç sesimiz uyuşmuyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dik yükselip sonra düzleşen bir eğri; altta eşit genişlikte noktalı basamaklar ve gitgide küçülen yükselmeler; daha çok para ve değer yazıyor.",
+        "text_site": "Adını 1738'de St. Petersburg'da yayımlanan makalesinden alan bu bulmacayı Daniel Bernoulli ele aldı: paranın değeri azalıyor. Zenginken fazladan bir dolar daha az önemli, bu yüzden büyük bir ödül sana büyük bir değer taşımıyor. Söylediğimiz fiyatın neden küçük kaldığını bu açıklayabilir.",
+        "text_ig": "Daniel Bernoulli, 1738'de St. Petersburg'da yayımlanan makalesinde, ne kadar zenginsen fazladan bir doların o kadar az önemli olduğunu söyledi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç kemerli panel: içinde 20 dolar işaretli bir madeni para yığını olan küçük bir para kutusu, ihmal edilen yazan küçük üstü çizili bir nokta ve dikkatli yazan bir kalkan.",
+        "text_site": "Başka cevaplar da var. Bir kumarhanenin yalnızca belli bir parası var: dağıtacak bir milyon doları varsa ortalama ödül yaklaşık 20 dolar. Bazıları çok olasılık dışı sonuçları göz ardı ettiğimizi söylüyor. Diğerleri riski sevmediğimizi ya da ortalamanın yanlış bir rehber olduğunu söylüyor.",
+        "text_ig": "Dağıtacak bir milyon doları olan kumarhanede ortalama ödül yaklaşık 20 dolar. Diğerleri olasılık dışı sonuçları göz ardı etmeyi ya da riskten kaçınmayı gösteriyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: hafifçe eğilmiş bir terazi; bir kefede sonsuz işareti, ötekinde küçük bir madeni para; üstünde bir soru işareti.",
+        "text_site": "Hesaplar şüpheli değil: ortalama ödül gerçekten sonsuz. Bunun bize ne söylediği tartışmalı. Her cevabın eleştirmenleri var ve oyunun daha zekice bir sürümü bazılarını yenebiliyor. Birçok çözüm var, ama hiçbiri üzerinde anlaşılmış değil.",
+        "text_ig": "Hesaplar belli. Anlamı değil. Her cevabın eleştirmenleri var ve hiçbir cevap üzerinde anlaşılmış değil."
+      }
+    ],
+    "engagement": {
+      "question": "Bu oyunu bir kez oynamak için ne kadar öderdin ve neden? Miktarını yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: soru işaretli büyük bir madeni para ve altında, miktarın yazılacağı yerde noktalı bir çizgi olan boş bir fiyat etiketi."
+    },
+    "ig_caption": "Adil bir para, durmadan iki katına çıkan bir ödül ve hiç bitmeyen bir ortalama. Peki oynamak için ne öderdin? 1713'ten gelen, uzmanların hâlâ tartıştığı bir bulmaca. Kaydır, sonra fiyatını yaz."
+  }
 }

@@ -93,5 +93,52 @@
       "url": "https://en.wikipedia.org/wiki/Liar_paradox"
     }
   ],
-  "risk_notes_ref": "claude/kart/liar.kaynak.md §8 (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/liar.kaynak.md §8 (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Yalancı paradoksu",
+    "badge_reason": "Uzmanlar çeşitli çözümler önerdi, ama hiçbiri herkesçe kabul görmedi ve her biri bulmacanın daha güçlü bir sürümüyle karşılaşıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: kısa bir cümle bandı bir halkanın içinde; halkanın ok uçlu ucu kendi başlangıç noktasına geri dönüyor.",
+        "text_site": "Şu cümleyi oku: “Bu cümle yanlıştır.” Şimdi basit bir soru sor. Doğru mu, yanlış mı? Biraz dur ve karar vermeye çalış. Zararsız bir bulmaca gibi görünüyor, birkaç sade sözcük, ama iki cevaptan hiçbirinin yanında durmak istemiyor.",
+        "text_ig": "“Bu cümle yanlıştır.” Doğru mu, yanlış mı? Biraz dur ve karar ver. Zararsız görünüyor. Değil."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: “doğru” ve “yanlış” yazan iki daire; doğrudan yanlışa doğru kıvrılan bir ok.",
+        "text_site": "Cümlenin doğru olduğunu varsay. O zaman söylediği şey geçerli olmalı, o da yanlış olduğunu söylüyor. Yani doğruysa yanlıştır. Bu şimdiden tuhaf, ama cümle daha yeni dönmeye başladı. Şimdi öbür cevabı deneyelim.",
+        "text_ig": "Doğruysa söylediği şey geçerli, o da yanlış olduğunu söylüyor. Yani doğru demek yanlış demek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: “doğru” ve “yanlış” yazan iki daire, kapalı bir döngü oluşturan iki kıvrık okla birbirine bağlı.",
+        "text_site": "Şimdi cümlenin yanlış olduğunu varsay. O zaman söylediği şey geçerli değildir, yani aslında yanlış değildir. Yanlışsa doğru olmak zorunda. Doğru yanlışa, yanlış doğruya çıkıyor. Dönüp duruyoruz, durulacak bir yer yok.",
+        "text_ig": "Yanlışsa söylediği şey geçerli değil, yani doğru. Yanlış demek doğru demek. Çıkışı olmayan bir döngü."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: birbirinden uzak “doğru” ve “yanlış” daireleri, ikisinin arasında “hiçbiri” yazan noktalı boş bir daire ve içine ok yönelten küçük bir cümle bandı.",
+        "text_site": "Belki ne doğru ne yanlıştır? Bu bir çıkış yolu gibi geliyor. Cümle ikisinin arasındaki boşluğa düşebilir ve döngünün dönecek bir şeyi kalmaz. Bir an bu iyi bir cevap gibi görünüyor. Sonra cümle biraz değişiyor.",
+        "text_ig": "Belki ne doğru ne yanlıştır? İkisinin arasında bir boşluk. Bir an için döngünün dönecek yeri yok."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: “doğru değil” yazan noktalı bir daire; oku boşluğu kapatmış ve kendi başlangıç noktasına dokunan bir halka onu sarıyor.",
+        "text_site": "Cümleyi şuna çevir: “Bu cümle doğru değildir.” Boşluktaysa doğru değildir. Ama cümle tam olarak bunu söylüyor, yani söylediği geçerli ve cümle yine de doğru. Çıkış yolu arkandan kapanıyor gibi.",
+        "text_ig": "Şunu dene: “Bu cümle doğru değildir.” Boşlukta doğru değildir. Cümle de tam bunu söylüyor. Yani doğru. Çıkış kapanıyor gibi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç küçük simge; katmanlardan bir merdiven, boşluklu bir çizgi ve iki yönü de işaretli bir kutu; her biri kendi küçük halka döngüsüne çıkıyor.",
+        "text_site": "Çeşitli çözümler önerildi. Biri dili katmanlara ayırıyor, böylece hiçbir cümle kendi doğruluğundan söz edemiyor. Bir diğeri bazı cümleleri ne doğru ne yanlış bırakıyor. Üçüncüsü bazılarının hem doğru hem yanlış olmasına izin veriyor. Her birinin bir bedeli var ve bulmacanın daha güçlü bir sürümüne çarpıyor. Hiçbiri herkesi ikna etmedi.",
+        "text_ig": "Birkaç çözüm önerildi. Her birinin bir bedeli var. Her biri bulmacanın daha güçlü bir sürümüyle karşılaşıyor. Hiçbiri herkesi ikna etmedi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: açık alanda tek başına duran boş bir cümle bandı.",
+        "text_site": "Burada kimsenin seni kandırmaya çalışmadığına dikkat et. Bulmaca, kendi doğruluğundan söz eden birkaç sade sözcükten ve “doğru”nun ne demek olduğuna dair gündelik kurallarımızdan çıkıyor. Bu kadar küçük bir şeyin hâlâ tartışılmasının nedeni de bu: “doğru”nun nasıl işlediği hâlâ açık bir soru.",
+        "text_ig": "Burada kimse kimseyi kandırmıyor. Döngü, kendi doğruluğundan söz eden bir cümleden çıkıyor. “Doğru”nun nasıl işlediği hâlâ açık bir soru."
+      }
+    ],
+    "engagement": {
+      "question": "“Bu cümle yanlıştır.” için ne dersin: doğru, yanlış, ya da hiçbiri? Neden? Yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: “doğru”, “yanlış” ve “hiçbiri” yazan üç boş kutu, hiçbiri işaretlenmemiş."
+    },
+    "ig_caption": "Kendi doğruluğundan söz eden ve doğru, yanlış, hatta ne doğru ne yanlış cevabının yanında bile durmayan bir cümle. Döngüyü izlemek için kaydır."
+  }
 }

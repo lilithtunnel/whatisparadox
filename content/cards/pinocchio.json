@@ -93,5 +93,52 @@
       "url": "https://plato.stanford.edu/entries/liar-paradox/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/pinocchio.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/pinocchio.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Pinokyo paradoksu",
+    "badge_reason": "İnsanlar çeşitli okumalar ve çözümler önerdi, ama hiçbiri herkesçe kabul görmedi; bulmaca, üzerinde anlaşılmış bir çözümü olmayan yalancı ailesine ait.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: boğumlu burunlu basit bir tahta kukla ve burnun altında dışarı bakan küçük bir ok.",
+        "text_site": "Eski bir hikâyede Pinokyo adlı tahta çocuğun tuhaf bir kuralı var: yalan söylediğinde burnu uzuyor. Bulmacamız için tam o anda uzadığını söylüyoruz. Yanlış bir şey söylersen uzar. Doğru bir şey söylersen aynı kalır. Bu kuralı aklında tut.",
+        "text_ig": "Tahta bir çocuğun tek kuralı var: yanlış bir şey söylediği anda burnu uzuyor. Doğru söylerse aynı kalıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üstünde kısa bir çizgi dizisi olan konuşma balonu taşıyan bir tahta kukla.",
+        "text_site": "Şimdi Pinokyo yüksek sesle şunu söylüyor: “Burnum şimdi uzuyor.” Kendi burnu hakkında kısa, sade bir cümle. 2001'de on bir yaşındaki Veronique Eldridge-Smith, bir mantıkçı olan babasına bunun bir sürümünü önerdi. Soru basit: burnu tam şimdi uzuyor mu?",
+        "text_ig": "Şimdi Pinokyo diyor ki: “Burnum şimdi uzuyor.” Burnu tam şimdi uzuyor mu, uzamıyor mu? İki cevabı da izleyelim."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: uzun, boğumlu burnu uzamış bir kukla büstünün üstünde, doğru dairesinden yanlış dairesine giden bir ok.",
+        "text_site": "Cümlenin doğru olduğunu varsay. O zaman burnu tam söylediği gibi gerçekten şimdi uzuyor. Ama kurala göre burnu yalnızca yanlış bir şey söylediğinde uzuyor. Yani cümle aslında yanlış olmalıydı. Doğruysa yanlış.",
+        "text_ig": "Doğruysa burnu şimdi uzuyor. Ama burun yalnızca yanlış cümlelerde uzar. Yani yanlış."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: uzamamış kısa burunlu bir kukla büstünün üstünde, yanlış dairesinden doğru dairesine giden bir ok.",
+        "text_site": "Şimdi cümlenin yanlış olduğunu varsay. O zaman burnu tam şimdi uzamıyor. Ama kurala göre yanlış bir cümle burnunu uzatıyor. Yani aslında uzuyor ve bu da cümleyi doğru yapıyor. Yanlışsa doğru.",
+        "text_ig": "Yanlışsa burnu şimdi uzamıyor. Ama yanlış bir cümle onu uzatır. Yani doğru."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: biri uzun, biri kısa burunlu iki kukla büstü, kapalı bir döngü oluşturan iki kıvrık okla çevrelenmiş.",
+        "text_site": "İki cevabı birleştir. Doğru yanlışa, yanlış doğruya çıkıyor. Burnu aynı anda hem uzayıp hem uzamayamaz, bu yüzden hikâye bir döngüde dönüyor. Kural durulacak yer bırakmıyor ve bulmaca bu.",
+        "text_ig": "Doğru yanlışa çıkıyor. Yanlış doğruya çıkıyor. Bir burun aynı anda hem uzayıp hem uzamayamaz. Döngünün çıkışı yok."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir duvarın bir yanında konuşma balonlu bir kukla, öbür yanında “doğru” ve “yanlış” yazan iki noktalı daire.",
+        "text_site": "Yalancı cümlesi kendi doğruluğundan söz ediyor. Bu ise yalnızca bir burundan söz ediyor. Yalancı için önerilen bazı çözümler “doğru” ve “yanlış” gibi sözcükleri cümlenin kendisinden uzak tutuyor. Mantıkçı Peter Eldridge-Smith bu durumun bu tür çözümlere karşı bir delil sayıldığını savunuyor.",
+        "text_ig": "Cümlede “doğru” ya da “yanlış” yok, yalnızca bir burun var. Bazıları bunun bu sözcükleri yasaklayan çözümlere karşı bir delil olduğunu savunuyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: burnu kısa, dolu bir çizgi olarak başlayıp açık alana noktalı bir çizgiyle devam eden tek bir kukla büstü.",
+        "text_site": "Hiçbir cevap üzerinde anlaşılmış değil. Bazıları bunun gerçek bir paradoks olmadığını söylüyor, çünkü kendi burnun hakkındaki bir öngörü yalan değil. Diğerleri doğruluk hakkında nasıl konuştuğumuzda gerçek bir sorun olduğunu gösterdiğini düşünüyor. Ana kaynağı yalancı paradoksu gibi, o da açık kalıyor.",
+        "text_ig": "Bazıları paradoks olmadığını söylüyor, çünkü öngörü yalan değil. Diğerleri gerçek bir sorun görüyor. Hiçbir çözüm kabul görmedi. Açık kalıyor."
+      }
+    ],
+    "engagement": {
+      "question": "Pinokyo “Burnum şimdi uzuyor” derse sence burnuna ne olur? Cevabını yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: kısa burunlu bir kukla büstünün üstünde “uzar” ve “uzamaz” yazan iki boş kutu, hiçbiri işaretli değil."
+    },
+    "ig_caption": "Tahta bir çocuk, tek tuhaf bir kural ve bir türlü karar veremeyen bir burun. Yalancı paradoksunun küçük bir akrabası. Döngüyü izlemek için kaydır."
+  }
 }

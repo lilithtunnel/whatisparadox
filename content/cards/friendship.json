@@ -93,5 +93,52 @@
       "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0012948"
     }
   ],
-  "risk_notes_ref": "rapor: /home/claude/out/friendship.rapor.md (internal, never rendered)"
+  "risk_notes_ref": "rapor: /home/claude/out/friendship.rapor.md (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Dostluk paradoksu",
+    "badge_reason": "Matematik kanıtlanmış: ortalamada arkadaşlarının arkadaş sayısı en az seninki kadar. Yalnızca “çoğu kişi” sürümü gerçek bir ağın nasıl kurulduğuna bağlı.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: küçük bir daire, etrafı pek çok küçük daireyle çevrili çok daha büyük bir daireye çizgilerle bağlı.",
+        "text_site": "Kendi arkadaşların hakkında küçük bir iddia var. Ortalamada, arkadaş dediğin insanların arkadaş sayısı seninkinden fazla. Bu bir hakaret ya da numara gibi geliyor. İkisi de değil. Kimse bununla küçülmüyor ve nedeni basit bir saymaya dayanıyor.",
+        "text_ig": "Ortalamada arkadaşlarının arkadaş sayısı seninkinden fazla. Hakaret gibi geliyor. Oysa yalnızca sayma."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: beş dairelik bir yıldız: dört yazan daha büyük bir orta daire, her biri bir yazan dört küçük daireye bağlı.",
+        "text_site": "Görmek için beş kişilik küçük bir grup al. Bunlardan biri, Mia, diğer dördüyle arkadaş ve o dördü başka kimseyi tanımıyor. Yani Mia'nın dört arkadaşı var. Diğer dördünün her birinin tam bir arkadaşı var: Mia.",
+        "text_ig": "Beş kişi. Mia diğer dördüyle arkadaş. Onlar başka kimseyi tanımıyor. Mia'nın dört arkadaşı var. Herkesin bir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: beş dairelik bir yıldız; küçük dairelerden dört ok hepsi büyük orta daireyi gösteriyor.",
+        "text_site": "Şimdi herkesten arkadaşlarına bakmasını iste. Birer arkadaşı olan dört kişi, dört arkadaşı olan Mia'ya bakıyor. Yalnızca Mia daha azına bakıyor, çünkü arkadaşlarının her birinin yalnızca biri var. Beş kişiden dördünün arkadaş sayısı, arkadaşlarınınkinden az.",
+        "text_ig": "Herkese arkadaşlarını sor. Beş kişiden dördünün, kendisinden daha çok arkadaşı olan bir arkadaşı var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki sıra daire: dört, bir, bir, bir, bir yazan beş daire ve altında bir virgül altı; dördü dört, dördü bir yazan sekiz daire ve altında iki virgül beş.",
+        "text_site": "Şimdi hesaba bak. Beş kişi boyunca ortalama kişi başına 1,6 arkadaş. Ama herkesin arkadaşlarını art arda yazarsan, Mia dört kez, diğerleri birer kez görünüyor. Bu listedeki ortalama arkadaşın 2,5 arkadaşı var.",
+        "text_ig": "Ortalama kişinin 1,6 arkadaşı var. Ama Mia dört arkadaş listesinde duruyor. Ortalama arkadaşın 2,5 arkadaşı var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: içinde daha küçük bir daire olan büyük bir daire, sekiz çubukla etrafındaki sekiz küçük daireye bağlı.",
+        "text_site": "Bütün numara bu. Çok arkadaşı olan biri birçok listede görünüyor; bu yüzden arkadaşlarına baktığında popüler insanlarla sayılarının hak ettiğinden daha sık karşılaşıyorsun. Sayılar ne kadar eşitsizse fark o kadar büyük. Sayılar eşitse hiç fark yok.",
+        "text_ig": "Popüler insanlar daha çok listede yer alıyor; bu yüzden arkadaşların herkesin adil bir örneği değil. Sayılar eşit olsaydı fark olmazdı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üstünde daireler olan beş dikey sap, dördü kısa biri uzun; kısa olan dördün üstünde bir virgül altı yazan kesikli yatay çizgi.",
+        "text_site": "İki uyarı. Bu bir ortalama, herkes için bir kural değil: çok popüler insanların arkadaşlarından daha çok arkadaşı olabilir. Ayrıca kimsenin değeri hakkında bir şey söylemiyor. Bir okul çalışmasında kızların yarıdan fazlasının arkadaş sayısı arkadaşlarının ortalamasından azdı, ama hepsi değil.",
+        "text_ig": "Bu bir ortalama, herkes için bir kural değil. Popüler insanların arkadaşlarından daha çok arkadaşı olabilir. Senin hakkında hiçbir şey ölçmüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki çan eğrisi, biri erken, dolu çizgili; diğeri geç, kesikli; tepeler arasında iki hafta yazan bir ok.",
+        "text_site": "Bu örüntü işe yarıyor. Harvard'da 2009'da araştırmacılar rastgele öğrencilerden arkadaşlarını saymalarını istedi, sonra iki grupta da gribi izledi. Arkadaşların grip eğrisi yaklaşık iki hafta önce zirve yaptı, çünkü arkadaşların teması daha fazla oluyor. Onları izlemek erken uyarı verdi.",
+        "text_ig": "Araştırmacılar rastgele öğrencilerin arkadaşlarını izledi. Onların gribi yaklaşık iki hafta önce zirve yaptı. Bir sayma tuhaflığı erken uyarıya dönüştü."
+      }
+    ],
+    "engagement": {
+      "question": "Arkadaşlarının senden daha çok arkadaşı olduğunu düşünüyor musun? Bir tahmin yap, sonra yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: “sen” yazan küçük bir daire, içinde soru işareti olan daha büyük noktalı bir daireye çizgiyle bağlı."
+    },
+    "ig_caption": "Ortalamada arkadaşlarının arkadaş sayısı seninkinden fazla. Nedenini görmek için beş kişilik bir örneği kaydırarak izle."
+  }
 }

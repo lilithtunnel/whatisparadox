@@ -93,5 +93,52 @@
       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4581027/"
     }
   ],
-  "risk_notes_ref": "claude/kart/open-alti.rapor.md §Peto’s (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/open-alti.rapor.md §Peto’s (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Peto paradoksu",
+    "badge_reason": "Dev hayvanlar hayatta kaldığına göre evrim bunu çözmüş olmalı, ama savunmalar türden türe değişiyor ve hâlâ bulunuyor. Yeni veriler kanserin boyutla birlikte arttığını da gösteriyor, yalnızca beklenenden az; yani bulmacanın tam biçimi bile gözden geçiriliyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: “sen” yazan küçük bir nokta kümesinin yanında “balina” yazan dev bir nokta kümesi.",
+        "text_site": "Bir balinanın hücre sayısı sende olandan yaklaşık bin kat fazla ve on yıllarca yaşayabiliyor. Kanser tek bir hücrenin yanlış gitmesiyle başlıyor. Yani balinalar sürekli kansere yakalanıyor olmalı. Bir an bunu düşün. Yakalanıyorlar mı?",
+        "text_ig": "Bir balinanın hücre sayısı sende olandan yaklaşık 1.000 kat fazla. Kanser tek bir hücrenin yanlış gitmesiyle başlıyor. O hâlde balinalar neden çok daha fazla kansere yakalanmıyor?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ikiye bölünen bir hücre, kız hücrelerden biri çarpıyla işaretli, yanında büyüyen bir çetele yığını.",
+        "text_site": "Bunu şans olarak düşün. Bir hücre her bölündüğünde bir kopyalama hatası olabilir ve birkaç tür hata bir kanseri başlatabilir. Daha çok hücre ve daha çok yıl daha çok bölünme demek. Bu yüzden daha büyük ve daha uzun yaşayan bedenler daha çok risk taşımalı.",
+        "text_ig": "Bir hücre her bölündüğünde bir kopyalama hatası olabilir. Daha çok hücre ve daha çok yıl daha çok bölünme demek, bu yüzden büyük bedenler daha çok risk taşımalı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: fare ve insan iki sıra, çok farklı hücre sayıları ve yıllarla ama aynı büyüklükte iki kanser riski halkasıyla.",
+        "text_site": "1970'lerin sonunda istatistikçi Richard Peto fareleri ve insanları karşılaştırdı. Bir insanın hücreleri yaklaşık 1.000 kat fazla ve yaklaşık 30 kat daha uzun yaşıyor. Yalnızca sayıma bakılırsa insanlarda kanser riski çok daha yüksek olmalı. Oysa çok farklı değil.",
+        "text_ig": "Richard Peto fareleri ve insanları karşılaştırdı. Bizim hücrelerimiz yaklaşık 1.000 kat fazla ve yaklaşık 30 kat uzun yaşıyoruz. Kanser riskimiz çok farklı değil."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: beden büyüklüğüne karşı kanser riskini gösteren bir saçılım grafiği; noktalar düz yayılırken noktalı bir çizgi beklenen dik yükselişi gösteriyor.",
+        "text_site": "Peto'nun gözlemi sınandı. Hayvanat bahçelerindeki 36 memeliyle 2015'te yapılan bir çalışma kanser riskini beden kütlesi ve yaşam süresiyle karşılaştırdı. Daha büyük ve daha uzun yaşayan hayvanlar daha çok kansere yakalanmadı, bazıları daha az yakalanmış göründü. Bu uyuşmazlığa Peto paradoksu denmeye başlandı.",
+        "text_ig": "Hayvanat bahçelerindeki 36 memeliyle 2015'te yapılan bir çalışma, büyüklük ya da yaşam süresiyle kanser riski arasında bir bağ bulmadı. Bu uyuşmazlığa Peto paradoksu denmeye başlandı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: “insan” yazan büyük bir kalkanın yanında “fil” yazan yirmi küçük kalkandan oluşan bir ızgara.",
+        "text_site": "Bazı cevaplar ortaya çıkıyor. Bir Afrika filinde TP53 adlı bir koruyucu genin yirmi kopyası var, insanlarda ise bir tane. Fil hücreleri hasar gördüğünde bölünmeye devam etmektense kendini yok etme olasılıkları daha yüksek. Fazladan koruyucular onları güvende tutmaya yardımcı olabilir.",
+        "text_ig": "Fillerde TP53 adlı hücre koruyucu genin yirmi kopyası var. İnsanlarda bir tane. Hasar gören fil hücrelerinin kendini yok etme olasılığı daha yüksek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dört ucu olan dallanan bir ağaç: bir kalkan, soru işaretli noktalı bir halka, bir zikzak ve bir damla.",
+        "text_site": "Bu tek bir numara değil. Balinaların fazladan TP53 kopyaları taşımadığı görülüyor ve grönland balinasında bile fazladan koruyucu kopya izi yok. Çıplak köstebek fareleri ve kör köstebek farelerinin kendi, farklı savunmaları var. Her soy kendi yolunu bulmuş gibi.",
+        "text_ig": "Bu tek bir numara değil. Balinalar fazladan TP53 kopyası taşımıyor gibi. Köstebek fareleri başka savunmalar kullanıyor. Her grup kendi yolunu bulmuş gibi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: beklenen işaretli dik noktalı bir çizgi ve noktaların izlediği gözlenen işaretli yumuşak düz bir çizgi içeren bir saçılım grafiği.",
+        "text_site": "Tablo netleşiyor. Hayvanat bahçesi hayvanlarıyla yapılan yeni bir çalışma, daha büyük türlerin gerçekten daha çok kanser olduğunu, ama yalnızca büyüklüğün öngördüğünden daha az olduğunu buldu. Evrim bulmacayı birçok kez çözmüş gibi görünüyor. Her türün bunu nasıl yaptığı hâlâ çözülüyor.",
+        "text_ig": "Yeni veriler: daha büyük türlerde gerçekten daha çok kanser var, yalnızca büyüklüğün öngördüğünden az. Evrim bunu birçok kez çözmüş gibi. Nasıl olduğu hâlâ bulunuyor."
+      }
+    ],
+    "engagement": {
+      "question": "Çok büyük bir hayvan tasarlıyor olsan hücrelerine hangi savunmaları verirdin? Fikrini yorumlarda paylaş.",
+      "alt": "Çerçeveli bir sahne: bir sırada üç boş kalkan taslağı."
+    },
+    "ig_caption": "Bir balinanın hücre sayısı sende olandan yaklaşık 1.000 kat fazla, peki neden çok daha fazla kansere yakalanmıyor? Biyologların hâlâ çözmeye çalıştığı bir bulmaca için kaydır."
+  }
 }

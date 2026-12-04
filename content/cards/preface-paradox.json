@@ -93,5 +93,52 @@
       "url": "https://philarchive.org/archive/KIMTPS-3"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti2.rapor.md §Preface (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti2.rapor.md §Preface (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Önsöz paradoksu",
+    "badge_reason": "Filozoflar, yazarın inançlarının tutarsız görünse de makul olduğunda hemfikir, ama rakip çözümler sunuyor ve hiçbiri genel kabul görmüyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: her iddiası dikkatle kontrol edilmiş bir kitap alt yazısıyla bir kitap.",
+        "text_site": "Yüzlerce iddia içeren bir tarih kitabını bitiren bir yazar düşün. Her iddia dikkatle araştırılmış ve içtenlikle ileri sürülmüş. İçindeki her iddiaya inanıyor. Sonra önsözü yazmaya oturuyor ve meslektaşlarına ve arkadaşlarına cömert yardımları için teşekkür ediyor.",
+        "text_ig": "Bir yazar yüzlerce iddialı bir tarih kitabını bitiriyor, her biri dikkatle araştırılmış. Hepsine inanıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kalan hatalar benimdir alt yazılı bir metin satırları sayfası.",
+        "text_site": "Önsöze mütevazı bir satır ekliyor: kalan hatalar yalnızca ona ait. Bu sıradan bir cümle. Daha önce de kitap yazmış, okurlar onu düzeltmiş, bu yüzden kitapta en az bir yanlış olduğuna gayet makul biçimde inanıyor.",
+        "text_ig": "Önsözde yazıyor: kalan hatalar benimdir. Daha önce düzeltildi, bu yüzden en az bir hatanın kaçtığına inanıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her iddia doğrudur, hepsi birlikte en az biri yanlıştır, ikisi birden doğru olamaz alt yazıları.",
+        "text_site": "Şimdi neye inandığına bak. Kitaptaki her iddia için inanıyor: bu doğru. Yine de bütün iddiaları birlikte ele alınca inanıyor: en az biri yanlış. Bu inançların hepsi doğru olamaz, yine de ikisini de taşıyor.",
+        "text_ig": "Her iddianın doğru olduğuna inanıyor. İddiaların birlikte en az birinin yanlış olduğuna inanıyor. İkisi birden doğru olamaz."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Makinson, 1965 adı ve rasyonellik ile tutarlılığın birbirinden ayrışıyor gibi göründüğüne dair bir not.",
+        "text_site": "Filozof David Makinson bunu 1965'te tarif etti. Yazarı rasyonel görünüyor, yine de inançları tutarsız bir küme oluşturuyor. Bulmaca, rasyonellik ile tutarlılığın birbirinden ayrıştığı görünmesi; birlikte gitmesini umanlar için rahatsız edici bir sonuç.",
+        "text_ig": "David Makinson bunu 1965'te tarif etti. Yazar rasyonel görünüyor, yine de inançları bir küme olarak tutarsız."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her iddiadan yüzde 99 emin olmak ve o kadar çok iddia ki bazılarının yanlış olması muhtemel alt yazıları.",
+        "text_site": "Olasılık bir giriş sunuyor. Her iddiadan yüzde doksan dokuz emin olsa bile, yeterince iddialı bir kitapta bazılarının yanlış olması çok olası hâle gelebilir. Her inanç makul, bir hata olduğu inancı da, ama birbirleriyle çatışıyorlar.",
+        "text_ig": "Her iddiadan yüzde 99 emin olsa da, yeterince iddiayla bazılarının yanlış olması çok olası. Her inanç makul, ama çatışıyorlar."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: birleştirmeyi bırak, inancı zayıflat ve inancı yeniden düşün üç seçeneği.",
+        "text_site": "Yanıtlar farklı. Makinson ve başkaları, rasyonel inancın birleşim altında kapalı olması gerektiği fikrini reddediyor; yani her parçaya inanmak seni bütüne inanmaya bağlamıyor. Başkaları yazarın neye inandığını zayıflatıyor ya da inancın ne olduğunu yeniden düşünüyor.",
+        "text_ig": "Yanıtlar farklı: inançları birleştirmeyi reddetmek, yazarın inandığını zayıflatmak ya da inancın ne olduğunu yeniden düşünmek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir kitabın yanında piyango paradoksunun akrabası ve hâlâ tartışılıyor sözleri.",
+        "text_site": "Piyango paradoksunun yakın akrabası ve onun gibi, üzerinde uzlaşılmış bir çözüm yok. Filozoflar, hata yapabilir olduğunu bilen biri için rasyonel inancı nasıl tarif edeceklerini hâlâ tartışıyor; bu da neredeyse bir kitap yazmış herkesi anlatıyor.",
+        "text_ig": "Piyango paradoksunun akrabası, uzlaşılmış bir çözüm yok. Hata yapabilen biri bir şeylere rasyonel biçimde nasıl inanmalı?"
+      }
+    ],
+    "engagement": {
+      "question": "Bir kitap yazsan, içindeki her iddiaya inanır ve aynı zamanda bir hata içerdiğine de inanır mıydın? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: bir kitap ve içinde bir hata olup olmadığına dair bir soru."
+    },
+    "ig_caption": "Kitabındaki her iddiaya inanıyor. Aynı zamanda bir hata olduğuna da inanıyor. Önsöz paradoksu için kaydır."
+  }
 }

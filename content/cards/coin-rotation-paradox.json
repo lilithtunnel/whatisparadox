@@ -89,5 +89,52 @@
       "url": "https://mathworld.wolfram.com/CoinParadox.html"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/coinrotation.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/coinrotation.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Madeni para dönüş paradoksu",
+    "badge_reason": "Bir parayı aynı büyüklükte başka bir paranın etrafında bir kez yuvarlamak onu iki kez döndürür ve sade geometri nedenini açıklar: merkezinin yolu kenarından iki kat uzundur. Bulmacada tartışılacak bir şey kalmıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: yan yana değen iki özdeş madeni para; soldaki küçük bir kareyle sabit işaretli, sağdakinde bir ok var, üstünden kıvrık bir ok geçiyor ve yukarıda bir soru işareti asılı.",
+        "text_site": "İki özdeş madeni parayı masaya yan yana koy. Birini sabit tut. Şimdi ötekini onun kenarı boyunca, kaymadan, başladığı yere geri dönene kadar yuvarla. Yuvarlanan para baştan sona kaç kez tam dönüyor?",
+        "text_ig": "İki özdeş madeni para. Biri sabit. Ötekini etrafında kaymadan başladığı yere dönene kadar yuvarlıyorsun. Kaç kez dönüyor?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: aralarında eşittir işareti olan, noktalı kenarlı iki özdeş madeni para; sağdaki paranın içinde tek bir dairesel ok ve altında bir rakamı var.",
+        "text_site": "Çoğu insan bir kez diyor. Doğru gibi geliyor, çünkü üstünde yuvarladığı kenar, paranın kendi kenarı kadar uzun. Bir kenar uzunluğu kadar yuvarla, bir tam dönüş elde et. Hızlı bir bakış bunu söylüyor ve kontrol etmek neredeyse fazla bariz geliyor.",
+        "text_ig": "Çoğu kişi bir kez diyor. Yuvarlandığı kenar kendi kenarı kadar uzun, yani bir tam dönüş doğru görünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ortada bir madeni para ve etrafında dört yerde gösterilen yuvarlanan para; sağdaki ve soldaki paraların okları yukarı, üstteki ve alttakilerin okları aşağı bakıyor.",
+        "text_site": "Yuvarlanan parayı bir okla işaretle, sonra dene. Yarı yolda ok başlangıçtaki yöne zaten bakıyor. Para geri geldiğinde ok iki kez dönmüş oluyor. Para iki tam kez döndü, bir kez değil. Sürpriz bu.",
+        "text_ig": "Bir okla dene. Yarı yolda ok başladığı yöne zaten bakıyor. Başlangıca döndüğünde iki kez dönmüş oluyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir madeni para, yanında yuvarlanan bir para ve yuvarlanan paranın merkezinin yolunu gösteren noktalı bir daire; altta kenar yazan kısa bir çubuk ve yol yazan iki kat uzun bir çubuk.",
+        "text_site": "Neden iki kez? Yuvarlanan paranın ortası öteki paranın etrafında bir daire çiziyor ve bu daire bir paradan iki kat geniş. Yani yolu paranın kendi kenarından iki kat uzun ve her kenar uzunluğundaki yol bir dönüş veriyor.",
+        "text_ig": "Paranın ortası, paradan iki kat geniş bir daire çiziyor. Bu yol kenarından iki kat uzun, bu yüzden iki kez dönüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: düz bir çizgi boyunca yuvarlanan, başlangıçta, yarıda ve sonda gösterilen, oku yukarı, sonra aşağı, sonra yine yukarı bakan ve altında bir rakamı olan para.",
+        "text_site": "Şimdi öteki paranın kenarının düz bir çizgiye açıldığını düşün. Parayı bir kenar uzunluğu boyunca yuvarla, tam bir kez dönüyor, tıpkı ilk tahmin ettiğin gibi. Yani tahmin düz bir yol için doğruydu. Sayıyı değiştiren eğrilik.",
+        "text_ig": "Öteki paranın kenarını çizgiye aç, para ilk tahmin ettiğin gibi bir kez dönüyor. Bir dönüşü ekleyen eğrilik."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: büyük bir orta para ve etrafında altı yerde gösterilen, yarısı büyüklüğünde bir para; her biri her adımda yarım tur daha dönen bir okla ve altında bir rakamla.",
+        "text_site": "Aynı fikir her büyüklük için geçerli. Yuvarlanan paranın kenarının ötekinin kenarı boyunca kaç kez sığdığını say, sonra bir ekle. Kendisinden iki kat geniş bir paranın etrafında üç kez dönüyor. Minik bir benek etrafında yaklaşık bir kez dönüyor.",
+        "text_ig": "Kenarının ötekinin kenarı boyunca kaç kez sığdığını say, sonra bir ekle. İki kat geniş bir paranın etrafında üç dönüş."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: küçük bir güneşin altında yan yana iki özdeş madeni para; sağdaki paranın içinde iç içe iki dairesel ok ve altında bir rakam var.",
+        "text_site": "Yani bulmaca çözüldü ve yalnızca geometri. Özdeş bir paranın etrafında bir kez yuvarlanan para iki kez dönüyor. Ortası kendi kenarının iki katı yol alıyor ve eğrilik ek dönüşü getiriyor. 1982'de bununla ilgili bir SAT sorusunun doğru cevabı yoktu ve yeniden puanlandı.",
+        "text_ig": "Çözülmüş: bu geometri. Paranın yolu kenarının iki katı ve eğrilik bir dönüş ekliyor. Eşit bir paranın etrafında bir kez yuvarlanınca iki kez dönüyor."
+      }
+    ],
+    "engagement": {
+      "question": "Dene: bir para, kendinden üç kat geniş başka bir paranın etrafında bir kez yuvarlanıyor. Kaç kez dönüyor? Yorumlarda yaz, sonra 6. kareye bak.",
+      "alt": "Çerçeveli bir sahne: büyük bir para, yanında okla küçük bir yuvarlanan para ve üstünde büyük bir soru işareti."
+    },
+    "ig_caption": "Bir parayı özdeş bir paranın etrafında bir kez yuvarla. Kaç kez dönüyor? Çoğu kişi bir kez diyor. Cevabın neden iki olduğunu görmek için kaydır, sonra üç kat geniş sürümü dene."
+  }
 }

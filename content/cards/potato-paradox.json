@@ -89,5 +89,52 @@
       "url": "https://mathworld.wolfram.com/PotatoParadox.html"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/potato.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/potato.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Patates paradoksu",
+    "badge_reason": "Bu sade bir aritmetik: patateslerin katı kısmı ağırlığını koruyor, bu yüzden payı yüzde 1'den yüzde 2'ye ikiye katlanınca bütün yarıya iniyor. Şaşkınlık yüzdeler hakkındaki sezgimizden geliyor, bir tartışmadan değil.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: 100 kg işaretli, üstü boş ve dibinde 1 kg katı işaretli çok ince dolu bir şerit olan uzun bir çubuk.",
+        "text_site": "100 kilogram patates düşün. Yüzde 99'u su, yani ağırlığın neredeyse hepsi su. Yalnızca bir kilogramlık ince bir dilim katı patates. Bu iki sayıyı aklında tut, çünkü sonraki adım basit gelecek ama cevap öyle olmayacak.",
+        "text_ig": "100 kilogram patates, yüzde 99 su. Yalnızca bir kilogram katı patates. Bu sayıları aklında tut."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: tepesinden üç dalgalı ok yükselen uzun çubuk ve yanında küçük bir güneş; altında yüzde 99 su ve yüzde 98 su yazıyor.",
+        "text_site": "Şimdi patatesleri bir süre kurumaya bırak. Suyun bir kısmı havaya karışıyor. Sonra yüzde 99 yerine yüzde 98 su oluyorlar. Bu yalnızca bir puan eksik, yani küçücük bir değişiklik gibi geliyor.",
+        "text_ig": "Kurumaya bırak. Biraz su uçuyor. Şimdi yüzde 99 değil yüzde 98 su var. Küçücük bir değişiklik gibi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: önce 100 kg yazan düz çizgili bir çubuk ve yanında aynı boyda, içi boş, noktalı, büyük soru işaretli, şimdi yazan bir çubuk.",
+        "text_site": "Peki patatesler şimdi kaç kilo? Hızlı bir tahmin yaklaşık 98 ya da 99 kilogram diyor. Su payı neredeyse hiç oynamadı, bu yüzden ağırlık da neredeyse oynamamalı. Burada dur ve kendi tahminini yap, çünkü gerçek cevap bir sürpriz.",
+        "text_ig": "Şimdi ne kadar tartıyorlar? Hızlı bir tahmin yaklaşık 98 ya da 99 kilogram diyor. Su payı neredeyse oynamadı. Kendi tahminini yap."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 100 kg yazan uzun bir çubuğun yanında tam yarı boyda 50 kg yazan bir çubuk; üstünde eksik yarıyı gösteren noktalı bir çerçeve.",
+        "text_site": "Cevap 50 kilogram. Su payı yalnızca yüzde 99'dan yüzde 98'e inmesine rağmen patatesler ağırlıklarının yarısını kaybetti. İnsanların buna paradoks demesinin nedeni bu: yüzdedeki küçücük bir değişiklik ağırlıktaki devasa bir değişikliği gizliyor.",
+        "text_ig": "Cevap 50 kilogram. Su payı yalnızca yüzde 99'dan yüzde 98'e indiği hâlde ağırlığın yarısı gitti."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dibinde aynı ince dolu şerit olan uzun bir çubuk ve yarı boyda bir çubuk; aynı 1 kg yazan noktalı bir çizgiyle bağlı.",
+        "text_site": "Anahtar şu. Patateslerden yalnızca su çıktı. Katı kısım, yani bir kilogram, tam olduğu yerde duruyor. Su buharlaşabilir ama katı buharlaşamaz. Yani patatesler şimdi ne kadar tartarsa tartsın, katı kısım hâlâ bir kilogram, ne fazla ne eksik.",
+        "text_ig": "Yalnızca su çıktı. Katı kısım, bir kilogram, hâlâ orada, ne fazla ne eksik."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 50 kg yani yüzde 100 yazan yarı boyda bir çubuk; dibinde 1 kg yani yüzde 2 işaretli ince dolu bir şerit ve altında 49 kg su.",
+        "text_site": "Şimdi paylara bak. Aynı bir kilogramlık katı, artık ağırlığın yüzde 2'si, çünkü yüzde 98'i su. Bir kilogram yüzde 2 ise bütün 50 kilogram. Su 99 kilogramdan 49'a indi, yani 50 kilogram su çıktı.",
+        "text_ig": "Aynı 1 kilogramlık katı artık ağırlığın yüzde 2'si. 1 kilogram yüzde 2 ise bütün 50 kilogram."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üstünde güneş ve içinde büyük bir onay işareti olan kemerli bir kapı.",
+        "text_site": "Yani bulmaca çözüldü ve yalnızca aritmetik. Yüzde bir payı anlatır, bir miktarı değil. Katı payı yüzde 1'den yüzde 2'ye çıktı, yani ikiye katlandı, bu yüzden bütünün yarıya inmesi gerekti. Burada hiçbir şey tartışmalı değil, yalnızca sezgimiz.",
+        "text_ig": "Çözülmüş: bu aritmetik. Katı payı yüzde 1'den yüzde 2'ye çıktı, bu yüzden bütün yarıya indi."
+      }
+    ],
+    "engagement": {
+      "question": "Bunu dene: 200 kilogram patates, yüzde 99 su, yüzde 98 suya kadar kurutuldu. Şimdi ne kadar tartıyor? Cevabını yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: 200 kg, yüzde 99 su yazan uzun bir çubuğun yanında aynı boyda, içi boş, noktalı, büyük soru işaretli, yüzde 98 su yazan bir çubuk."
+    },
+    "ig_caption": "100 kilogram patates, yüzde 99 su. Yüzde 98 su olana kadar bırak. Şimdi ne kadar tartıyor? Şaşırtıcı cevap için kaydır, sonra son karedeki daha zor sürümü dene."
+  }
 }

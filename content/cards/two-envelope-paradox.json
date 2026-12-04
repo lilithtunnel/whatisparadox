@@ -93,5 +93,52 @@
       "url": "https://philsci-archive.pitt.edu/25253/1/two-envelopes-20250506.pdf"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti2.rapor.md §TwoEnvelope (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti2.rapor.md §TwoEnvelope (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "İki zarf paradoksu",
+    "badge_reason": "Saf argümanın başarısız olduğunda hemfikir, ama hangi adımın yanlış gittiğine dair tek bir kabul gören teşhis yok ve yakın tarihli makaleler hâlâ tartışıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: iki zarf ve birinin ötekinin iki katı olduğuna dair bir alt yazı.",
+        "text_site": "Sana iki mühürlü zarf sunuluyor. Tek bildiğin, birinin içinde ötekinin iki katı para olduğu. Birini seçiyorsun, sonra takas etme fırsatı sunuluyor. Zararsız bir soru gibi: takas etmek yardım mı eder, zarar mı verir, yoksa hiç fark mı yaratmaz?",
+        "text_ig": "İki mühürlü zarf. Birinin içinde ötekinin iki katı para var. Birini seçiyorsun, sonra takas edebilirsin."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: x işaretli bir zarf, 2x ya da x bölü 2 işaretli bir başka zarf ve bir soru işareti.",
+        "text_site": "İşte baştan çıkarıcı bir argüman. Zarfındaki miktara x de. Öbüründe ya x'in iki katı ya da yarısı var. Hiçbir bilgi olmadan seçtin, bu yüzden hiçbir şey iki durumdan birini kayırmıyor gibi. Her birinin olasılığı yarım.",
+        "text_ig": "Miktarına x de. Öbüründe 2x ya da x'in yarısı var. Körü körüne seçtin, bu yüzden iki durum da eşit olasılıklı görünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: beklenen değer hesabının 1,25 x olduğunu ve x'ten fazla, bu yüzden takas et alt yazısını gösteren bir sahne.",
+        "text_site": "Şimdi iki durumun ortalamasını al. Zamanın yarısında kazanıyorsun, x'in iki katını alıyorsun. Yarısında kaybediyorsun, x'in yarısını alıyorsun. Ortalama x'in bir tam dörtte bir katı, yani x'ten büyük. Takas, beklenen kazancını dörtte bir artırıyor gibi.",
+        "text_ig": "Durumların ortalamasını al: 2x'in yarısı artı x/2'nin yarısı 1,25x. x'ten fazla, yani takas kârlı görünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her iki yönde oklarla bağlanmış iki zarf ve argüman geri takas et diyor alt yazısı.",
+        "text_site": "Ama bir şey yanlış. Rastgele seçtin, bu yüzden aynı akıl yürütme öbür zarf için de geçerli. Takastan sonra argüman geri takas etmeni, sonra yine takas etmeni söylüyor, sonsuza dek. Hiçbir kazanç olmadan sonsuz takas isteyen akıl yürütme sağlam olamaz.",
+        "text_ig": "Rastgele seçtin, yani aynı argüman öbür zarf için de geçerli. Geri takas et diyor. Ve yine takas et. Sonsuza dek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: x daha küçükse ve x daha büyükse diye iki durumu ayıran ve x'in farklı anlamlara geldiğini belirten bir not.",
+        "text_site": "Yaygın bir teşhis, x'in sessizce anlam değiştirmesi. Zarfında küçük miktar varsa öbüründe x'in iki katı var. Seninkinde büyük miktar varsa öbüründe x'in yarısı var. İki sonuç farklı durumlara ait, bu yüzden onları tek bir ortalamada karıştırmak yanlış gidiyor.",
+        "text_ig": "Bir teşhis: x anlam değiştiriyor. Seninki küçükse öbürü 2x. Büyükse x/2. Farklı durumlar."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: olası her x, sınırsız miktarlar, sonsuz beklenen değer ve en küçük bir madeni para üzerine alt yazılar.",
+        "text_site": "Başka bir teşhis olasılıklara bakıyor. Argümanın her olası x için geçerli olması için miktarların üst sınırı olmaması gerekir ve bazı sürümlerde sonsuz beklenen değer. Gerçek para böyle işlemiyor: en küçük bir madeni parayla onu ikiye bölemezsin.",
+        "text_ig": "Başka bir teşhis: argüman sınırsız miktarlar, hatta sonsuz beklenen değer istiyor. Gerçek paranın en küçük bir madeni parası var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: hangi adım başarısız sorusu ve hâlâ tartışılıyor sözleriyle iki zarf.",
+        "text_site": "Peki çözüldü mü? Herkes aynı fikirde değil. Filozoflar ve matematikçiler hangi adımın başarısız olduğu ve hangi teşhisin en iyi olduğu konusunda hâlâ ayrışıyor. 2025 tarihli bir makale argümanın dört ayrı sürümünü birbirinden ayırıyor ve tartışma son yıllarda yeniden canlandı.",
+        "text_ig": "Çözüldü mü? Hangi adımın başarısız olduğu konusunda herkes aynı fikirde değil. 2025 tarihli bir makale argümanın dört sürümünü ayırıyor."
+      }
+    ],
+    "engagement": {
+      "question": "Zarfları takas eder miydin? Evet diyen argümanda sence neyin yanlış gittiğini aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: iki zarf ve takas eder miydin sorusu."
+    },
+    "ig_caption": "İki zarf. Biri ötekinin iki katı. Matematik takas et, sonra geri takas et, sonsuza dek diyor. Bulmaca için kaydır."
+  }
 }

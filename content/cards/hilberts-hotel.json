@@ -97,5 +97,52 @@
       "url": "https://arxiv.org/abs/1403.0059"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/hilberts-hotel.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/hilberts-hotel.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Hilbert'in Büyük Oteli",
+    "badge_reason": "Matematik kesin: her adım sonsuz kümelerin büyüklüğünü karşılaştırmanın standart kuralından çıkıyor. Yanlış gelen mantık değil, gündelik sezgimiz.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: her birinde bir nokta olan, 1'den 8'e numaralı ve sağa üç noktayla devam eden bir sıra kemerli kapı.",
+        "text_site": "Sonsuz sayıda odası olan bir otel düşün; odalar 1, 2, 3 diye sonsuza kadar numaralı. Bu gece her oda dolu. Ne son bir oda var ne de boş bir oda. Akla gelebilecek en dolu otel gibi duruyor, yine de resepsiyonda tuhaf bir şey olmak üzere.",
+        "text_ig": "Sonsuz odalı bir otel. Bu gece her oda dolu. Ne son bir oda var ne boş bir oda."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dolu bir kemerli kapı sırasının üstünde tek bir nokta ve sırayı gösteren aşağı bakan bir ok.",
+        "text_site": "Yorgun bir yolcu içeri girip oda istiyor. Sıradan bir otelde görevli hayır demek zorunda kalırdı, çünkü her oda dolu. Ama bu otel hiç son odaya varmıyor, bu yüzden görevli durup düşünüyor. Bir yol olabilir.",
+        "text_ig": "Bir yolcu oda istiyor. Her oda dolu, görevli hayır demeli. Ama görevlinin bir fikri var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kemerli kapı sırası; küçük yaylar her misafiri bir kapı sağa taşıyor, ilk kapı yeni, içi boş bir noktaya kalıyor.",
+        "text_site": "Görevli her misafirden bir oda ileri geçmesini istiyor: 1 numara 2'ye, 2 numara 3'e, böyle sürüyor. Kimse odasız kalmıyor, çünkü hep bir sonraki oda var. 1 numaralı oda boşalıyor ve yolcu yerleşiyor.",
+        "text_ig": "Herkes bir oda ileri geçiyor: 1'den 2'ye, 2'den 3'e, sonsuza dek. 1 numara boş. Yolcu yerleşiyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: sekiz kemerli kapılık bir sıra; 1'den 2'ye, 2'den 4'e, 3'ten 6'ya ve 4'ten 8'e yaylar, her tek numaralı kapıda içi boş bir nokta.",
+        "text_site": "Sonra 1, 2, 3 diye sonsuza kadar numaralı yolcular aynı anda geliyor. Görevli her misafirden numarasının iki katı olan odaya geçmesini istiyor: 1'den 2'ye, 2'den 4'e, 3'ten 6'ya. Herkesin yine odası var ve her tek numaralı oda yeni gelenler için boş.",
+        "text_ig": "Şimdi 1, 2, 3 diye sonsuza kadar numaralı yolcular geliyor. Herkes oda numarasının iki katına geçiyor. Bütün tek odalar boş. Herkes sığıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: altında üç nokta olan üç üst üste nokta çubuğu ve aşağıda bir kemerli kapı sırasına inen bir ok.",
+        "text_site": "Sonra 1, 2, 3 diye sonsuza kadar numaralı otobüsler geliyor; her birinde aynı şekilde numaralı yolcular var. Buna bile bir çare var. Her otobüsteki her yolcuya kendi odasını vermenin akıllıca yolları var, böylece kimse dışarıda kalmıyor.",
+        "text_ig": "Sonsuza dek numaralı otobüsler, her birinde aynı şekilde numaralı yolcular? Her yolcuya bir oda vermenin akıllıca yolları var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: biri bütün odalar, biri yalnızca tek numaralı odalar için iki nokta sırası, düz eşleştirme çizgileriyle bağlı.",
+        "text_site": "Bu neden bu kadar yanlış geliyor? Gündelik hayatta dolu bir koleksiyona eklemek onu büyütür. Sonsuz koleksiyonlarda matematikçiler, öğeleri artan kalmadan eşleştirilebiliyorsa ikisine aynı büyüklükte der. Bu kurala göre tek numaralı odalar bütün odalara denk.",
+        "text_ig": "Aynı büyüklük, artan kalmadan eşleştirilebilmek demek. Bu kurala göre tek odalar, bütün odalar kadar çok."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ortasında yan yatmış bir sekiz (sonsuz işareti) olan tek bir büyük kemerli kapı.",
+        "text_site": "Yani otel bir çelişki değil ve içinde matematik kurallarını bozan hiçbir şey yok. Bizi şaşırtıyor, çünkü dolu ve daha fazla hakkındaki alışkanlıklarımız sonlu şeylerden geliyor. Sonsuz odayla, her oda dolu ile başka misafir sığmaz artık aynı şeyi söylemiyor.",
+        "text_ig": "Burada çelişki yok. “Dolu” hakkındaki alışkanlıklarımız sonlu şeylerden geliyor. Sonsuz odayla “her oda dolu” artık “yer yok” demek değil."
+      }
+    ],
+    "engagement": {
+      "question": "Sana en yanlış gelen hangisi: oda değiştirme mi, tek odalar mı, yoksa otobüsler mi? Yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: “oda değiştirme”, “tek odalar” ve “otobüsler” yazan üç boş kemerli kapı, hiçbiri işaretli değil."
+    },
+    "ig_caption": "Sonsuz odalı, her odası dolu bir otel ve yine de bir misafire, sonra koca bir sonsuz kalabalığa yer var. Nasıl olduğunu görmek için kaydır."
+  }
 }

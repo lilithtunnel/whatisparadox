@@ -101,5 +101,52 @@
       "url": "https://www.scientificamerican.com/article/the-fermi-paradox-is-not-fermi-s-and-it-is-not-a-paradox/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/fermi.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/fermi.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Fermi paradoksu",
+    "badge_reason": "Başka yerlerdeki yaşam konusunda ne yönde ne de öbür yönde kanıt var; bu yüzden önerilen birçok açıklama (nadir yaşam, Büyük Filtre, mesafe, sessizlik, kısa ömürlü uygarlıklar) henüz ne kesinleştirilebiliyor ne de elenebiliyor. Hangisinin, varsa, doğru olduğunu hiçbir şey belirlemiyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: iki yörünge halkası ve küçük gezegenleri olan bir güneş, çevresinde serpilmiş minik yıldızlar.",
+        "text_site": "Galaksimiz Samanyolu, Güneş'imiz gibi milyarlarca yıldız barındırıyor. Açık bir gecede gökyüzüne baktığında yalnızca birkaç tanesini görüyorsun. Gökbilimciler çoğunun gezegenleri olduğunu, bazılarının Dünya'ya biraz benzeyebileceğini düşünüyor. Bu, yaşamın başlaması için çok fazla yer demek.",
+        "text_ig": "Galaksimizde Güneş gibi milyarlarca yıldız var. Çoğunun gezegeni var. Bazıları Dünya'ya biraz benzeyebilir. Yaşam için çok fazla yer."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: aynı kesikli çizgide biten iki zaman çizelgesi; bir güneşin yanında kısa bir çubuk, bir yıldızın yanında çok daha uzun bir çubuk.",
+        "text_site": "Güneş'imiz oldukça genç bir yıldız. Galaksideki birçok yıldız milyarlarca yıl daha yaşlı. Yaşam bunlardan birinin çevresinde başladıysa bizden çok büyük bir önde başlamış, biz var olmadan çok uzun bir süre öğrenmiş, inşa etmiş ve büyümüş olurdu.",
+        "text_ig": "Güneş'imiz genç bir yıldız. Birçok yıldız milyarlarca yıl daha yaşlı. Çevrelerindeki yaşamın çok uzun bir önde başlangıcı olurdu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: orta kolunda tek nokta olan bir sarmal galaksi ve yakındaki bir noktadan dışarı yayılan halkalar.",
+        "text_site": "Şimdi yıldızlar arasında, yavaş da olsa yolculuk etmeyi öğrenen tek bir uygarlık düşün. Yakındaki bir yıldıza yerleşiyor, çocukları sonrakilere yerleşiyor. Böyle bir yolculuk mümkünse, tek bir başlangıç noktası birkaç milyon yılda bütün galaksiye yayılabilir.",
+        "text_ig": "Yıldızlar arasında, yavaş da olsa yolculuk eden tek bir uygarlık galaksiyi milyonlarca yılda doldurabilir. Bu kadar yaşlı bir galaksi için kısa bir süre."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kolları çizgilerle bağlı pek çok küçük daireyle noktalanmış bir sarmal galaksi.",
+        "text_site": "Galaksi on milyar yıldan yaşlı ve yayılmak bunun yalnızca küçük bir dilimini alır. Yani tek bir uygarlık bile bunu yapmış olsaydı şimdiye kadar olması gerekirdi. Bize yakın bir yerde sinyaller, ziyaretçiler ya da izler beklerdik.",
+        "text_ig": "Bu mantığa göre galaksinin şimdiye kadar kalabalık olması gerekirdi. Birilerinin sinyallerini, ziyaretçilerini ya da izlerini beklerdik."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yukarı bakan tek bir çanak anten, üstünde yükselen noktalı yaylar ve boş gökyüzünde hiçbir şey.",
+        "text_site": "Yine de baktığımızda ve dinlediğimizde kimseden açık bir iz bulamıyoruz. 1950'de Los Alamos'ta bir öğle yemeğinde fizikçi Enrico Fermi'nin “Herkes nerede?” diye sorduğu söylenir. Her yeri aramadık, ama uzun sessizlik bilim insanlarını hâlâ şaşırtıyor.",
+        "text_ig": "Kimseden açık bir iz yok. 1950'de bir öğle yemeğinde Enrico Fermi'nin “Herkes nerede?” diye sorduğu söylenir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kesikli çizginin üstünde çok nokta, altında birkaç nokta ve dar boğazında tek bir nokta olan bir huni.",
+        "text_site": "Bir fikir, Robin Hanson'ın 1996'da önerdiği Büyük Filtre. Bir gezegenden yolculuk eden bir uygarlığa giden yolda bir adım son derece olasılık dışı olabilir. Arkamızdaysa, nadir olabiliriz. Önümüzdeyse, yine de geçmemiz gerekiyor.",
+        "text_ig": "Bir fikir: Büyük Filtre. Gezegenden yolculuk eden uygarlığa giden yolda bir adım son derece olasılık dışı olabilir. Arkamızda ya da önümüzde olabilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: içinde büyük bir soru işareti olan uzun bir kemer ve çevresinde serpilmiş küçük yıldızlar.",
+        "text_site": "Hangi cevabın doğru olduğunu kimse bilmiyor. Yaşam nadir olabilir, başkaları uzak, sessiz ya da kısa ömürlü olabilir, ya da bambaşka bir şey olabilir. Bu fikirleri henüz kesinleştiremiyoruz ve hiçbiri doğrulanmadı. Yani Fermi paradoksu açık kalıyor ve tek bir keşif tabloyu değiştirebilir.",
+        "text_ig": "Kimse bilmiyor. Yaşam nadir olabilir, başkaları uzak, sessiz ya da kısa ömürlü olabilir. Bu fikirleri henüz kesinleştiremiyoruz. Açık kalıyor."
+      }
+    ],
+    "engagement": {
+      "question": "Sessizliğin hangi açıklaması sana en olası görünüyor: yaşam nadir, uygarlıklar uzun sürmüyor, ya da sessiz kalıyorlar? Nedenini yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: “nadir”, “kısa ömürlü” ve “sessiz” yazan üç boş kemer; içlerinde bir nokta, bir kum saati ve noktalı bir sinyal; hiçbiri işaretli değil."
+    },
+    "ig_caption": "Bizimkinden yaşlı çoğu milyarlarca yıldız ve gökyüzü yine de sessiz. Bilim insanlarının buna neden bulmaca dediğini ve kimsenin cevabı neden bilmediğini görmek için kaydır."
+  }
 }

@@ -93,5 +93,52 @@
       "url": "https://arxiv.org/abs/2004.14081"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti1.rapor.md §Inspection (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti1.rapor.md §Inspection (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Denetim paradoksu",
+    "badge_reason": "Etki, uzunluğa göre yanlı örneklemeden doğuyor ve kanıtlanmış matematik: varışlar kusursuz düzenli değilse tipik bekleme, ortalama aralığın yarısından uzun oluyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: işaretli bir zaman çizgisi, üstünde iki otobüs ve sen yazan bir kişi oku.",
+        "text_site": "Güzergâhındaki otobüsler ortalama on dakikada bir geliyor. Durağa rastgele bir anda varıyorsun. Ne kadar beklemeyi umarsın? Çoğu kişi ortalama aralığın yarısı, yani yaklaşık beş dakika diyor. Makul geliyor. Ama gerçek hayatta çoğu zaman daha uzun hissettiriyor.",
+        "text_ig": "Otobüsler ortalama on dakikada bir geliyor. Rastgele bir anda varıyorsun. Elbette yaklaşık beş dakika beklersin? Çoğu zaman daha uzun hissettiriyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: eşit aralıklı beş çentikli, her aralığı on işaretli bir zaman çizgisi.",
+        "text_site": "Otobüsler kusursuz düzenle, tam on dakika arayla çalışsaydı beş dakika doğru olurdu. On dakikalık bir aralığın herhangi bir yerine eşit olasılıkla düşerdin, yani ortalama olarak yarı yolda olurdun. Düzenli otobüsler tam beklendiği gibi davranır.",
+        "text_ig": "Otobüsler tam on dakika arayla çalışsaydı beş dakika doğru olurdu. Düzenli otobüsler tam beklendiği gibi davranır."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dört çentikli ve aralıkları 4, 12 ve 4 işaretli bir zaman çizgisi.",
+        "text_site": "Gerçek otobüsler öbekleniyor ve kayıyor. Etkiyi görmek için aralıkların dört dakika ile on iki dakika arasında dönüşümlü olduğunu düşün. Ortalama aralık sekiz dakika. Safça bir tahmin yaklaşık dört dakika beklemeni söyler. Gerçekte ne olduğuna bakalım.",
+        "text_ig": "Aralıkların dört dakika ile on iki dakika arasında dönüşümlü olduğunu düşün. Ortalama aralık sekiz. Safça tahmin: dört bekle."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kısa, uzun ve kısa işaretli kutuların olduğu, uzun olanı çok daha geniş bir zaman çizgisi.",
+        "text_site": "Uzun bir aralık, saatin kısa bir aralıktan daha çoğunu kaplıyor. Rastgele bir anda varırsan uzun bir aralığın içine düşme olasılığın daha yüksek. Burada on iki dakikalık aralıklar bütün zamanın dörtte üçünü kaplıyor.",
+        "text_ig": "Uzun bir aralık saatin daha çoğunu kaplıyor. Rastgele varış ona düşmeye daha yatkın. Burada zamanın dörtte üçü."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki dar kutunun arasında geniş bir kutu; dört varıştan üçü ve ortalama bekleme beş dakika alt yazılı.",
+        "text_site": "Yani dört varıştan üçü on iki dakikalık bir aralığa düşüyor ve ortalama bekleme altı dakika. Dörtte biri dört dakikalık bir aralığa düşüyor ve bekleme iki dakika. Ortalaması dört değil, beş dakika. Yanlılık örnekleme biçiminden geliyor.",
+        "text_ig": "Dört varıştan üçü uzun bir aralığa düşüyor ve ortalama altı dakika bekliyor. Kalan bir iki dakika bekliyor. Ortalama bekleme dört değil, beş."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: büyük sınıflardaki öğrencilerle ilgili yazılar bulunan 10, 30 ve 90 işaretli üç kutu.",
+        "text_site": "Aynı etki, sayılma şansının büyüklükle arttığı her yerde ortaya çıkıyor. Öğrencilere sınıflarının büyüklüğünü sorarsan ortalama yanıt okulun ortalama sınıf büyüklüğünden büyük çıkar, çünkü büyük sınıflarda soruyu yanıtlayacak daha çok öğrenci var.",
+        "text_ig": "Öğrencilere sınıflarının büyüklüğünü sor, ortalama okulun gerçek ortalamasını aşar. Büyük sınıflarda daha çok öğrenci var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: düzenli otobüsler ve düştüğün aralıkla ilgili yazıları olan eşit aralıklı bir zaman çizgisi.",
+        "text_site": "Yani otobüs şirketinde bir sorun yok. Etki düz matematik ve adı denetim paradoksu. Otobüsler kusursuz düzenle gelmedikçe tipik bekleme ortalama aralığın yarısından uzun. Talihsiz zamanlama izlenimin kısmen doğru.",
+        "text_ig": "Otobüs şirketinde sorun yok. Otobüsler kusursuz düzenli değilse ortalama aralığın yarısından uzun beklersin."
+      }
+    ],
+    "engagement": {
+      "question": "Denetim paradoksunu başka nerede fark ediyorsun: kalabalık trenlerde, uzun kuyruklarda, dolu restoranlarda? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: üç kutu ve büyük grupların ortalamayı nerede sakladığına dair bir soru."
+    },
+    "ig_caption": "Otobüs neden hep geç görünüyor? Arkasındaki matematik ve on iki dakikalık bir sürpriz için kaydır."
+  }
 }

@@ -89,5 +89,52 @@
       "url": "https://arxiv.org/abs/math/9903160"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/hanging.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/hanging.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Beklenmedik idam paradoksu (sürpriz sınav)",
+    "badge_reason": "Gün gün ilerleyen argüman basit, ama neyin yanlış olduğuna dair üzerinde anlaşılmış bir açıklama yok: önerilen teşhisler (öğrencinin ne bilebileceği, duyurunun kendine atıf yapması, son gün sınavının hâlâ sürpriz olup olamayacağı) tartışmalı kalıyor. Sürpriz sınav paradoksu olarak da bilinir; geleneksel adı beklenmedik idam paradoksudur.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: Pzt'den Cum'ya etiketli beş gün kartından oluşan bir sıranın üstünde mühürlü bir zarf; noktalı bir çizgiyle bağlı.",
+        "text_site": "Cuma günü bir öğretmen bir duyuru yapıyor. Gelecek hafta Pazartesi'den Cuma'ya kadar bir gün sınav olacak. Ve bu bir sürpriz olacak: sınav sabahı hiç kimse bugünün o gün olduğunu bilemeyecek.",
+        "text_ig": "Bir öğretmen diyor ki: gelecek hafta Pazartesi'den Cuma'ya bir gün sınav var. Sürpriz olacak. Sabahı kimse bugün olduğunu bilemeyecek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Perşembe'nin üstünde bir hilal, Cuma'nın üstünde küçük bir göz olan ve Cuma'nın üstü çizilmiş beş gün kartı.",
+        "text_site": "Zeki bir öğrenci düşünmeye başlıyor. Sınav Cuma günü olabilir mi? Perşembe gecesine kadar sınav olmadıysa, Cuma sabahı öğrenci bunun bugün olması gerektiğini bilirdi. Bu bir sürpriz olmazdı. Yani sınav Cuma günü olamaz.",
+        "text_ig": "Sınav Cuma olabilir mi? Perşembe gecesine kadar gelmediyse Cuma sabahı belli olurdu. Sürpriz yok. Yani Cuma olamaz."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Cuma'dan Pazartesi'ye atlayan yaylarla beş gün kartı; Cuma ve Perşembe kesin biçimde, kalanlar noktalı çizgilerle çizilmiş.",
+        "text_site": "Şimdi yalnızca Pazartesi'den Perşembe'ye kadar günler kaldı ve aynı numara yine işliyor. Çarşamba gecesine kadar sınav olmadıysa Perşembe kendini ele verirdi. Yani Perşembe çıktı. Sonra Çarşamba, sonra Salı, sonra Pazartesi. Teker teker her gün çiziliyor.",
+        "text_ig": "Şimdi son gün Perşembe ve aynı numara işliyor. Perşembe çıktı. Sonra Çarşamba, sonra Salı, sonra Pazartesi. Her gün çiziliyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: hepsi çizilmiş beş gün kartı, altında gülümseyen bir öğrenci büstü ve sağda küçük bir güneş.",
+        "text_site": "Öğrenci kendini çok zeki hissediyor. Her gün çizildiğine göre sürpriz bir sınav hiç olamaz ve öğretmen yanılıyor olmalı. Öğrenci rahatlıyor ve gelecek hafta için endişelenmeyi bırakıyor. Sonuçta kanıt kusursuz görünüyor ve her adım mantıklı gelmişti.",
+        "text_ig": "Öğrenci kendini zeki hissediyor. Her gün çizildi, yani sürpriz sınav imkânsız. Öğretmen yanılıyor olmalı. Rahatlama zamanı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Çarşamba'nın doldurulduğu beş gün kartı, üstüne gelen bir sınav kâğıdı, bir ünlem ve altında şaşkın bir öğrenci büstü.",
+        "text_site": "Ama Çarşamba sabahı öğretmen sınavı dağıtıyor. Öğrenci tamamen şaşırıyor, çünkü kanıt bunun olamayacağını söylüyordu. Öğretmenin duyurusu gerçek oldu: kimsenin beklemediği bir günde bir sınav. Peki kim haklıydı, öğrenci mi, öğretmen mi?",
+        "text_ig": "Sonra Çarşamba sabahı öğretmen sınavı dağıtıyor. Öğrenci tamamen şaşırıyor. Duyuru gerçek oldu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dengede tutulan bir terazi; sol kefede çizilmiş bir gün kartı, sağ kefede dolu bir gün kartı ve üstünde bir soru işareti.",
+        "text_site": "Bulmaca şu. Öğrencinin kanıtı adım adım işliyor gibi, yine de sınav yapıldı ve bir sürprizdi. İkisi birden tamamen doğru olamaz. Argümanın içinde gizli bir şey yanlış olmalı, ama tam olarak ne olduğunu söylemek şaşırtıcı biçimde zor.",
+        "text_ig": "Kanıt adım adım sağlam görünüyor. Yine de sınav yapıldı ve sürprizdi. Gizli bir şey yanlış olmalı. Ama ne?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç kemerli kapı; biri büst ve soru işaretiyle, biri bir okla çevrili zarfla, biri küçük bir Cuma kartı ve ünlemle; üstlerinde güneş.",
+        "text_site": "Filozoflar gizli hata konusunda hâlâ tartışıyor. Bazıları öğrencinin ne bileceği konusunda fazla şey varsaydığını söylüyor. Bazıları duyurunun kendinden kafa karıştırıcı bir biçimde söz ettiğini söylüyor. Diğerleri son gün sınavının hâlâ sürpriz olabileceğini söylüyor. Hiçbir açıklama üzerinde anlaşılmış değil.",
+        "text_ig": "Bazıları öğrencinin fazla şey varsaydığını söylüyor. Bazıları duyurunun kendinden söz ettiğini söylüyor. Diğerleri son gün sınavının hâlâ şaşırtabileceğini söylüyor. Hiçbir cevap üzerinde anlaşılmış değil."
+      }
+    ],
+    "engagement": {
+      "question": "Pazartesi'den Perşembe'ye kadar hiçbir şey olmazsa Cuma günkü bir sınav seni yine şaşırtır mıydı? Nedenini yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: beş gün kartı; ilk dördü kesikli ve boş, Cuma dolu ve soru işaretli; altında sade bir öğrenci büstü bekliyor."
+    },
+    "ig_caption": "Bir öğretmen sürpriz sınav duyuruyor. Zeki bir öğrenci bunun olamayacağını kanıtlıyor. Sonra oluyor. Filozofların hâlâ tartıştığı bulmaca için kaydır."
+  }
 }

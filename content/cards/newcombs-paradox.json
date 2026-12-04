@@ -93,5 +93,52 @@
       "url": "https://survey2020.philpeople.org/survey/results/all"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/newcomb.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/newcomb.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Newcomb paradoksu",
+    "badge_reason": "Makul görünen iki argüman zıt seçimleri öneriyor ve filozoflar bölünmüş durumda: profesyonel filozoflarla yapılan 2020 anketinde yaklaşık yüzde 39'u iki kutuyu, yüzde 31'i bir kutuyu seçti. Her cevabın ciddi savunucuları var, bu yüzden tek bir cevap kabul görmüyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: üstünde kısa ışınlar olan büyük, açık bir göz aşağıda oturan küçük bir büst figüre bakıyor.",
+        "text_site": "Tuhaf bir oyunla tanış. Güvenilir bir tahminci, insanların ne seçeceği konusunda neredeyse her zaman haklı. Senden önce birçok oyuncuyu izledi ve her birinin ne yapacağını tahmin etti. Bu gece senin hakkında da bir tahminde bulundu.",
+        "text_ig": "İnsanların ne seçeceği konusunda neredeyse her zaman haklı olan bir tahminciyle oyun. Bu gece senin hakkında da tahminde bulundu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: zemin çizgisinde iki kutu; A kutusunun yanı açık ve içinde birkaç madeni para görünüyor, B kutusu kapalı ve üstünde soru işareti var.",
+        "text_site": "Masada iki kutu var. A kutusu şeffaf ve içinde bin dolar görüyorsun. B kutusu kapalı. İçinde ya bir milyon dolar ya da hiçbir şey var. Ya yalnızca B kutusunu alabilirsin ya da iki kutuyu birden.",
+        "text_ig": "İki kutu. A kutusu şeffaf: bin dolar. B kutusu kapalı: bir milyon dolar ya da hiçbir şey. Yalnız B'yi al ya da ikisini birden."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: solda küçük bir göz, üstünde bir saat ve üstünde soru işareti olan kapalı bir kutuyu gösteren bir ok.",
+        "text_site": "Kural şöyle. Sen gelmeden önce tahminci tahminini yaptı. Yalnızca B kutusunu alacağını tahmin ettiyse içine bir milyon dolar koydu. İkisini de alacağını tahmin ettiyse B kutusunu boş bıraktı. Kutular çoktan dolduruldu.",
+        "text_ig": "Sen gelmeden önce tahminci tahmin yaptı. Yalnız B'yi alacağını tahmin ettiyse B'de bir milyon var. Etmediyse B boş."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: geride kalmış kesikli A kutusunun yanında, üstünde yükselen uzun bir nokta yığını olan ve B kutusunu gösteren bir okla dolu B kutusu.",
+        "text_site": "Yalnızca B kutusunu al, diyor bir taraf. Tahminci neredeyse her zaman haklı. Yani yalnızca B kutusunu alanlar neredeyse her zaman içinde bir milyon dolar buluyor, ikisini birden alanlar ise neredeyse hep yalnızca bin dolar. Seni zengin etme eğiliminde olan kutuyu seç.",
+        "text_ig": "Yalnız B'yi al, diyor bir taraf. Tahminci neredeyse her zaman haklı, bu yüzden yalnız B'yi alanlar neredeyse hep bir milyon buluyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir artı işaretiyle bağlı yan yana A kutusu ve B kutusu ve ikisini bir arada tutan altlarındaki uzun bir eğri.",
+        "text_site": "İkisini de al, diyor öbür taraf. Kutular çoktan dolu ve şimdi yapacağın hiçbir şey içindekini değiştiremez. B kutusunda ne varsa, ikisini birden almak sana bin dolar fazla veriyor. Yalnızca bir kutu almak masada bedava parayı bırakmak demek.",
+        "text_ig": "İkisini de al, diyor öbür taraf. Kutular çoktan dolu. B'de ne varsa, ikisini almak sana bin dolar fazla veriyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dengede tutulan bir terazi; sol kefede küçük bir nokta yığını, sağ kefede kapalı bir kutu.",
+        "text_site": "İki argüman da mantıklı görünüyor, ama zıt cevaplar veriyor. Biri her seçici türüne genellikle ne olduğuna bakıyor. Öbürü seçiminin hâlâ neyi değiştirebileceğine bakıyor. Her biri apaçık doğru görünen bir şeyden başlıyor, bu yüzden ikisini de bir kenara atmak zor.",
+        "text_ig": "İki argüman da mantıklı görünüyor, ama zıt cevaplar veriyor. Biri genellikle ne olduğuna bakıyor. Öbürü hâlâ neyi değiştirebileceğine."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: solu tek bir kapalı kutu, sağı iki kutu tutan iki kemerli kapı; üstlerinde güneş ve aralarında noktalı bir çizgi.",
+        "text_site": "Filozoflar hâlâ ayrışıyor. 2020 anketinde yaklaşık yüzde 39 iki kutuyu, yüzde 31 tek kutuyu seçti. Bazıları hikâyenin tam olarak belirtilmediğini düşünüyor. Her cevabın ciddi savunucuları var ve hiçbir cevap üzerinde anlaşılmış değil. Tartışma sürüyor.",
+        "text_ig": "Filozoflar hâlâ ayrışıyor. 2020 anketinde yaklaşık yüzde 39 iki kutuyu, yüzde 31 tek kutuyu seçti. Hiçbir cevap üzerinde anlaşılmış değil."
+      }
+    ],
+    "engagement": {
+      "question": "Yalnızca B kutusunu mu alırdın, yoksa ikisini birden mi? Seçimini ve nedenini yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: biri “yalnız B” yazan tek bir kutu, biri “ikisi” yazan iki kutu taşıyan iki boş kemerli kapı ve aralarında bir soru işareti."
+    },
+    "ig_caption": "Neredeyse her zaman haklı olan bir tahminci. Bir kutuda bin dolar, ötekinde belki bir milyon. Bir kutu mu alırsın, ikisini birden mi? Filozofları hâlâ bölen bulmaca için kaydır."
+  }
 }

@@ -93,5 +93,52 @@
       "url": "https://en.wikipedia.org/wiki/Rebound_effect_(conservation)"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti1.rapor.md §Jevons (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti1.rapor.md §Jevons (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Jevons paradoksu",
+    "badge_reason": "Mekanizma iyi belgelenmiş ve bir miktar geri tepme geniş kabul görüyor, ama verimlilik kazançlarının ne sıklıkla tamamen silindiği ya da tersine döndüğü (backfire) araştırmacılar arasında tartışmalı.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: daha büyük kömür yığınlı eski bir makine ve daha küçük yığınlı verimli bir makine.",
+        "text_site": "Bir fabrika makinesini her iş için daha az kömür yakan bir makineyle değiştiriyor. Aynı iş artık daha az yakıt istiyor. Fabrikanın toplamda daha az kömür yakacağı kesin. Bu bariz görünüyor ve birçok enerji tasarrufu planının arkasındaki fikir.",
+        "text_ig": "Bir fabrika, iş başına daha az kömür yakan bir makine takıyor. Toplamda daha az kömür yakar, değil mi? Bariz görünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 1865 işaretli, Kömür Sorunu başlıklı ve William Stanley Jevons adlı bir sayfa.",
+        "text_site": "1865'te İngiliz iktisatçı William Stanley Jevons Kömür Sorunu'nu yayımladı. İngiltere'nin kömürünün tükeneceğinden endişeliydi ve bariz planın karşısında durdu. Yakıtı verimli kullanmak üzerine yazarken, tam tersinin doğru olduğunda ısrar etti.",
+        "text_ig": "1865'te William Stanley Jevons Kömür Sorunu'nu yazdı. Kömürü daha verimli kullanmanın tüketimi azaltmadığını savundu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: küçük kömür yığınlı tek bir makineden çok sayıda küçük makineye uzanan bir sahne.",
+        "text_site": "Akıl yürütmesi şöyleydi. Bir makine iş başına daha az kömür kullanırsa onu çalıştırmak ucuzlar. Ucuz iş daha çok kullanıcı ve yeni kullanımlar çekiyor. İş başına kömür düşüyor, ama iş sayısı daha fazla artabilir, bu yüzden yakılan toplam kömür yükseliyor.",
+        "text_ig": "Daha ucuz bir makine daha çok kullanıcı ve yeni kullanımlar çeker. İş başına kömür düşer, ama iş sayısı daha da artabilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yüzde yüzün altı ve yüzde yüzün üstü etiketleri ve geri tepme etkisi sözleri.",
+        "text_site": "Bugün buna geri tepme etkisi deniyor. Verimlilik kazançları fazladan kullanımla kısmen yeniyorsa geri tepme yüzde yüzün altında ve bir miktar tasarruf kalıyor. Fazladan kullanım tasarrufu aşıyorsa yüzde yüzün üstünde. Bu duruma backfire ya da Jevons paradoksu deniyor.",
+        "text_ig": "Yüzde yüzün altındaki geri tepme bir miktar tasarrufu korur. Yüzde yüzün üstü backfire, yani Jevons paradoksu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: verimli bir araba, mil başına daha ucuz ve daha çok mil yazılı bir sahne.",
+        "text_site": "Gündelik örnekler bulmak kolay. Yakıt tasarruflu bir araba mil başına daha az maliyetli, bu yüzden sahibi daha çok sürebilir. Daha ucuz bir lamba daha uzun süre açık bırakılabilir. Her tercih makul, ama verimlilik kullanım maliyetini düşürdüğü için tasarruf biraz azalıyor.",
+        "text_ig": "Verimli bir araba mil başına daha ucuz, bu yüzden sahibi daha çok sürebilir. Verimlilik kullanım maliyetini düşürür ve tasarruf küçülür."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir çizginin iki yanında bir miktar geri tepme üzerinde geniş uzlaşma ve backfire tartışmalı.",
+        "text_site": "İktisatçılar bir miktar geri tepmenin var olduğu konusunda büyük ölçüde hemfikir. Tartıştıkları şey büyüklüğü. Bazı çalışmalar küçük geri tepmeler ve geriye kalan gerçek tasarruflar buluyor. Tüketimin gerçekten arttığı backfire çok daha sert tartışılıyor. Sonuçlar sektöre, ülkeye ve zamana göre değişiyor görünüyor.",
+        "text_ig": "İktisatçılar bir miktar geri tepmenin var olduğunda büyük ölçüde hemfikir. Backfire'a dönüşüp dönüşmediği ve ne sıklıkla dönüştüğü hâlâ tartışmalı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir ok ve soru işaretiyle eski bir makine ve verimli bir makine.",
+        "text_site": "Yani paradoks bir fikir olarak gerçek, ama bir kural olarak tartışmalı. Talep tasarruf kadar hızlı artmadığı sürece verimlilik yine de yardımcı olabilir. Dürüst soru etkinin var olup olmadığı değil, her durumda ne kadar büyük olduğu.",
+        "text_ig": "Talep tasarruf kadar hızlı artmadığında verimlilik yine de yardımcı olabilir. Asıl soru etkinin ne kadar büyük olduğu."
+      }
+    ],
+    "engagement": {
+      "question": "Bir şey daha verimli ya da ucuz olunca onu daha çok kullandığın bir an hatırlıyor musun? Aşağıda anlat.",
+      "alt": "Çerçeveli bir sahne: bir makine ve tasarrufların ne zaman büyümeyle yendiğine dair bir soru."
+    },
+    "ig_caption": "Bir makineyi daha verimli yap, belki daha az değil daha çok yakıt yakarız. 160 yıllık, hâlâ tartışılan bir fikir için kaydır."
+  }
 }

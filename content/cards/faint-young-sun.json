@@ -105,5 +105,52 @@
       "url": "https://en.wikipedia.org/wiki/Archean"
     }
   ],
-  "risk_notes_ref": "claude/kart/open-alti.rapor.md §Faint young Sun (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/open-alti.rapor.md §Faint young Sun (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Soluk genç Güneş paradoksu",
+    "badge_reason": "Yıldız modelleri erken Güneş'in daha sönük olduğunu söylüyor ve eski kayaçlar sıvı su gösteriyor, ama araştırmacılar Dünya'yı neyin sıcak tuttuğu konusunda hâlâ ayrışıyor. 2012 tarihli bir derleme sorunu çözülmemiş buldu; 2020 tarihli bir derleme, daha iyi veri bekleyerek, daha yüksek karbondioksitle büyük ölçüde çözüldüğünü savundu.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: içinde dalgalı bir su çizgisi olan bir Dünya'ya soluk kesikli çizgiler gönderen sönük, noktalı bir Güneş.",
+        "text_site": "Yaklaşık dört milyar yıl önce Güneş bugün olduğundan belirgin biçimde daha az parlak ışıyordu. Bu kadar az ısı gelirken Dünya bir buz topu olmalıydı. Yine de kayaçlar sıvı su olduğunu söylüyor. Genç Dünya nasıl yeterince sıcak kaldı?",
+        "text_ig": "Genç Güneş bugünküden daha sönüktü. Dünya donmuş olmalıydı. Yine de eski kayaçlar sıvı su gösteriyor. Nasıl?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir zaman okunun üzerinde üç Güneş; o zamanki soluk noktalı olan, ortadaki daha parlak dolu olan ve bugünkü parlak olan.",
+        "text_site": "Yıldızlar yaşlandıkça parlıyor. Güneş'in çekirdeğinde hidrojen helyuma dönüşüyor. Çekirdek yavaşça küçülüp ısınıyor ve bu Güneş'in ışımasını artırıyor. Saati geriye sararsan genç Güneş daha sönük. Bu temel yıldız fiziğinden geliyor, tuhaf bir tahminden değil.",
+        "text_ig": "Yıldızlar yaşla parlıyor. Çekirdekte hidrojen helyuma kaynaşıyor, çekirdek küçülüp ısınıyor ve ışıma artıyor. Zamanı geriye sar, Güneş daha sönüktü."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: biri bugün için dolu, biri genç Güneş için daha kısa ve eksik kısmı noktalı çizilmiş iki çubuk.",
+        "text_site": "Tahminler Güneş'in Dünya'nın ilk çağlarında yaklaşık beşte bir ila dörtte bir daha az ışık verdiğini söylüyor. 1972'de Sagan ve Mullen bunun ne anlama geldiğini hesapladı. Bugünkü havayla ve bugünkü yansıtıcılıkla Dünya'nın yüzeyi yaklaşık iki milyar yıl donmuş kalırdı.",
+        "text_ig": "Erken Güneş beşte bir ila dörtte bir daha az ışık veriyordu. 1972'de Sagan ve Mullen, bugünkü havayla Dünya'nın iki milyar yıl donmuş kalacağını gösterdi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: dalgalı çizgileri olan bir kaya levhası, bir çatlak deseni ve mikropların yaptığı türden katmanlı küçük bir kubbe.",
+        "text_site": "Ama kayaçlar aynı fikirde değil. Erken tortullar dalga izleri ve çamur çatlakları taşıyor; bunlar gelip giden suyun işareti. Yastık biçimli lavlar lav suyla buluştuğunda oluşur. Mikropların yaptığı katmanlı fosiller bile var. Yaşam ve sıvı su vardı ve her şeyi kaplayan buzun açık bir işareti yok.",
+        "text_ig": "Ama kayaçlar dalga izleri, çamur çatlakları ve su altında şekillenmiş lavlar ile mikropların bıraktığı katmanlı fosiller gösteriyor. Sıvı su oradaydı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç noktalı halkayla sarılmış bir gezegen; altında karbondioksit, metan ve amonyak yazıyor.",
+        "text_site": "Öne çıkan fikir, ısıyı hapseden daha kalın bir gaz battaniyesi. Sagan ve Mullen amonyağı önerdi, ama güneş ışığı amonyağı parçalıyor. Karbondioksit ve metan daha olası adaylar sayılıyor. Onların bile sınırları var, bu yüzden hiçbir çözüm sorunsuz değil.",
+        "text_ig": "Öne çıkan fikir ısıyı hapseden daha kalın bir gaz battaniyesi: karbondioksit, metan, hatta amonyak. Her birinin sorunları var."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: şeritli bir eski kaya katmanı yığını ve aralarında eşit değildir işareti bulunan kalın noktalı bir gaz battaniyesi.",
+        "text_site": "Çözüm konusunda herkes aynı fikirde değil. 2010 tarihli bir çalışma, eski demirce zengin kayaçlardaki minerallerin çok yüksek sera gazı düzeyleriyle uyuşmadığını savundu. Sorunun bütününe dair 2012 tarihli bir derleme, çözülmüş sayılamayacağı sonucuna vardı. Bilim insanları hâlâ tartışıyordu.",
+        "text_ig": "Herkes aynı fikirde değil. 2010 tarihli bir çalışma eski demirce zengin kayaçların çok yüksek sera gazı düzeyleriyle uyuşmadığını söyledi. 2012 tarihli bir derleme sorunu çözülmemiş buldu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: biri 2012, biri 2020 işaretli iki makale ve aralarında büyük bir soru işareti.",
+        "text_site": "2020'de başka bir derleme sorunun büyük ölçüde çözüldüğünü savundu: daha fazla karbondioksit, belki başka ısıtıcı etkilerin de yardımıyla, okyanusları donmaktan korudu. Buna rağmen yazarları, erken atmosfer hakkında daha iyi kanıta ve daha iyi iklim modellerine hâlâ ihtiyacımız olduğunu söylüyor. Kapanıp kapanmadığı hâlâ tartışılıyor.",
+        "text_ig": "2020'de bir derleme bunun büyük ölçüde çözüldüğünü savundu: daha fazla karbondioksit okyanusları donmaktan korudu. Daha iyi veriye hâlâ ihtiyaç var."
+      }
+    ],
+    "engagement": {
+      "question": "Seni en çok hangi ipucu ikna ederdi: daha sönük Güneş, eski kayaçlar ya da daha kalın gaz battaniyesi? Nedenini yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: Güneş, kayaçlar ve gaz yazan üç boş daire."
+    },
+    "ig_caption": "Genç Güneş daha sönüktü, yine de Dünya'da sıvı su vardı. Bilim insanlarının çözülüp çözülmediği konusunda hâlâ ayrıştığı bir bulmaca için kaydır."
+  }
 }

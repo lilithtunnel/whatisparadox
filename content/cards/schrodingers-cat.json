@@ -97,5 +97,52 @@
       "url": "https://plato.stanford.edu/entries/qt-issues/"
     }
   ],
-  "risk_notes_ref": "claude/kart/schrodinger-mpemba.rapor.md §Schrödinger (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/schrodinger-mpemba.rapor.md §Schrödinger (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Schrödinger'in kedisi",
+    "badge_reason": "Fizikçiler matematik konusunda hemfikir ama kutu açılmadan önce ne olduğu konusunda değil. Rakip yorumlar süperpozisyonların ne zaman bittiğine dair farklı yanıtlar veriyor ve kedinin işaret ettiği ölçüm problemi hâlâ çözülmemiş sayılıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: önünde büyük bir soru işareti olan kapalı bir kutu.",
+        "text_site": "Bir kediyi çelik bir kutuya kapat. İçinde tek bir atomun serbest bırakacağı bir zehir var. Kapağı açana kadar kuantum kuramı atomun hem bozunmuş hem bozunmamış olduğunu söylüyor gibi. Peki kedi canlı mı, ölü mü, yoksa bir şekilde ikisi birden mi?",
+        "text_ig": "Bir kedi kutuya kapatılıyor, kaderi tek bir atoma bağlı. Kuantum kuramı atomun hem bozunmuş hem bozunmamış olduğunu söylüyor gibi. Kedi de ikisi birden mi?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir atomdan sayaca, çekice, zehir şişesine ve kediye uzanan küçük çizimler zinciri.",
+        "text_site": "Bunu 1935'te Erwin Schrödinger, Albert Einstein'la yazışırken tasarladı. Radyoaktif bir atom bir Geiger sayacının yanında duruyor. Sayaç tek bir bozunma yakalarsa bir çekiç zehir şişesini kırıyor ve kedi ölüyor. Bozunma olmazsa kedi yaşıyor.",
+        "text_ig": "Schrödinger bunu 1935'te kurguladı. Geiger sayacı bir bozunma yakalarsa bir çekiç zehir şişesini kırıyor. Yakalamazsa kedi yaşıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: atom için dolu bir nokta ve iki noktalı daire, bir ok ve üst üste binmiş biri dolu biri noktalı iki kedi.",
+        "text_site": "Kuantum kuramı ölçümden önceki bir atomu iki olasılığın aynı anda bir karışımı olarak tarif ediyor; buna süperpozisyon deniyor. Burada atom zehre bağlı, bu yüzden bütün kutu tek bir karışım olmuş gibi: aynı anda canlı ve ölü bir kedi.",
+        "text_ig": "Ölçümden önce bir atom iki sonucun karışımı olarak tarif edilir. Onu zehre bağla, kedi de karışıma yakalanmış gibi görünür."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: tek bir nokta, bir nokta kümesi ve bir kediyi noktalı oklarla bağlayan, üstünde nerede duruyor yazan bir sahne.",
+        "text_site": "Schrödinger bir kedinin gerçekten ikisi birden olabileceğine inanmıyordu. Hikâyeyi Niels Bohr ve Werner Heisenberg'in görüşlerine yönelik saçma bir sonuç olarak sundu. Asıl sorusu şuydu: atomlar bu kurallara uyuyorsa, kurallar nerede geçerliliğini yitiriyor?",
+        "text_ig": "Schrödinger bir kedinin ikisi birden olabileceğini düşünmüyordu. Bunu saçma bir sonuç olarak sundu. Sorusu: kuantum kuralları nerede bitiyor?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: soru işaretli bir kutudan tek sonuç, ikisi de kalıyor ve erken çöküş etiketli üç daireye üç ok.",
+        "text_site": "Fizikçiler hâlâ farklı yanıtlar veriyor. Bir yoruma göre ölçüm tek bir sonuç veriyor ve açılmadan önceki kapalı kutu tarif edilmiyor. Bir diğerine göre iki sonuç da ayrı dallarda varlığını sürdürüyor. Üçüncüsüne göre süperpozisyonlar, kimse bakmadan önce kendiliğinden çöküyor.",
+        "text_ig": "Fizikçiler farklı yanıtlar veriyor. Ölçümde tek sonuç. İki sonuç ayrı dallarda. Ya da kimse bakmadan kendiliğinden gerçekleşen çöküş."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: atom, diyapazon ve kedi etiketli, uzunlukları artan üç yatay çubuk; en uzunu noktalı.",
+        "text_site": "Deneyler giderek daha büyük şeyleri süperpozisyona soktu: tek tek iyonları, devreleri, hatta kabaca on trilyon atom içeren minik bir diyapazonu. Ama bu durumlar kırılgan ve kısa ömürlü, ve kimse bunu bir kediye yakın hiçbir şeyle yapmadı.",
+        "text_ig": "Deneyler iyonları, devreleri ve yaklaşık on trilyon atomluk minik bir diyapazonu süperpozisyona soktu. Kediye yakın hiçbir şey henüz yok."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: önünde büyük bir soru işareti olan kapalı bir kutu.",
+        "text_site": "Yani kedi hâlâ canlı bir soru. Fizikçiler hangi yorumun doğru olduğu konusunda hemfikir değil ve kedinin işaret ettiği ölçüm problemi hâlâ çözülmemiş sayılıyor. Schrödinger'in saçma resmi, fikirleri karşılaştırmanın başlıca yollarından biri olmaya devam ediyor.",
+        "text_ig": "Hangi yorumun doğru olduğu konusunda anlaşma yok. Kedinin işaret ettiği ölçüm problemi hâlâ çözülmemiş."
+      }
+    ],
+    "engagement": {
+      "question": "Kedinin hangi yorumu sana en doğal geliyor: tek sonuç, çok dal ya da erken çöküş? Nedenini yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: tek, çok ve çöküş etiketli üç boş daire."
+    },
+    "ig_caption": "Kedi canlı mı, ölü mü, yoksa ikisi birden mi? Saçma görünsün diye tasarlanmış ve hâlâ tartışma doğuran düşünce deneyi için kaydır."
+  }
 }

@@ -93,5 +93,52 @@
       "url": "https://aporia.byu.edu/pdfs/ernst-hempels_raven.pdf"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti2.rapor.md §Raven (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti2.rapor.md §Raven (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Karga paradoksu",
+    "badge_reason": "Filozoflar nasıl çözüleceği konusunda ayrışıyor: Hempel sonucu kabul etti, Bayesçiler desteğin çok küçük olduğunu söylüyor, başkaları denklik koşulu gibi bir öncülü reddediyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: her siyah karganın iddiayı desteklediğine dair bir alt yazıyla üç siyah karga.",
+        "text_site": "Bütün kargaların siyah olduğu iddiasını sınamak istediğini varsay. Gördüğün her siyah karga onu destekliyor gibi. Bir beyaz karga onu yıkardı. Bu sağduyu gibi hissettiriyor: bir iddianın kanıtı, ona uyan bir örnek.",
+        "text_ig": "Bütün kargaların siyah olduğunu sınamak için kargalara bakıyorsun. Her siyah karga iddiayı destekliyor. Bir beyaz onu batırır."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ile aynı şeyi söyler sözleriyle bağlanmış iki ifade.",
+        "text_site": "Şimdi mantığın aynı şeyi ikinci bir biçimde söyleyebildiğine dikkat et. Bütün kargalar siyahtır, tam olarak şunla aynı anlama geliyor: siyah olmayan her şey karga değildir. Biri doğruysa öbürü de doğru olmalı ve tersi.",
+        "text_ig": "Mantık aynı şeyi başka biçimde söyleyebilir. Bütün kargalar siyahtır, siyah olmayan her şey karga değildir demek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: siyah değil, karga değil alt yazılı bir ayakkabı.",
+        "text_site": "Aynı sağduyuyu ikinci ifadeye uygula. Hangi gözlemler ona uyuyor? Beyaz bir ayakkabı. Siyah değil ve karga değil. Siyah kargaları kanıt sayan aynı akıl yürütmeyle beyaz ayakkabı ikinci ifadeyi destekliyor.",
+        "text_ig": "Aynı sağduyuyu ikinci ifadeye uygula. Beyaz bir ayakkabı siyah değil ve karga değil. Uyuyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir kargaya giden okla bir ayakkabı ve bütün kargalar siyah mı sorusu.",
+        "text_site": "İşte paradoks. Beyaz ayakkabı ikinci ifadeyi destekliyorsa ve ikinci ifade birinciyle aynı şeyi söylüyorsa, beyaz ayakkabı bütün kargaların siyah olduğu iddiasını destekliyor. Kuşbilimi dolabından yapabilirdin, üstelik tek bir karga görmeden.",
+        "text_ig": "Yani ayakkabı, birinciyle aynı anlama gelen ikinci ifadeyi destekliyor. Beyaz bir ayakkabı kargalar hakkında kanıt mı?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Hempel, 1940'lar adı ve tuhaflığın zaten bildiğimiz şeylerden geldiğine dair bir not.",
+        "text_site": "Carl Hempel bunu 1940'larda tarif etti. Tuhaf sonucu kendisi kabul etti. Tuhaflığın dile getirilmemiş arka plan bilgisinden geldiğini savundu: ayakkabılar ve kargalar hakkında zaten çok şey biliyoruz ve bu, neyin saydığına dair hissimizi biçimlendiriyor.",
+        "text_ig": "Carl Hempel bunu 1940'larda tarif etti ve sonucu kabul etti. Tuhaflığı dile getirilmemiş arka plan bilgisine bağladı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Bayesçi bir görüşü bir öncülü reddeden diğer görüşlerden ayıran bir sahne.",
+        "text_site": "Başkaları aynı fikirde değil. Bayesçi bir görüşe göre ayakkabı iddiayı destekliyor, ama yalnızca çok küçük bir miktarda, çünkü siyah olmayan şeyler kargalardan çok daha fazla. Başka düşünürler, eşdeğer ifadelerin aynı kanıtı paylaşması gerektiği gibi bir öncülü reddediyor.",
+        "text_ig": "Bayesçi görüş ayakkabının yalnızca az yardım ettiğini söylüyor, çünkü siyah olmayan şeyler kargalardan çok fazla. Başkaları bir öncülü reddediyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir karga ve bir ayakkabı ve bir ayakkabı ne kadar sayılır sorusu.",
+        "text_site": "Yani paradoks hâlâ tartışılıyor. Filozoflar hangi varsayımdan vazgeçileceği ve beyaz ayakkabının, eğer sayılıyorsa, ne kadar sayıldığı konusunda ayrışıyor. Bulmaca, bir şeyi neyin kanıt yaptığına dair her kuram için standart bir sınama vakası olmayı sürdürüyor.",
+        "text_ig": "Paradoks hâlâ tartışılıyor. Filozoflar hangi varsayımdan vazgeçileceği ve beyaz ayakkabının ne kadar sayıldığı konusunda ayrışıyor."
+      }
+    ],
+    "engagement": {
+      "question": "Hangi varsayımdan vazgeçerdin: örneklerin doğruladığından mı, eşdeğer ifadelerin kanıtı paylaştığından mı? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: bir ayakkabı ve bir kuş kitabına ait olup olmadığına dair bir soru."
+    },
+    "ig_caption": "Beyaz bir ayakkabı, bütün kargaların siyah olduğunun kanıtı mı? Filozofları hâlâ bölen bir mantık bulmacası için kaydır."
+  }
 }

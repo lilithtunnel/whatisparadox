@@ -93,5 +93,52 @@
       "url": "https://arxiv.org/pdf/1105.4376"
     }
   ],
-  "risk_notes_ref": "claude/kart/open-alti.rapor.md §Loschmidt (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/open-alti.rapor.md §Loschmidt (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Loschmidt paradoksu",
+    "badge_reason": "Boltzmann'ın yanıtı, yani yasaların tersine çevrilebilir ama olasılıkların öyle olmadığı, tek yönlü davranışın nasıl ortaya çıkabileceğini gösteriyor. Soruyu evrenin çok düzenli başlangıcına devrediyor ve neden öyle başladığı hâlâ açıklanamıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: bütün bir fincan ve bir yığın kırık parça; fincandan parçalara dolu bir ok ve soru işaretli geri noktalı bir ok.",
+        "text_site": "Bir fincanı düşür, paramparça olur. Hiç kimse parçaların geri toplanıp bir araya geldiğini görmedi. Yine de küçücük parçaların temel hareket yasaları geriye doğru da ileriye doğru olduğu kadar işliyor. Peki tek yönlü sokak nereden geliyor?",
+        "text_ig": "Bir fincan kırılıyor. Hiç kimse parçaların geri toplandığını görmedi. Yine de hareket yasaları geriye doğru da aynı işliyor. Neden tek yön?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: noktaların bir köşede toplandığı bir kutu, bir ok ve noktaların eşit yayıldığı bir kutu.",
+        "text_site": "1870'lerde Ludwig Boltzmann gazın neden yayıldığını açıkladı. Bütün gazın bir köşeye sıkıştığı bir kutu düşün. Molekülleri birbirine çarpmaya bırak, kutu eşit dolana kadar yayılıyorlar. Hesabı, gazın neden eşit bir yayılmaya yöneldiğini gösterdi.",
+        "text_ig": "1870'lerde Ludwig Boltzmann gazın neden yayıldığını açıkladı. Molekülleri çarpmaya bırak, kutuyu eşit dolduruyorlar."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yayılmış noktaların olduğu bir kutu, her noktada noktalı bir köşeye geri bakan küçük bir ok.",
+        "text_site": "1876'da Josef Loschmidt itiraz etti. Yayılmış gazı al ve zihninde her molekülün hızını ters çevir. Yasalar o hareketi de mümkün kılıyor. Moleküller izlerini geri sürüp köşeye sıkışırdı. Yasalar iki yönde de işliyorsa bu neden hiç görülmüyor?",
+        "text_ig": "1876'da Josef Loschmidt itiraz etti: her molekülün hızını ters çevir, gaz izlerini geri sürüp köşeye döner. Yasalar buna izin veriyor. Neden hiç görülmüyor?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: sıkışmış tek bir düzenleme olan küçük bir kutunun yanında kalabalık yayılmış noktalarla dolu büyük bir kutu.",
+        "text_site": "Boltzmann 1877'de yanıtladı: ikinci yasa olasılıklarla ilgili. Yayılmış düzenlemeler sıkışmış olanlardan astronomik ölçüde fazla, bu yüzden gaz neredeyse her zaman onlara doğru kayıyor. Geriye hareket mümkün, ama kusursuz biçimde düzenlenmiş bir başlangıç gerektiriyor. Yasak değil, yalnızca saçma derecede olasılık dışı.",
+        "text_ig": "Boltzmann 1877'de yanıtladı: mesele olasılıklar. Yayılmış düzenlemeler sıkışmış olanlardan çok daha fazla, bu yüzden tersine dönme saçma derecede olasılık dışı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir zaman oku boyunca üç kutu: dağınık noktalı bir kutu, düzenli bir ızgaralı bir kutu ve dağınık noktalı bir kutu.",
+        "text_site": "Bir tuzak var. Yalnızca olasılıklara bakılırsa yalnızca gelecek değil, geçmiş de büyük olasılıkla bir dağınıklıktı. Tek yönlü bir ok için geçmişin özel olması gerekiyor: evren son derece düzenli, düşük entropili bir durumda başlamış olmalı. Kırılan fincanlarımız o düzenli başlangıca uzanıyor.",
+        "text_ig": "Bir tuzak var. Yalnızca olasılıklar geçmişin de dağınık olduğunu söyler. Zamanın tek yöne akması için evren çok düzenli bir durumda başlamış olmalı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: düz bir çizgi üzerindeki küçük bir tümsekten, genişleyen halkalardan ve soru işaretli noktalı bir halkadan düzenli bir ızgara kutusuna noktalı oklar.",
+        "text_site": "Başlangıç neden bu kadar düzenliydi? Fikirler var, ama hiçbiri kesinleşmedi. Boltzmann hayatının sonlarında bizim bölgemizin, geniş ve çoğunlukla karışmış bir evrende nadir bir dalgalanma olabileceğini öne sürdü. Kozmik şişme kısmi bir açıklama olarak önerildi. Düzenli başlangıç bir soru olarak kalıyor.",
+        "text_ig": "Başlangıç neden bu kadar düzenliydi? Fikirler var ama hiçbiri kesinleşmedi. Boltzmann nadir bir dalgalanmayı öne sürdü. Şişme bir kısmını açıklayabilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: sağda dağınık kırık parçalar, soldaki düzenli ızgara kutusuna geri uzanan uzun noktalı bir ok.",
+        "text_site": "Yani paradoks küçüldü ama kaybolmadı. Zamanda simetrik yasalar ve olasılıklar, başlangıç düzenliyse karmaşanın neden büyüdüğünü açıklıyor. Loschmidt'in sorusu daha büyük bir soruya dönüştü: evren neden öyle başladı? Kırılan her fincan ona işaret ediyor.",
+        "text_ig": "Tersine çevrilebilir yasalar ve olasılıklar, başlangıç düzenliyse karmaşanın neden büyüdüğünü açıklıyor. Loschmidt'in sorusu daha büyük bir soruya dönüştü: evren neden öyle başladı?"
+      }
+    ],
+    "engagement": {
+      "question": "Zamanın okunu göstermek için bir süreci filme alıp geriye oynatabilseydin hangisini seçerdin? Yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: birbirine bakan bir oynat üçgeni ve bir geri üçgeni içeren geniş yuvarlak bir kutu."
+    },
+    "ig_caption": "Fizik geriye doğru da aynı işliyor, peki zaman neden yalnızca tek yöne akıyor? Evrenin en başına kadar uzanan bulmaca için kaydır."
+  }
 }

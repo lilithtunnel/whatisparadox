@@ -93,5 +93,52 @@
       "url": "https://www.scientificamerican.com/article/mathematical-games-1959-10/"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti1.rapor.md §Boy or Girl (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti1.rapor.md §Boy or Girl (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Oğlan mı Kız mı paradoksu",
+    "badge_reason": "Bilginin nasıl ulaştığı belirtilince matematik kesinleşiyor: bir yöntemle üçte bir, başkasıyla ikide bir. Özgün ifade belirsizdi ve Gardner bunu sonradan kabul etti.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: bir kişinin yanında B işaretli bir daire ve soru işaretli bir daire.",
+        "text_site": "Klasik bir bulmaca. Bay Smith'in iki çocuğu var. En az biri oğlan. İki çocuğun da oğlan olma olasılığı nedir? Çoğu insan ikide bir diyor. Apaçık geliyor. Ama iş o kadar basit değil.",
+        "text_ig": "Bay Smith'in iki çocuğu var. En az biri oğlan. İkisinin de oğlan olma şansı nedir? Çoğu kişi ikide bir diyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her biri B ve G harfleriyle farklı sırada işaretlenmiş iki daireden oluşan dört satır.",
+        "text_site": "Büyük çocuk önce olmak üzere iki çocuklu her aile türünü sırala. Oğlan ve oğlan. Oğlan ve kız. Kız ve oğlan. Kız ve kız. Oğlanlar ve kızlar eşit olasılıklıysa bu dört aile de eşit olasılıklı. Şimdiye kadar sağlam.",
+        "text_ig": "Aileleri büyük çocuk önce olmak üzere sırala: oğlan-oğlan, oğlan-kız, kız-oğlan, kız-kız. Her biri eşit olasılıklı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: kız ve kız satırının üstü çarpıyla işaretlenmiş, iki daireli dört satır.",
+        "text_site": "Şimdi çocuklardan en az birinin oğlan olduğunu öğren. Bu kız ve kızı eliyor. Üç aile kalıyor: oğlan ve oğlan, oğlan ve kız, kız ve oğlan. Bir şey öğrenmek olasılıkları eliyor ve artanlar hâlâ gerçek aile olmaya eşit olasılıklı.",
+        "text_ig": "En az bir çocuğun oğlan olduğunu öğren. Kız-kız eleniyor. Eşit olasılıklı üç aile kalıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: oğlan ve oğlan satırı daha kalın çizilmiş, kız ve kız çarpıyla silinmiş iki daireli dört satır.",
+        "text_site": "Kalan üç aileden yalnızca birinde iki oğlan var. Yani olasılık ikide bir değil, üçte bir. Akla gelen yanıt bilinmeyen çocuğu yeni bir yazı tura gibi ele alıyordu, ama bilgi bundan fazlasını yaptı.",
+        "text_ig": "Kalan üç aileden yalnızca birinde iki oğlan var. Yani şans ikide bir değil, üçte bir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir kişinin üstünde B işaretli bir daire ve rastgele bir çocukla tanışmayı anlatan yazılar.",
+        "text_site": "Ama oğlan olduğunu nasıl öğrendin? Rastgele seçilmiş bir çocukla karşılaştığını ve onun oğlan olduğunu varsay. Şimdi öbür çocuk eşit olasılıkla oğlan ya da kız. Olasılık ikide bir. Bu durumda diğer çocuğun cinsiyeti, karşılaştığın çocuğa bağlı değil.",
+        "text_ig": "Bunun yerine rastgele bir çocukla tanıştığını ve onun oğlan olduğunu varsay. Şimdi öbür çocuk yarı yarıya oğlan."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 1959 yazan, metin satırları olan ve Martin Gardner, Scientific American alt yazısı taşıyan bir sayfa.",
+        "text_site": "Martin Gardner bulmacayı 1959'da Scientific American'da sordu. Önce üçte bir yanıtını verdi, sonra ifadenin belirsiz olduğunu kabul etti. Yanıt bilginin nasıl elde edildiğine bağlı, soru bunu söylemiyordu ve farklı okumalar farklı sayılar veriyor.",
+        "text_ig": "Martin Gardner bunu 1959'da Scientific American'da sordu. Sonra ifadenin belirsiz olduğunu kabul etti."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üçte bir ve ikide bir kesirleri ve bilginin nasıl ulaştığına dair yazılar.",
+        "text_site": "Yöntem belirtilince matematik kesinleşiyor: tüm ailelere uygulanan bir süzgeç olarak söylendiyse üçte bir, rastgele bir çocukla karşılaştıysan ikide bir. Paradoks aritmetikte değil, ifadede yaşıyor. Soru yöntemi söylemediği için iki yanıt da kendi varsayımı içinde doğru.",
+        "text_ig": "Yöntem belirtilince matematik kesinleşiyor. Süzgeç olarak üçte bir, rastgele bir çocukla tanıştıysan ikide bir."
+      }
+    ],
+    "engagement": {
+      "question": "Okurken ilk yanıtın değişti mi? Hangi kare fikrini oturttu, hangisi sana itiraz ettirdi? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: B ve G işaretli iki daireli dört satır ve bir oğlan olduğunu nasıl öğrendiğine dair bir soru."
+    },
+    "ig_caption": "İki çocuk, en az biri oğlan. İkisinin de oğlan olma olasılığı nedir? İfadenin yanıtı değiştirdiği bir bulmaca için kaydır."
+  }
 }

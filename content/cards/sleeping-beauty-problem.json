@@ -93,5 +93,52 @@
       "url": "https://www.cmu.edu/dietrich/philosophy/docs/seidenfeld/Phil%20Sci%20Sleeping%20Beautys%20Credences.pdf"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti2.rapor.md §SleepingBeauty (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti2.rapor.md §SleepingBeauty (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Uyuyan Güzel problemi",
+    "badge_reason": "Filozoflar ve istatistikçiler yarım ile üçte bir arasında bölünmüş durumda. Üçtebirciler yayımlanmış görüşlerin çoğunluğu, ama yarımcıların da özenli savunucuları var ve 2000'den beri uzlaşma ortaya çıkmadı.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: uyuyan harfli bir yatak, bir kez uyan etiketli yazı parası ve iki kez uyan etiketli tura parası.",
+        "text_site": "Pazar günü Uyuyan Güzel'e kurallar anlatılıyor. Adil bir para atılacak. Yazı gelirse bir kez, Pazartesi uyandırılacak. Tura gelirse iki kez, Pazartesi ve Salı uyandırılacak. Hangisinin olduğunu bilmeyecek ve her uyandığında bunu tahmin etmesi istenecek.",
+        "text_ig": "Pazar: adil bir para atılıyor. Yazı gelirse Pazartesi bir kez uyandırılıyor. Tura gelirse Pazartesi ve Salı uyandırılıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: Pazartesi mi Salı mı sorusu ve paranın yazı gelmesine ilişkin inanç derecesi olan bir yatak.",
+        "text_site": "Uyanmalar arasında belleği siliniyor, bu yüzden her uyanış birbirinin aynısı hissettiriyor. Her uyandığında soruluyor: paranın yazı geldiğine dair inanç derecen, yani kanaat düzeyin nedir? Günün Pazartesi mi Salı mı olduğunu söyleyemiyor.",
+        "text_ig": "Uyanmalar arasında belleği siliniyor. Her uyandığında paranın yazı geldiğine dair inanç derecesi soruluyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir paradan yazıya ve turaya dallanan, Pazartesi ve Salı kutuları olan bir şema.",
+        "text_site": "Yarımcılar yarım diyor. Para adil ve uyandığında hiçbir şey öğrenmedi: en az bir kez uyandırılacağını biliyordu. Pazar günkü yazı inancı yarımdı, bu yüzden yarım kalmalı. Bu, David Lewis'in savunduğu görüş.",
+        "text_ig": "Yarımcılar yarım diyor. Para adil ve uyanmak ona hiçbir şey öğretmedi, bu yüzden Pazar inancı kalıyor. David Lewis savundu."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: tura Salı uyanışı daha kalın çizilmiş dallanan bir şema.",
+        "text_site": "Üçtebirciler üçte bir diyor. Üç olası uyanış var: yazı Pazartesi, tura Pazartesi, tura Salı. Onları ayırt edemiyorsa her biri eşit olasılıklı görünüyor. Üçünden yalnızca biri yazıyı izliyor. Adam Elga bu yanıtı 2000'de savundu.",
+        "text_ig": "Üçtebirciler üçte bir diyor. Üç ayırt edilemez uyanış: yazı Pazartesi, tura Pazartesi, tura Salı. Yalnızca biri yazıyı izliyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yarımcıları ve üçtebircileri başvurdukları kurallara göre ayıran bir sahne.",
+        "text_site": "Her tarafın güçlü bir argümanı ve zor bir itirazı var. Üçtebirciler uzun vadeli uyanış sayımlarını gösterebilir, ama yanıtları inançların nasıl değişmesi gerektiğine dair başka bir ilkeyle çatışıyor. Yarımcılar adil parayı adil tutuyor, ama günü öğrenince tuhaf sonuçlarla karşılaşıyor.",
+        "text_ig": "Her tarafın güçlü bir argümanı ve zor bir itirazı var. Üçtebirciler uyanışları sayıyor. Yarımcılar adil parayı koruyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 1980'lerin ortasından 2000 ve 2001'e uzanan, Zuboff, Elga ve Lewis adlarının olduğu bir zaman çizgisi.",
+        "text_site": "Bulmaca, Arnold Zuboff'un 1980'lerin ortasındaki yayımlanmamış çalışmasına dayanıyor. Adam Elga onu 2000'de bir makaleyle ünlü yaptı ve David Lewis ertesi yıl yanıt verdi. Filozoflar o zamandan beri tartışıyor; yayımlanmış görüşlerin çoğunluğu üçtebirci.",
+        "text_ig": "Zuboff'un 1980'lerin ortasındaki çalışmasına dayanıyor. Elga 2000'de ünlü yaptı, Lewis 2001'de yanıtladı. Yayımlanmış görüşlerin çoğunluğu üçtebirci."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yan yana üçte bir ve yarım ve hâlâ tartışılıyor sözleri.",
+        "text_site": "Yani problem hâlâ açık. Üçte birin ve yarımın her ikisinin de özenli savunucuları var ve anlaşmazlık, inanç derecesinin neyi izlemesi gerektiğine dayanıyor olabilir. Para basit. Uyanmanın sana ne söylediği ise zor kısım.",
+        "text_ig": "Problem hâlâ açık. Üçte birin ve yarımın da özenli savunucuları var. Uyanmanın ona ne söylediği zor kısım."
+      }
+    ],
+    "engagement": {
+      "question": "Deneyde uyanıyorsun ve soruluyor. Yanıtın ne ve en iyi nedenin ne? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: uyuyan harfli bir yatak ve hangi gün olduğuna dair bir soru."
+    },
+    "ig_caption": "Uyanıyor ve adil bir para hakkında soruluyor. Yarım mı, üçte bir mi? Filozofları hâlâ bölen bir bulmaca için kaydır."
+  }
 }

@@ -89,5 +89,52 @@
       "url": "https://en.wikipedia.org/wiki/Prisoner%27s_dilemma"
     }
   ],
-  "risk_notes_ref": "out/prisoners-dilemma.rapor.md (internal, never rendered)"
+  "risk_notes_ref": "out/prisoners-dilemma.rapor.md (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Mahkûmun ikilemi",
+    "badge_reason": "Tek turluk oyunun matematiği belli, ama uzmanlar mantıklı oyuncuların ne yapması gerektiği, oyunu tekrarlamanın cevabı değiştirip değiştirmediği ve bunun işbirliği ile ahlak hakkında ne gösterdiği konusunda hâlâ ayrışıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: dolu bir duvarla ayrılmış iki kemerli kapı, her birinin içinde küçük, oturan bir figür.",
+        "text_site": "İki kişi aynı küçük hata için ayrı odalarda sorguya alınıyor. Birbirleriyle konuşamıyorlar. İkisine de aynı teklif yapılıyor: diğerinin aleyhine konuşmak ya da susmak. Sana ne olacağı, ikinizin de seçimine bağlı.",
+        "text_ig": "İki kişi ayrı odalarda sorguda. Konuşamıyorlar. Her biri ya diğerinin aleyhine konuşur ya da susar. Herkesin payı iki seçime bağlı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her kenarında “sus” ve “konuş” yazan iki çarpı iki bir ızgara; dört hücrede 1 ve 1, 5 ve 0, 0 ve 5, 3 ve 3.",
+        "text_site": "Teklifin bir sürümü şöyle. İkisi de susarsa her biri 1 yıl alıyor. Biri konuşup öteki susarsa, konuşan serbest kalıyor, susan 5 yıl alıyor. İkisi de konuşursa her biri 3 yıl alıyor.",
+        "text_ig": "İkisi de susarsa herkese 1 yıl. Biri konuşursa o serbest, öteki 5 alır. İkisi de konuşursa herkese 3 yıl."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki sütun sayı, 0'ın üstünde 1 ve 3'ün üstünde 5, her ikisinde de iki sayının arasında aşağı bir ok.",
+        "text_site": "Onlardan biri gibi düşün. Öteki susarsa, konuşmak bana bir yıl yerine özgürlük kazandırıyor. Öteki konuşursa, konuşmak beni 5 yıl yerine 3 yıla mal oluyor. Öteki ne yaparsa yapsın, konuşmak benim için daha iyi. Yani konuşmak açık seçim gibi görünüyor.",
+        "text_ig": "Onlardan biri gibi düşün. Öteki ne yaparsa yapsın konuşmak benim için daha iyi. Konuşmak açık seçim gibi görünüyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki çarpı iki ızgara; 3 ve 3 hücresinin etrafında kalın bir halka, 1 ve 1 hücresinin etrafında noktalı bir çerçeve, ikisini bağlayan ve yarıda kalan noktalı bir ok.",
+        "text_site": "Ama öteki kişi de aynı şekilde akıl yürütebilir. Böylece ikisi de konuşuyor ve ikisi de 3 yıl alıyor. İkisi de sussaydı her biri yalnızca 1 alırdı. Her seçim tek başına mantıklı, ama birlikte ikisini de daha kötü duruma sokuyor. Tek başına seçimini değiştirmekten kimse kazanmıyor.",
+        "text_ig": "Öteki de aynı şekilde düşünür. İkisi de konuşur, 3 yıl alır. İkisi de susarsa 1 olurdu. Her seçim tek başına mantıklı. Birlikte ikisi de kaybeder."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir sırada beş çift daire, son ikisi noktalı çizili; altında ileriye bakan uzun bir ok.",
+        "text_site": "Şimdi bu ikisinin tekrar tekrar karşılaştığını düşün. Bugünkü seçime yarın karşılık verilebilir, bu yüzden işbirliği kazandırabilir. Robert Axelrod'un ünlü turnuvalarında “Ne yaptıysan o” diye bilinen basit taklitçi strateji çok iyi çıktı. Sonraki çalışmalar her yerde en iyi olan bir strateji bulunmadığını gösterdi.",
+        "text_ig": "Tekrar tekrar karşılaşırsanız bugünün seçimine yarın karşılık verilir. İşbirliği kazandırabilir. Taklitçi strateji turnuvalarda iyi çıktı, her yerde değil."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki kefesi de boş, tam dengede asılı bir terazi.",
+        "text_site": "Konuşmak gerçekten mantıklı seçim mi? Bazıları evet diyor, çünkü öteki ne yaparsa yapsın en iyisi o. Diğerleri oyunun güvenin, sözün ya da ahlakın neden önemli olduğunu gösterdiğini, ya da birbirine benzeyen iki düşünürün işbirliği yapması gerektiğini söylüyor. Filozoflar ve iktisatçılar mantıklı oyuncuların ne yapması gerektiği konusunda hâlâ ayrışıyor.",
+        "text_ig": "Konuşmak gerçekten mantıklı mı? Bazıları evet diyor, bazıları güveni, sözü ya da ahlakı gösteriyor. Uzmanlar oyuncuların ne yapması gerektiği konusunda hâlâ ayrışıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: noktalı bir duvarla ayrılmış iki boş kemerli kapı.",
+        "text_site": "Burada kimse kandırılmıyor. Birkaç sade kural ve iki seçim, her kişi için en iyi olanla ikisi için en iyi olanın birbirinden ayrılabildiğini göstermeye yetiyor. Mantıklı oyuncuların işbirliği yapıp yapmaması gerektiği ve nedeni hâlâ tartışılıyor.",
+        "text_ig": "Burada kimse kandırılmıyor. Her kişi için en iyi olanla ikisi için en iyi olan ayrılabilir. Oyuncuların işbirliği yapıp yapmaması gerektiği hâlâ tartışılıyor."
+      }
+    ],
+    "engagement": {
+      "question": "Tek turluk oyunda susar mıydın, yoksa konuşur muydun? Neden? Yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: “sus” ve “konuş” yazan iki boş kutu, hiçbiri işaretli değil."
+    },
+    "ig_caption": "İki kişi, iki oda, tek seçim: konuşmak ya da susmak. Her seçim tek başına mantıklı, ama birlikte ikisi de kötü çıkıyor. Nedenini görmek için kaydır."
+  }
 }

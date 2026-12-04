@@ -89,5 +89,52 @@
       "url": "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/birthday.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/birthday.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Doğum günü paradoksu",
+    "badge_reason": "Matematik kesin ve üzerinde anlaşılmış: 365 eşit olasılıklı günle 23 kişi, ikisinin aynı doğum gününü paylaşması için yüzde 50,7 şans veriyor. Şaşırtan şey akıl yürütme değil, sezgimiz.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: sıralar hâlinde duran yirmi üç küçük figürden oluşan bir kalabalığın üstünde küçük bir takvim.",
+        "text_site": "İçinde 23 kişi olan bir sınıf düşün. İkisinin aynı doğum gününü paylaştığına bahse girer miydin? Çoğu insan hayır diye tahmin ediyor, çünkü 365 gün bol yer gibi geliyor. Bu düşünceyi bir an tut, çünkü matematik şaşırtıcı bir şey söylemek üzere.",
+        "text_ig": "23 kişilik bir oda. İkisinin aynı doğum gününü paylaştığına bahse girer miydin? Çoğumuz hayır derdi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ortada dolu bir figür, düz çizgilerle etrafındaki içi boş figür halkasına bağlı, altında “sen” yazıyor.",
+        "text_site": "Neden yanlış geldiğini göstereyim. Genellikle birinin bizimle aynı doğum gününü paylaşıp paylaşmadığını soruyoruz. 23 kişiyle bu yalnızca 22 eşleşme şansı demek. Ama asıl soru daha geniş: herhangi iki kişi paylaşıyor mu? Bu farklı bir soru ve çok daha fazla şansı var.",
+        "text_ig": "Genellikle birinin bizim doğum günümüzü paylaşıp paylaşmadığını soruyoruz. Bu yalnızca 22 şans. Ama herhangi iki kişi sayılır ve bu farklı bir soru."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir çember üzerinde sekiz nokta, her nokta ötekilerin her birine düz çizgiyle bağlı, altında 253 çift yazıyor.",
+        "text_site": "Şimdi her çifti say. İlk kişi 22 kişiyle, sonraki 21 yeni kişiyle eşleşebiliyor ve böyle son çifte kadar sürüyor. Toplamda 23 kişi 253 farklı çift yapıyor. Her çift, iki doğum gününün tutması için bir şans daha.",
+        "text_ig": "Her çifti say. İlk kişi 22 kişiyle, sonraki 21 yeni kişiyle eşleşiyor, böyle sürüyor. Toplamda 253 çift."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yirmi üç noktalık kısa bir sıranın altında iki yüz elli üç noktadan oluşan büyük bir üçgen.",
+        "text_site": "Çiftler insanlardan çok daha hızlı artıyor. Birkaç kişi daha ekle, çift sayısı fırlıyor. Her çift küçük bir şans olduğu için hızla birikiyor. Eşleşme şansının çoğumuzun beklediğinden hızlı artmasının nedeni bu.",
+        "text_ig": "23 kişi, 253 çift. Çiftler insanlardan çok daha hızlı artıyor, bu yüzden eşleşme şansı beklediğimizden hızlı yükseliyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: günleri temsil eden on iki daireden üç sıra, sırasıyla bir, iki, üç daire dolu, yani alınmış günler.",
+        "text_site": "Matematikçiler tersinden sayıyor: hiçbir iki kişinin eşleşmeme şansı nedir? İkinci kişi birinci kişinin doğum gününden kaçınmalı, üçüncü kişi ikisinden de, böyle sürüyor. 23 kişi için bu şansları çarparsan yarının biraz altında çıkıyor.",
+        "text_ig": "Tersinden say: hiçbir iki kişinin eşleşmeme şansı. Her yeni kişi önceki doğum günlerinden kaçınmalı. 23 kişi için bu yarının biraz altında."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: iki yatay çubuk; ilki yaklaşık yarısı dolu ve yirmi üç kişi yazıyor, ikincisi neredeyse tamamen dolu ve yetmiş kişi yazıyor.",
+        "text_site": "23 kişiyle, en az ikisinin doğum gününü paylaşma şansı yaklaşık yüzde 50,7, yarının biraz üstünde. 70 kişiyle yaklaşık yüzde 99,9. Matematik kesin ve basit varsayımlar altında geçerli: eşit olasılıklı 365 gün, artık yıllar yok sayılıyor.",
+        "text_ig": "23 kişiyle ortak doğum günü şansı yaklaşık yüzde 50,7. 70 kişiyle yaklaşık yüzde 99,9. Bu, eşit olasılıklı 365 gün varsayar."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üstünde güneş olan, içinde büyük bir onay işareti bulunan kemerli bir kapı.",
+        "text_site": "Peki neden Çözülmüş deniyor? Çünkü hesap kesin ve herkes kontrol edebilir. Gerçek doğum günleri tam eşit dağılmıyor, ama dengesiz doğum günleri eşleşmeyi yalnızca daha olası kılıyor, yani 23 yine yeter. Geriye kalan tek şaşkınlık, sezgimizin yanlış şeyi saymış olması.",
+        "text_ig": "Neden Çözülmüş? Hesap kesin ve herkes kontrol edebilir. Gerçekteki dengesiz doğum günleri eşleşmeyi yalnızca daha olası kılıyor. Sezgimiz yanlış şeyi saydı."
+      }
+    ],
+    "engagement": {
+      "question": "Bakmadan tahmin et: ortak doğum gününü yüzde 99 şansla neredeyse kesin yapmak için kaç kişi gerekir? Tahminini yorumlarda yaz.",
+      "alt": "Çerçeveli bir sahne: içinde noktalı bir çizgi olan boş yatay bir çubuğun üstünde büyük bir soru işareti ve altında beş küçük figürlük bir sıra."
+    },
+    "ig_caption": "Bir odaya 23 kişi koy: ikisinin aynı doğum gününü paylaşma şansı yarının biraz üstünde. Yanlış geliyor, ama matematik kesin. Nedenini görmek için kaydır, sonra eşleşmeyi neredeyse kesin yapan kişi sayısını tahmin et."
+  }
 }

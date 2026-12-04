@@ -97,5 +97,52 @@
       "url": "https://iep.utm.edu/meno-2/"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti2.rapor.md §Meno (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti2.rapor.md §Meno (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Menon paradoksu",
+    "badge_reason": "Birçokları argümanı bir belirsizliğe dayandığını düşünüyor, ama bilginler hâlâ neyi hedeflediğini ve Platon'un yanıtının işe yarayıp yaramadığını tartışıyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: Platon, Menon sözleri ve bilmediğin şeyi nasıl arayacağın sorusu.",
+        "text_site": "Platon'un MÖ 385 dolaylarında yazılan Menon diyaloğunda bir karakter Sokrates'e zor bir soru soruyor. Ne olduğunu hiç bilmediğin bir şeyi nasıl arayacaksın? Menon, yanıt aramak fikrinin kendisinin sallantılı olduğunu ileri sürüyor.",
+        "text_ig": "Platon'un Menon'unda zor bir soru: ne olduğunu hiç bilmediğin bir şeyi nasıl arayacaksın?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bildiğin ve bilmediğin şeyleri ayıran, ikisi de soruşturma yok sonucuna götüren bir sahne.",
+        "text_site": "Sokrates meydan okumayı bir ikilem olarak yeniden kuruyor. Bildiğin şeyi arayamazsın, çünkü onu zaten biliyorsun. Bilmediğin şeyi de arayamazsın, çünkü neyi arayacağını bilemezsin. Her iki durumda da aranacak bir şey kalmıyor gibi.",
+        "text_ig": "Sokrates yeniden kuruyor: bildiğini arayamazsın ve bilmediğini de arayamazsın."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: büyük bir soru işareti ve bulduğun şeyi tanımaya dair bir alt yazı.",
+        "text_site": "Üçüncü bir kaygı geliyor. Yanıtı şans eseri bulduğunu varsay. Onu nasıl tanırsın? Yanıtı önceden bilmiyorsan, aradığın şeyin bu olduğunu sana hiçbir şey söylemez. Bulmak da aramak kadar imkânsız görünüyor.",
+        "text_ig": "Üçüncü kaygı: yanıta rastlasan bile aradığın şeyin bu olduğunu nasıl bilirsin?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: soruşturma gereksiz, ya da soruşturma imkânsız ve yine de insanlar öğreniyor sözleri.",
+        "text_site": "Birleştirince argüman, soruşturmanın ya gereksiz ya imkânsız olduğunu söylüyor. Yanıtı biliyorsan bakmana gerek yok. Bilmiyorsan bakamazsın. Yine de insanlar her gün açıkça öğreniyor, soru soruyor ve keşifler yapıyor, demek ki bir şey yanlış.",
+        "text_ig": "Yani soruşturma ya gereksiz ya imkânsız. Yine de insanlar her gün açıkça öğreniyor ve keşifler yapıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: anımsama sözcüğü, köşegenli bir kare ve köle çocuk ve kare üzerine bir not.",
+        "text_site": "Platon bunu ciddiye aldı. Diyalogta Sokrates anımsama öğretisiyle yanıt veriyor: ruh doğumdan önce bazı şeyleri biliyordu ve öğrenmek onları hatırlamak. Bunu Menon'un kölelerinden birine geometri hakkında sorular sorup yanıta yönlendirerek gösteriyor.",
+        "text_ig": "Platon bunu ciddiye aldı. Yanıtı anımsama: ruh doğumdan önce bazı şeyleri biliyordu ve öğrenmek onları hatırlamak."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: soruyu bilmekle yanıtı bilmeyi karşılaştıran ve bilmek sözcüğünün anlam kaydırdığını belirten bir not.",
+        "text_site": "Birçok filozof argümanın bir belirsizlikten yararlandığını düşünüyor. Neyi aradığını bilmek, soruyu bilmek ya da yanıtı bilmek demek olabilir. Birini ötekini bilmeden bilebilirsin, bu yüzden ikilemin iki yarısı aynı anlamda birlikte geçerli olamaz.",
+        "text_ig": "Birçokları bir belirsizlik görüyor. Aradığını bilmek soruyu bilmek demek olabilir, yanıtı değil. İkilem çökebilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir soru işareti ve Platon ne demek istedi ve yanıtı işe yarıyor mu alt yazıları.",
+        "text_site": "Bu işi bitiriyor mu? Bilginler hâlâ Platon'un ne demek istediğini, argümanın ne tür bir bilgiyi hedeflediğini ve anımsamanın iyi bir yanıt olup olmadığını tartışıyor. Arkasındaki daha eski soru, yani herhangi bir soruşturma nasıl başlayabilir, felsefede canlı bir konu olmaya devam ediyor.",
+        "text_ig": "Bu işi bitiriyor mu? Bilginler Platon'un ne demek istediğini ve anımsamanın meydan okumayı yanıtlayıp yanıtlamadığını hâlâ tartışıyor."
+      }
+    ],
+    "engagement": {
+      "question": "Hakkında hiçbir şey bilmediğin bir şeyi öğrenmeye nasıl başlıyorsun? Senin için nasıl işlediğini aşağıda anlat.",
+      "alt": "Çerçeveli bir sahne: bir soru işareti ve öğrenmeye nasıl başlarız sözleri."
+    },
+    "ig_caption": "Bilmediğin bir şeyi nasıl arayabilirsin? Platon'un Menon'u bunu MÖ 385 dolaylarında sordu. Bulmaca için kaydır."
+  }
 }

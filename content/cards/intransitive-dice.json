@@ -93,5 +93,52 @@
       "url": "https://blogs.mathworks.com/cleve/?p=2660"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti1.rapor.md §Dice (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti1.rapor.md §Dice (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Geçişsiz zarlar",
+    "badge_reason": "Efron'un zarları doğrulanmış bir matematiksel gerçek: her zar bir sonrakini üçte ikilik olasılıkla yeniyor ve bir döngü oluşturuyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: A, B, C ve D işaretli dört zar.",
+        "text_site": "İşte dört alışılmadık zarla bir oyun. Sen bir zar seçiyorsun, rakibin bir başkasını seçiyor ve ikiniz de atıyorsunuz. Yüksek sayı kazanıyor. Adil bir yarışma gibi görünüyor, ama bir tuzak var: hangisini seçersen seç, öbür oyuncu onu yenen bir zar seçebilir.",
+        "text_ig": "Dört alışılmadık zar. Sen birini seçiyorsun, rakibin bir başkasını, yüksek atış kazanıyor. Hangisini seçersen seç, o onu yenen birini seçebilir."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: her biri altı yüz değeri işaretli dört zar.",
+        "text_site": "A zarının dört yüzünde dört, iki yüzünde sıfır var. B zarının her yüzünde üç yazıyor. C zarında iki altı ve dört iki var. D zarında üç beş ve üç bir var. Bu setleri istatistikçi Bradley Efron icat etti.",
+        "text_ig": "A: dört 4, iki 0. B: hepsi 3. C: iki 6, dört 2. D: üç 5, üç 1. Bradley Efron icat etti."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: karşı karşıya A ve B zarları ve A üçte iki kazanır alt yazısı.",
+        "text_site": "A'ya karşı B. B her zaman üç atıyor. A, altı yüzün dördünde dört atıyor ki bu üçü yeniyor, diğer ikisinde sıfır. Yani A üç oyunun ikisini kazanıyor. A, en azından şimdilik, daha iyi zar gibi görünüyor.",
+        "text_ig": "A'ya karşı B: B her zaman üç atıyor. A, altı yüzün dördünde dört atıyor. A üç oyunun ikisini kazanıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: karşı karşıya B ve C zarları ve B üçte iki kazanır alt yazısı.",
+        "text_site": "B'ye karşı C. B her zaman üç atıyor. C, altı yüzün dördünde iki atıyor ki bu kaybediyor, yalnızca iki yüzde altı atıyor. Yani B üç oyunun ikisini kazanıyor. Şimdi B, C'den daha iyi görünüyor; C ise A'dan kötü görünmüştü.",
+        "text_ig": "B'ye karşı C: C altı yüzün dördünde iki atıyor ve üç karşısında kaybediyor. B üç oyunun ikisini kazanıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: karşı karşıya C ve D zarları ve C üçte iki kazanır alt yazısı.",
+        "text_site": "C'ye karşı D. C altı attığında, ki bu üçte bir olasılıkla, her zaman kazanıyor. C iki attığında D'nin birini yarı yarıya yeniyor. Topla: C üçte bir artı üçte bir, yani üç oyunun ikisini kazanıyor.",
+        "text_ig": "C'ye karşı D: C'nin altıları üçte bir olasılıkla her zaman kazanıyor. İkileri D'nin birlerini yeniyor. Toplamda C üç oyunun ikisini kazanıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: karşı karşıya D ve A zarları ve D üçte iki kazanır alt yazısı.",
+        "text_site": "Son olarak D'ye karşı A. D yarı yarıya beş atıyor ve her zaman kazanıyor, çünkü A hiç dörtten yüksek atmıyor. D bir attığında yalnızca A sıfır atarsa kazanıyor. Toplam yarım artı altıda bir, yani üç oyunun ikisi.",
+        "text_ig": "D'ye karşı A: D'nin beşleri yarı yarıya her zaman kazanıyor. Birleri A sıfır attığında kazanıyor. Toplamda D üç oyunun ikisini kazanıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir kare içinde yener etiketli bir döngüde oklarla bağlı dört zar.",
+        "text_site": "Yani A, B'yi, B, C'yi, C, D'yi ve D, A'yı yeniyor; hepsi üçte iki olasılıkla. Taş, kâğıt, makas gibi, en iyi zar yok. Martin Gardner Efron'un zarlarını 1970'te yaygınlaştırdı. Numara basit: önce rakibin seçsin.",
+        "text_ig": "A, B'yi, B, C'yi, C, D'yi, D, A'yı yeniyor, hepsi üçte iki. En iyi zar yok. Gardner bunları 1970'te yaygınlaştırdı."
+      }
+    ],
+    "engagement": {
+      "question": "Önce sen seçebilirsin ama bir zar seçmek zorundasın. Hangisini seçerdin ve neden? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: dört zar ve önce seçmeye dair bir soru."
+    },
+    "ig_caption": "Dört zar. Her biri bir sonrakini yeniyor. Biri de ilkini. İkinci olmanın avantaj olduğu bir oyun için kaydır."
+  }
 }

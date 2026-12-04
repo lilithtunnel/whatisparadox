@@ -89,5 +89,52 @@
       "url": "https://ui.adsabs.harvard.edu/abs/1991ApJ...367..399W/abstract"
     }
   ],
-  "risk_notes_ref": "claude/kart/parti1.rapor.md §Olbers (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/parti1.rapor.md §Olbers (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Olbers paradoksu",
+    "badge_reason": "Ana çözüm geniş kabul görüyor: evrenin yaşı sonlu, bu yüzden çok uzak yıldızların ışığı henüz ulaşmadı. Evrenin genişlemesi yardımcı oluyor, ama yalnızca mütevazı bir çarpanla.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: bir ufuk çizgisinin üstünde dağınık yıldızlar ve karanlık gökyüzüne bakan bir göz.",
+        "text_site": "Açık bir gecede yukarı bak. Evren sonsuz ve yıldızlarla dolu olsaydı, her görüş hattı sonunda bir yıldızın parlayan yüzeyine denk gelirdi. Bütün gökyüzü parlamalıydı. Yine de karanlık. Gece göğü neden kavurucu değil?",
+        "text_ig": "Evren sonsuz ve yıldız dolu olsaydı her görüş hattı bir yıldıza çarpardı. Gökyüzü kavururdu. Yine de karanlık."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 1610, 1700'ler ve 1823 işaretli ve Kepler, Halley ile Cheseaux ve Olbers adları yazılı üç noktalı bir zaman çizgisi.",
+        "text_site": "Astronomlar bu bulmacayla yüzyıllardır uğraşıyor. Johannes Kepler 1610 dolaylarında bir biçimini tartıştı, Edmond Halley ve Jean-Philippe de Cheseaux 1700'lerde keskinleştirdi. Adını, 1823'te hakkında yazıp onu ünlü yapan Alman astronom Heinrich Olbers'ten alıyor.",
+        "text_ig": "Kepler 1610 dolaylarında bir biçimini tartıştı. Halley ve Cheseaux 1700'lerde keskinleştirdi. Olbers 1823'te yazdı."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir ağaç sırası ve tek bir noktadan çıkan, hepsi ağaçlarda biten noktalı görüş çizgileri.",
+        "text_site": "Çok büyük bir ormanda durduğunu düşün. Ağaçlar birbirinden uzak olsa bile nereye baksan görüş hattın bir ağaç gövdesinde bitiyor. Yıldızlarla dolu sonsuz bir evren de aynı işlemeli, yalnızca gövdelerin yerinde yıldızlar var.",
+        "text_ig": "Kocaman bir ormanda her görüş hattı bir gövdede biter. Yıldızlarla dolu sonsuz bir evren de aynı işlemeli."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: yıldızlar biter, fazla sönük ve henüz zaman yok etiketli üç kutu.",
+        "text_site": "Demek ki o resimde bir şey yanlış. Belki yıldızlar belli bir uzaklıktan sonra bitiyor. Belki uzak ışık fark edilemeyecek kadar sönük. Belki uzaklardaki ışığın bize ulaşması için henüz yeterince zaman geçmedi. Her fikrin sınanması gerekiyor.",
+        "text_ig": "Belki yıldızlar bitiyor. Belki uzak ışık fazla sönük. Belki ışığın ulaşmasına zaman olmadı. Her fikrin sınanması gerek."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ortasında bizi gösteren bir nokta olan büyük bir daire ve içinde ve dışında yıldızlar.",
+        "text_site": "Öne çıkan yanıt zaman. Evrenin yaşı sonlu ve ışık sonlu bir hızla yol alıyor, bu yüzden yalnızca ışığı ulaşmaya vakit bulmuş yıldızları görebiliyoruz. Edgar Allan Poe bu fikrin bir biçimini 1848'de öne sürdü.",
+        "text_ig": "Evrenin yaşı sonlu ve ışığın hızı sonlu, bu yüzden yalnızca yeterince yakın yıldızların ışığı ulaştı. Poe bunu 1848'de ima etti."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir ok ile bağlanmış kısa bir dalga ve uzamış bir dalga.",
+        "text_site": "Birçok ders kitabı, ışığı geren ve sönükleştiren evrenin genişlemesini öne çıkarıyor. Paul Wesson'ın 1991'deki hesapları, genişlemenin parıltıyı tek başına yalnızca yaklaşık üç ya da dört kat azalttığını buldu. Asıl neden sonlu yaş.",
+        "text_ig": "Birçok kitap evrenin genişlemesini öne çıkarıyor. 1991 tarihli bir hesap, parıltıyı yalnızca yaklaşık üç dört kat azalttığını buldu. Asıl önemli olan sonlu yaş."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: bir ufuk çizgisinin üstünde birkaç yıldız ve yıldızların sonsuza dek parlamadığını anlatan bir yazı.",
+        "text_site": "Yani soru büyük ölçüde çözüldü. Gökyüzü karanlık, çünkü yıldızlar ve galaksiler sonsuza dek parlamıyor. Karanlık gece, evrenin tarihi hakkında bir ipucu ve herkesin kendi gözleriyle görebileceği bir bulmaca.",
+        "text_ig": "Gökyüzü karanlık, çünkü yıldızlar sonsuza dek parlamadı. Karanlık gece evrenin tarihi hakkında bir ipucu."
+      }
+    ],
+    "engagement": {
+      "question": "Bunu okumadan önce hangi yanıtı tahmin ederdin: yıldızlar bitiyor, ışık fazla sönük ya da henüz zaman yok? Aşağıda yaz.",
+      "alt": "Çerçeveli bir sahne: yıldızlar biter, fazla sönük ve henüz zaman yok etiketli üç kutu."
+    },
+    "ig_caption": "Evren yıldız doluysa gece göğü neden karanlık? Yüzyıllık ve yanıtı basit bir bulmaca için kaydır."
+  }
 }

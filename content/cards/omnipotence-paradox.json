@@ -89,5 +89,52 @@
       "url": "https://plato.stanford.edu/archives/spr2006/entries/omnipotence/"
     }
   ],
-  "risk_notes_ref": "internal: /home/claude/out/omnipotence.rapor.md (never rendered)"
+  "risk_notes_ref": "internal: /home/claude/out/omnipotence.rapor.md (never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Her şeye kadir olma paradoksu",
+    "badge_reason": "Filozoflar birkaç ciddi cevap önerdi (mantıksal olarak mümkün olanla sınırlı güç, kendini sınırlama, mantığın ötesinde güç, her şeye gücü yetenin yeni bir tanımı) ve hiçbiri üzerinde anlaşılmış değil. Her cevap, her şeye gücü yeten bir varlık fikrinin bir yanından vazgeçiyor.",
+    "frames": [
+      {
+        "alt": "Çerçeveli bir sahne: her şeye gücü yeten bir varlığı temsil eden ışınlı sade bir daire, yerde duran büyük yuvarlak bir taşın üstünde.",
+        "text_site": "Her şeye gücü yeten bir varlık düşün. Hiçbir sınır olmadan her şeyi yapabilir. Bu, sözcüklerin kendisi kadar açık bir fikir gibi geliyor. Ama içinde bir bulmaca saklanıyor ve çok büyük bir taş hakkındaki basit bir soruyla başlıyor.",
+        "text_ig": "Her şeye gücü yeten, her şeyi yapabilen bir varlık düşün. Açık görünüyor. Ama bir taş hakkındaki bir soru belaya yol açmak üzere."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: solda ışınlı sade bir daire, sağa bakan noktalı bir ok, çok büyük bir taş ve taşın üstünde bir soru işareti.",
+        "text_site": "Soru şu. Bu varlık, kendisinin kaldıramayacağı kadar ağır bir taş yaratabilir mi? Yalnızca iki olası cevap var, evet ya da hayır. Sorun, her cevabın başladığımız varlıktan bir şey eksiltiyor gibi görünmesi.",
+        "text_ig": "Kendisinin kaldıramayacağı kadar ağır bir taş yaratabilir mi? Evet ya da hayır. Her cevap bir şey eksiltiyor gibi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: solda ışınlı sade bir daire, sağda çok büyük bir taş ve üstünde yasak işaretiyle üstü çizili noktalı yukarı bir ok.",
+        "text_site": "Cevabın evet olduğunu varsay. Varlık taşı yaratıyor ve taş kaldıramayacağı kadar ağır. Şimdi yapamayacağı bir şey var: o taşı kaldırmak. Bir şeyi yapamayan bir varlık, her şeyi yapabilen bir varlığa benzemiyor.",
+        "text_ig": "Evet olsun. Taşı yaratıyor ve kaldıramıyor. Yani yapamadığı bir şey var. Her şeye gücü yetmiyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: solda ışınlı sade bir daire, sağda yalnızca noktalarla çizilmiş çok büyük bir taş ve üstünde yasak işareti.",
+        "text_site": "Cevabın hayır olduğunu varsay. O zaman yaratamayacağı bir taş var, çünkü kaldırmak için fazla ağır olurdu. Yine varlığın yapamayacağı bir şey var. Taşı yaratabilsin ya da yaratamasın, bir sınırı var gibi görünüyor. Bulmaca bu.",
+        "text_ig": "Hayır olsun. O zaman yaratamayacağı bir taş var. Yine yapamadığı bir şey. Hangisi olursa olsun, bir sınırı var gibi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: noktalı bir karenin içine çizilmiş bir daire, bir eşittir işareti ve bir yasak işareti; imkânsız bir biçimi temsil ediyor.",
+        "text_site": "Yaygın bir cevap sorunun anlamlı olup olmadığını soruyor. Birçok filozof her şeye gücü yetmenin mantıksal olarak mümkün olan her şeyi yapabilmek olduğunu söylüyor. Hem kaldırılabilen hem kaldırılamayan bir taş kare bir daire gibi: bir görev değil, yalnızca karışık bir cümle.",
+        "text_ig": "Bir cevap: her şeye gücü yetmek mantıksal olarak mümkün olan her şeyi yapabilmek demek. Hem kaldırabileceği hem kaldıramayacağı bir taş kare bir daire gibi."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç kemerli kapı; birinde parantez içinde halkalı küçük bir daire, birinde bir duvarı geçen bir ok, birinde onay işaretli bir daire.",
+        "text_site": "Diğer cevaplar başka yönlere gidiyor. Bazıları varlığın isterse kendi gücünü sınırlayabileceğini söylüyor. Descartes'ı izleyen diğerleri gerçek gücün mantığın yasakladığı şeylere bile uzanacağını söylüyor. Üçüncü bir grup, her şeye gücü yeten sözcüklerinin en başta ne anlama gelmesi gerektiğini soruyor.",
+        "text_ig": "Bazıları kendi gücünü sınırlayabileceğini söylüyor. Descartes'ı izleyen diğerleri gerçek gücün mantığın yasakladığına bile uzandığını söylüyor. Bir diğeri sözcüğü yeniden tanımlıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: ışınlı küçük bir daireden başlayıp üçe ayrılan, her dalı boş bir halkada biten çatallı bir yol ve üstünde bir soru işareti.",
+        "text_site": "Yani taş bir numara değil, her şeye gücü yetmenin ne demek olduğunun bir sınavı. Filozoflar en iyi cevap konusunda hâlâ ayrışıyor ve her biri bir bedel ödüyor: fikri daraltıyor, değiştiriyor ya da mantığı esnetiyor. Bulmaca böyle bir varlığın var olup olmadığıyla değil, fikrin kendisiyle ilgili.",
+        "text_ig": "Her cevabın bir bedeli var. Fikri daraltıyor, değiştiriyor ya da mantığı esnetiyor. Bu, sözcüğün anlamını sınıyor. Hiçbir cevap üzerinde anlaşılmış değil."
+      }
+    ],
+    "engagement": {
+      "question": "Seni en çok hangi cevap ikna ediyor: soru karışık, varlık kendini sınırlayabilir ya da güç mantığın ötesine uzanmalı? Nedenini yaz.",
+      "alt": "Çerçeveli bir sahne: noktalı bir karenin içinde bir daire, parantez içinde halkalı bir daire ve bir duvarı geçen bir ok taşıyan üç boş kemerli kapı ve üstlerinde bir soru işareti."
+    },
+    "ig_caption": "Her şeye gücü yeten bir varlık. Kaldıramayacağı bir taş. Bulmaca fikri mi bozuyor, yoksa yalnızca soruyu mu? Filozofların hâlâ tartıştığı cevapları görmek için kaydır."
+  }
 }

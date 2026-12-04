@@ -220,8 +220,8 @@ const localize = (c) => ({
   ...c,
   title: c.tr.title,
   badge_reason: c.tr.badge_reason,
-  frames: c.frames.map((f, i) => ({ ...f, ...c.tr.frames[i], n: f.n, svg: f.svg, svg_ig: c.tr.frames[i].svg_ig ?? f.svg_ig })),
-  engagement: { ...c.engagement, ...c.tr.engagement, svg: c.engagement?.svg, svg_ig: c.tr.engagement?.svg_ig ?? c.engagement?.svg_ig },
+  frames: c.frames.map((f, i) => ({ ...f, ...c.tr.frames[i], n: f.n, svg: c.tr.frames[i].svg ?? f.svg, svg_ig: c.tr.frames[i].svg_ig ?? f.svg_ig })),
+  engagement: { ...c.engagement, ...c.tr.engagement, svg: c.tr.engagement?.svg ?? c.engagement?.svg, svg_ig: c.tr.engagement?.svg_ig ?? c.engagement?.svg_ig },
   ig_caption: c.tr.ig_caption,
   hashtags: c.tr.hashtags ?? c.hashtags
 });

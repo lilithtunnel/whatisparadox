@@ -89,6 +89,7 @@
   });
   if (viaRandom) {
     modeBtn.textContent = T.random;
+    modeBtn.classList.add('is-random');
     modeBtn.removeAttribute('aria-pressed');
     modeBtn.addEventListener('click', function () { location.assign(randomPrefix + '/random/'); });
   } else {

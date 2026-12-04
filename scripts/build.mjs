@@ -614,6 +614,7 @@ figcaption{margin-top:.75rem}
 .deck-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.75rem;margin:.75rem 0 0;max-width:min(100%,max(20rem,calc(100svh - 20rem)));font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .deck-bar button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--fg);border-radius:999px;padding:.3rem .7rem;cursor:pointer}
 .deck-bar button[disabled]{opacity:.35;cursor:default}.deck-bar button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
+.deck-bar button.is-random{color:var(--bg);background:var(--accent);border-color:var(--accent)}.deck-bar button.is-random:hover{filter:brightness(1.1)}
 .deck-bar [data-prev]{justify-self:start}.deck-bar [data-next]{justify-self:end}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .nl{margin:3rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--line);max-width:34rem}
 .nl h2{margin:0 0 .4rem;font-size:1.25rem}

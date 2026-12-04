@@ -3,9 +3,19 @@
     "hilberts-hotel",
     "galileos-paradox"
   ],
+  "alabama-paradox": [
+    "jevons-paradox",
+    "voting-paradox",
+    "braess-paradox"
+  ],
   "barber-paradox": [
     "liar",
     "pinocchio"
+  ],
+  "bertrands-box-paradox": [
+    "boy-or-girl-paradox",
+    "inspection-paradox",
+    "intransitive-dice"
   ],
   "birthday-paradox": [
     "friendship",
@@ -14,6 +24,11 @@
   "black-hole-information-paradox": [
     "loschmidts-paradox",
     "schrodingers-cat"
+  ],
+  "boy-or-girl-paradox": [
+    "bertrands-box-paradox",
+    "inspection-paradox",
+    "intransitive-dice"
   ],
   "braess-paradox": [
     "prisoners-dilemma",
@@ -39,6 +54,11 @@
     "birthday-paradox",
     "simpsons-paradox"
   ],
+  "gabriels-horn": [
+    "missing-square-puzzle",
+    "achilles-tortoise",
+    "galileos-paradox"
+  ],
   "galileos-paradox": [
     "hilberts-hotel",
     "achilles-tortoise"
@@ -51,9 +71,29 @@
     "galileos-paradox",
     "achilles-tortoise"
   ],
+  "inspection-paradox": [
+    "intransitive-dice",
+    "bertrands-box-paradox",
+    "boy-or-girl-paradox"
+  ],
   "intentionally-blank-page": [
     "liar",
     "barber-paradox"
+  ],
+  "intransitive-dice": [
+    "inspection-paradox",
+    "bertrands-box-paradox",
+    "boy-or-girl-paradox"
+  ],
+  "jevons-paradox": [
+    "alabama-paradox",
+    "voting-paradox",
+    "braess-paradox"
+  ],
+  "ladder-paradox": [
+    "olbers-paradox",
+    "mpemba-effect",
+    "schrodingers-cat"
   ],
   "liar": [
     "pinocchio",
@@ -64,9 +104,29 @@
     "black-hole-information-paradox",
     "mpemba-effect"
   ],
+  "lottery-paradox": [
+    "moores-paradox",
+    "preface-paradox",
+    "raven-paradox"
+  ],
+  "menos-paradox": [
+    "omnipotence-paradox",
+    "paradox-of-fiction",
+    "ship-of-theseus"
+  ],
+  "missing-square-puzzle": [
+    "gabriels-horn",
+    "achilles-tortoise",
+    "galileos-paradox"
+  ],
   "monty-hall": [
     "birthday-paradox",
     "simpsons-paradox"
+  ],
+  "moores-paradox": [
+    "preface-paradox",
+    "lottery-paradox",
+    "raven-paradox"
   ],
   "mpemba-effect": [
     "loschmidts-paradox",
@@ -75,6 +135,11 @@
   "newcombs-paradox": [
     "prisoners-dilemma",
     "st-petersburg-paradox"
+  ],
+  "olbers-paradox": [
+    "mpemba-effect",
+    "schrodingers-cat",
+    "twin-paradox"
   ],
   "omnipotence-paradox": [
     "liar",
@@ -96,9 +161,19 @@
     "simpsons-paradox",
     "birthday-paradox"
   ],
+  "preface-paradox": [
+    "moores-paradox",
+    "lottery-paradox",
+    "raven-paradox"
+  ],
   "prisoners-dilemma": [
     "newcombs-paradox",
     "braess-paradox"
+  ],
+  "raven-paradox": [
+    "lottery-paradox",
+    "moores-paradox",
+    "preface-paradox"
   ],
   "schrodingers-cat": [
     "black-hole-information-paradox",
@@ -112,6 +187,11 @@
     "friendship",
     "potato-paradox"
   ],
+  "sleeping-beauty-problem": [
+    "two-envelope-paradox",
+    "inspection-paradox",
+    "intransitive-dice"
+  ],
   "sorites": [
     "ship-of-theseus",
     "intentionally-blank-page"
@@ -124,8 +204,18 @@
     "grandfather-paradox",
     "fermi-paradox"
   ],
+  "two-envelope-paradox": [
+    "sleeping-beauty-problem",
+    "inspection-paradox",
+    "intransitive-dice"
+  ],
   "unexpected-hanging": [
     "liar",
     "newcombs-paradox"
+  ],
+  "voting-paradox": [
+    "alabama-paradox",
+    "jevons-paradox",
+    "braess-paradox"
   ]
 }

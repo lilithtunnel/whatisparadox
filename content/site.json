@@ -394,5 +394,76 @@
     "button": "Subscribe",
     "label": "Email address",
     "privacy": "We only use your address to send these notes."
+  },
+  "tr": {
+    "enabled": false,
+    "_note": "TASLAK, yalnızca önizleme. Yunus Emre onaylamadan enabled true yapılmaz. Metinler pilot (Monty Hall) için ton denemesidir.",
+    "tagline": "Her paradoks, basitçe anlatıldı.",
+    "intro": "Her paradoks için bir seferde tek fikir. Yedi küçük resim ve birkaç sade cümle.",
+    "badges": {
+      "solved": {
+        "label": "Çözülmüş",
+        "blurb": "Yanlış geliyor ama doğru çıkıyor. Kurallar netleşince cevap kesindir."
+      },
+      "debated": {
+        "label": "Tartışmalı",
+        "blurb": "Düşünen insanlar cevap konusunda ya da sorunun tam olarak ne sorduğu konusunda hâlâ ayrışıyor."
+      },
+      "open": {
+        "label": "Açık",
+        "blurb": "Herkesin kabul ettiği bir çözüm henüz yok."
+      }
+    },
+    "categories": {
+      "chance-statistics": {
+        "name": "Olasılık ve İstatistik",
+        "blurb": "Sayılar bizi nasıl yanıltır."
+      },
+      "infinity-numbers": {
+        "name": "Sonsuzluk ve Sayılar",
+        "blurb": "Büyüklük ve ölçü bizi şaşırttığında."
+      },
+      "logic-language": {
+        "name": "Mantık ve Dil",
+        "blurb": "Cümleler kendi üzerine döndüğünde ne olur."
+      },
+      "identity-meaning": {
+        "name": "Kimlik ve Anlam",
+        "blurb": "\"Aynı\", \"gerçek\" ve \"mümkün\" ne demek?"
+      },
+      "choice-strategy": {
+        "name": "Seçim ve Strateji",
+        "blurb": "Akıllıca seçmek neden zor."
+      },
+      "cosmos-time": {
+        "name": "Evren ve Zaman",
+        "blurb": "Evren ve zaman neden kendiyle çelişiyor gibi görünür."
+      }
+    },
+    "ui": {
+      "random": "Rastgele paradoks ⤳",
+      "randomNav": "Rastgele",
+      "randomTitle": "Rastgele paradoks",
+      "randomDesc": "Rastgele bir paradoks aç.",
+      "randomBody": "Senin için birini seçiyorum… Hiçbir şey olmazsa {link}.",
+      "randomLink": "İlk paradoksu aç",
+      "all": "Tümü",
+      "categories": "Kategoriler",
+      "why": "Bu rozet neden?",
+      "whyWaiting": "Rozet notu bekleniyor.",
+      "sources": "Kaynaklar",
+      "nextParadox": "Sonraki paradoks",
+      "empty": "Burada henüz bir şey yok.",
+      "soon": "İlk paradoks yakında geliyor.",
+      "badgeTitle": "{label} paradokslar",
+      "cardDesc": "{title}, basitçe anlatıldı.",
+      "cardTitle": "{title}, basitçe anlatıldı",
+      "prev": "← Geri",
+      "next": "İleri →",
+      "scroll": "Kaydırma görünümü",
+      "swipe": "Kaydırmalı görünüm",
+      "prevAria": "Önceki kareye dön",
+      "nextAria": "Sonraki kare"
+    }
   }
 }

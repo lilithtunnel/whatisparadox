@@ -105,5 +105,59 @@
       "url": "https://www.stat.berkeley.edu/~stark/SticiGui/Text/montyHall.htm"
     }
   ],
-  "risk_notes_ref": "claude/kart/monty-hall.kaynak.md §8 (internal, never rendered)"
+  "risk_notes_ref": "claude/kart/monty-hall.kaynak.md §8 (internal, never rendered)",
+  "tr": {
+    "status": "taslak",
+    "title": "Monty Hall problemi",
+    "badge_reason": "Kurallar belli olunca hesap kesin: değiştirmek 2/3. Tartışma, kuralların soruda yazılı olmamasındandı.",
+    "frames": [
+      {
+        "alt": "Çerçeveli, tarot kartı havasında bir sahne: küçük bir güneşin altında 1'den 3'e numaralı üç kemerli kapı; 1 numara seçilmiş kapı, 2 numara kapalı, 3 numara açık ve içinde daire içinde bir keçi görünüyor.",
+        "text_site": "1 numaralı kapıyı seçiyorsun. Sunucu 3 numaralı kapıyı açıyor ve arkasından bir keçi çıkıyor. İki kapı kaldı: seninki ve 2 numaralı kapı. Araba bunlardan birinin arkasında. Şimdi sana bir seçenek sunuyor: 1 numarada kalabilir ya da 2 numaraya geçebilirsin. Geçmeli misin?",
+        "text_ig": "1 numaralı kapıyı seçtin. Sunucu 3 numarayı açıyor: bir keçi. Sana şunu soruyor: 1 numarada kal, ya da 2 numaraya geç. Geçmeli misin?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: 1 ve 2 numaralı iki kemerli kapı, 1 numara seçilmiş kapı, üstte büyük harflerle 1/2? sorusu.",
+        "text_site": "İki kapalı kapı, bir araba. Yazı tura gibi geliyor: her biri 1/2, o hâlde geçmenin ne anlamı var? Böyle hissetmek çok doğal. Ama bu his, her şeyi belirleyen bir soruyu atlıyor: sunucu 3 numaralı kapıyı neye bakarak, nasıl seçti? Cevap tam burada saklı.",
+        "text_ig": "İki kapı, bir araba. Her biri 1/2 gibi geliyor, geçmenin farkı yok sanki. Ama bu his tek bir soruyu atlıyor: sunucu 3 numarayı nasıl seçti?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: parlayan göz amblemi altında, 1, 2 ve 3 numaralı kapıları listeleyen bir kart tutan sunucu figürü; sunucu her kapının arkasında ne olduğunu biliyor.",
+        "text_site": "Kurallar şöyle. Araba rastgele bir kapının arkasına konmuş. Sunucu arabanın nerede olduğunu biliyor. Senin seçmediğin ve arkasında keçi olan bir kapıyı her zaman açıyor. Sana da her zaman geçme fırsatı sunuyor. Bundan sonra olan her şey, bu dört kurala ve yalnızca onlara bağlı.",
+        "text_ig": "Kurallar: araba rastgele bir kapının arkasında. Sunucu yerini biliyor, senin seçmediğin bir keçi kapısını hep açıyor ve değiştirme teklifini hep yapıyor."
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üç kemerli kapı; seçtiğin kapı solda tek başına ve 1/3 diye işaretli, diğer iki kapı sağda birlikte ve 2/3 diye işaretli.",
+        "text_site": "İlk seçtiğin kapının arkasında araba olma ihtimali 1/3, olmama ihtimali 2/3. Sen hangisini seçersen seç, sunucu açacak bir keçi kapısı bulabiliyor. Bu yüzden onun hamlesi, ilk seçimin doğru çıkma sıklığını değiştirmiyor: oyunların hâlâ yalnızca 1/3'ünde doğru oluyor. Değişen tek şey, geriye kalan seçenekler.",
+        "text_ig": "Kapının 1/3 şansı vardı. Sunucu, sen hangisini seçersen seç bir keçi kapısı açabilir. Yani ilk seçimin hâlâ oyunların 1/3'ünde doğru."
+      },
+      {
+        "alt": "Çerçeveli bir ızgara: yüz küçük kemerli kapı; seçtiğin kapı sol altta 1/100 diye işaretli, doksan sekiz açık keçi kapısı ve sağ altta 99/100 diye işaretli tek bir kapalı kapı.",
+        "text_site": "Şimdi 100 kapı düşün. Birini seçiyorsun: şansı 1/100. Arabanın yerini bilen sunucu 98 keçi kapısını açıyor ve yalnızca bir kapıyı kapalı bırakıyor. Senin kapının şansı hâlâ 1/100. Kapalı kalan öbür kapının şansı ise 99/100. Aradaki fark çok büyük. Şimdi geçer miydin?",
+        "text_ig": "100 kapı düşün. Birini seçiyorsun: 1/100. Sunucu 98 keçi kapısını açıyor, bir kapı kalıyor. Seninki 1/100. Öbürü 99/100. Geçer miydin?"
+      },
+      {
+        "alt": "Çerçeveli bir sahne: üçer kapılık üç sıra; seçilen kapı hep 1 numara. İlk sırada araba seçilen kapıda ve 'kal' yazıyor, diğer iki sırada araba başka kapıda ve 'geç' yazıyor.",
+        "text_site": "Geçmek, ilk seçimin yanlış olduğu durumda tam olarak kazandırır; çünkü o zaman araba, açılmamış tek diğer kapıdadır. İlk seçimin yanlış çıkma ihtimali 2/3. Yani geçmek oyunların 2/3'ünü kazandırır, kalmak ise yalnızca 1/3'ünü kazandırır. Bütün işin özü bu; başka sır yok.",
+        "text_ig": "Geçmek, ilk seçim yanlışsa kazandırır. Bu da 2/3 ihtimalle olur. Yani geçersen 2/3 kazanırsın, kalırsan 1/3."
+      },
+      {
+        "alt": "Çerçeveli bir çift panel: solda parlayan göz amblemi altında 'geç 2/3' yazan sunucu, sağda parlayan zar amblemi altında üç kapıdan biri rastgele açılmış ve keçi gösteriyor, 'geç 1/2' yazıyor.",
+        "text_site": "Çok şey sunucunun ne bildiğine bağlı. Sunucu bir kapıyı rastgele açsaydı ve tesadüfen arkasından keçi çıksaydı, geçmek kalmaktan daha iyi olmazdı: ikisi de 1/2. Sunucunun hamlesini bilgiye dönüştüren şey, onun bildiği şeydir. Bilgi olmadan açılan kapı, bize pek bir şey söylemez.",
+        "text_ig": "Hepsi sunucuya bağlı. Rastgele bir kapı açsaydı ve keçi çıksaydı, cevap 1/2 olurdu. Anahtar onun bilgisi."
+      }
+    ],
+    "engagement": {
+      "question": "Sunucu bir kapıyı rastgele açıp keçi gösterseydi cevabın değişir miydi? Evet ya da hayır? Yorumlarda yaz, sonra 7. kareye bak.",
+      "alt": "Çerçeveli bir sahne: parlayan zar amblemi altında tek bir kapalı kemerli kapı."
+    },
+    "ig_caption": "Üç kapı, bir araba ve arabanın yerini bilen bir sunucu. Bu kurallarla geçmenin neden 2/3 kazandırdığını görmek için kaydır.",
+    "hashtags": [
+      "#whatisparadox",
+      "#paradoks",
+      "#montyhall",
+      "#olasılık",
+      "#matematik"
+    ]
+  }
 }

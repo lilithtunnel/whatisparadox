@@ -307,6 +307,7 @@ ${body}
 </main>
 ${footer()}
 <script src="/deck.js" defer></script>
+<script src="/random.js" defer></script>
 </body>
 </html>
 `;
@@ -338,8 +339,9 @@ const cardTile = (c) =>
   `<li><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span>${badgePill(c.badge)}${
     PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
 const grid = (list) => `<ul class="grid">${bySlot(list).map(cardTile).join('')}</ul>`;
+const slugList = () => visible.map((c) => c.slug).join(',');
 const randomButton = () =>
-  visible.length ? `<p class="rand"><a class="btn" href="${u('/random/')}" data-random>${esc(ui.random)}</a></p>` : '';
+  visible.length ? `<p class="rand"><a class="btn" href="${u('/random/')}" data-random data-slugs="${slugList()}">${esc(ui.random)}</a></p>` : '';
 
 function frameHtml(f) {
   const n = f.n;
@@ -358,7 +360,7 @@ function moreBlock(c) {
   const order = bySlot(visible);
   if (order.length < 2) return '';
   const nxt = order[(order.findIndex((v) => v.slug === c.slug) + 1) % order.length];
-  return `<nav class="more" aria-label="${esc(ui.nextParadox)}"><p class="more-label">${esc(ui.nextParadox)}</p><a class="more-next" href="${u(`/p/${nxt.slug}/`)}"><span class="row-title">${esc(nxt.title)}</span> ${badgePill(nxt.badge)}</a><a class="more-rand" href="${u('/random/')}" data-random>${esc(ui.random)}</a></nav>`;
+  return `<nav class="more" aria-label="${esc(ui.nextParadox)}"><p class="more-label">${esc(ui.nextParadox)}</p><a class="more-next" href="${u(`/p/${nxt.slug}/`)}"><span class="row-title">${esc(nxt.title)}</span> ${badgePill(nxt.badge)}</a><a class="more-rand" href="${u('/random/')}" data-random data-slugs="${slugList()}">${esc(ui.random)}</a></nav>`;
 }
 
 function cardPage(c) {
@@ -427,7 +429,7 @@ ${visible.length ? grid(visible) : ''}`;
 function randomPage() {
   const slugs = visible.map((c) => c.slug);
   const link = `<a href="${u(`/p/${slugs[0]}/`)}">${esc(ui.randomLink)}</a>`;
-  const body = `<h1>${esc(ui.randomTitle)}</h1><p>${esc(ui.randomBody).replace('{link}', () => link)}</p><div hidden data-slugs="${slugs.join(',')}"${LANG === 'en' ? '' : ` data-prefix="${PFX}"`}></div><script src="/random.js" defer></script>`;
+  const body = `<h1>${esc(ui.randomTitle)}</h1><p>${esc(ui.randomBody).replace('{link}', () => link)}</p><div hidden data-slugs="${slugs.join(',')}"${LANG === 'en' ? '' : ` data-prefix="${PFX}"`}></div>`;
   return layout({ title: `${ui.randomTitle} · WHAT IS PARADOX?`, description: ui.randomDesc, path: '/random/', body });
 }
 

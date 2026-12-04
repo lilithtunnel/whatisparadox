@@ -455,7 +455,9 @@ function textPage(key, path, extra = '') {
 }
 
 const calendarExtra = () => {
-  const rows = visible.map((c) => `<li><a href="${u(`/p/${c.slug}/`)}">${esc(c.title)}</a> ${badgePill(c.badge)} <span class="cat">${esc(c.slot)}</span></li>`).join('');
+  const DAY = { Tuesday: 0, Thursday: 1, Saturday: 2 };
+  const slotKey = (c) => { const m = /Week (\d+) · (\w+)/.exec(c.slot ?? ''); return m ? Number(m[1]) * 10 + (DAY[m[2]] ?? 9) : 9999; };
+  const rows = [...visible].sort((a, b) => slotKey(a) - slotKey(b)).map((c) => `<li><a href="${u(`/p/${c.slug}/`)}">${esc(c.title)}</a> ${badgePill(c.badge)} <span class="cat">${esc(c.slot)}</span></li>`).join('');
   return rows ? `<ul class="list">${rows}</ul>` : '';
 };
 

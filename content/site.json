@@ -94,6 +94,18 @@
         "see": "prisoners-dilemma"
       },
       {
+        "title": "Paradox vs. fallacy",
+        "text": "A fallacy is faulty reasoning that looks sound until you spot the flaw. Some paradoxes turn out to hide one, like the proof that all horses are the same color. A true paradox is different: you search for the flaw, and the puzzle still stands."
+      },
+      {
+        "title": "Paradox vs. puzzle",
+        "text": "A puzzle is a problem with an answer waiting to be found. Dictionaries even list puzzle and riddle as synonyms of paradox, and some paradoxes, like the unexpected hanging, are described as puzzles. What sets a paradox apart is that its answer feels wrong, not just hidden."
+      },
+      {
+        "title": "Paradox vs. illusion",
+        "text": "An illusion is your senses or brain misreading something, like two equal lines that look different. Measure them and the trick is over. Scientific American argues that this clash is between perception and intellect, not a genuine paradox. \"This statement is false\" lives in language and logic instead."
+      },
+      {
         "title": "Paradox vs. irony",
         "text": "Irony is a gap between what you expect and what happens, or between what is said and what is meant. A fire station burning down is ironic, but nothing about it is illogical. A paradox is about ideas that seem to clash, not about events that surprise you."
       },
@@ -162,6 +174,102 @@
       {
         "title": "Paradox in physics, the consistency of inconsistency (arXiv)",
         "url": "https://arxiv.org/pdf/0812.2541"
+      },
+      {
+        "title": "Fallacy (Britannica)",
+        "url": "https://www.britannica.com/topic/fallacy/Introduction"
+      },
+      {
+        "title": "The other ways of paradox (PhilPapers)",
+        "url": "https://api.philpapers.org/rec/LYCTOW"
+      },
+      {
+        "title": "Paradox vs. oxymoron (Dictionary.com)",
+        "url": "https://www.dictionary.com/articles/paradox-oxymoron"
+      },
+      {
+        "title": "Logic puzzle (Britannica)",
+        "url": "https://britannica.com/topic/logic-puzzle"
+      },
+      {
+        "title": "Paradoxical Perceptions (Scientific American)",
+        "url": "https://www.scientificamerican.com/article/paradoxical-perceptions/"
+      },
+      {
+        "title": "Visual curiosities and mathematical paradoxes (Plus Magazine)",
+        "url": "https://plus.maths.org/content/comment/2076"
+      }
+    ]
+  },
+  "meaning": {
+    "nav": "Meaning",
+    "title": "What does \"paradox\" mean?",
+    "paragraphs": [
+      "In everyday English, a paradox is something that seems to contradict itself or go against common sense, yet may still be true. Merriam-Webster also counts a person or thing with seemingly opposite qualities, such as a modest man who likes recognition.",
+      "The word has a long road behind it. Here it is, from the plain meaning back to the Greek roots."
+    ],
+    "sections": [
+      {
+        "title": "The plain meaning",
+        "text": "Merriam-Webster gives two main senses. One is a statement that seems to go against common sense but may still be true. The other is a person or thing with qualities that seem to be opposites. \"Less is more\" is the classic short example."
+      },
+      {
+        "title": "The puzzle meaning",
+        "text": "Logicians use a stricter sense. Dictionary.com describes a statement that truly is contradictory yet follows from premises that look fine. A common textbook version: an apparently valid argument, apparently true premises, and an apparently false conclusion. That is the kind this site collects."
+      },
+      {
+        "title": "Three kinds, in short",
+        "text": "Philosopher W. V. Quine split paradoxes in three. A veridical one has a conclusion that is true despite sounding absurd. A falsidical one hides a fallacy you can find. The third kind, an antinomy, reaches a self-contradiction by reasoning that seems properly done."
+      },
+      {
+        "title": "Into English",
+        "text": "English borrowed the word in the 1500s. Dictionary.com dates it to 1530-40, from Middle French paradoxe, from Latin paradoxum. Merriam-Webster records the adjective paradoxical in 1598. In early use it meant a statement against common belief or expectation."
+      },
+      {
+        "title": "The Greek roots",
+        "text": "The Latin word came from Greek paradoxon, a noun made from the adjective paradoxos, \"contrary to expectation\" or \"unbelievable\". That adjective joins para-, which Etymonline glosses as \"contrary to\", with doxa, \"opinion\". So a paradox is, literally, something beyond or against what people expect to think."
+      },
+      {
+        "title": "One more twist",
+        "text": "Etymology tells us where a word comes from, not what it means today, as the Saturday Evening Post reminds us. The Greek word was about opinion. Today the puzzles are about logic. If you want to see how paradox differs from its neighbors, try the Versus page.",
+        "link": {
+          "label": "Paradox versus its look-alikes",
+          "url": "/versus/"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Paradox (Merriam-Webster)",
+        "url": "https://www.merriam-webster.com/dictionary/paradox"
+      },
+      {
+        "title": "Paradox, word history (Merriam-Webster)",
+        "url": "https://www.merriam-webster.com/dictionary/paradoxes"
+      },
+      {
+        "title": "Paradox (Dictionary.com)",
+        "url": "https://www.dictionary.com/browse/paradox"
+      },
+      {
+        "title": "Paradox, etymology (Etymonline)",
+        "url": "https://www.etymonline.com/word/paradox"
+      },
+      {
+        "title": "In a Word: An Unorthodox Paradox (Saturday Evening Post)",
+        "url": "https://www.saturdayeveningpost.com/2022/08/in-a-word-an-unorthodox-paradox/"
+      },
+      {
+        "title": "The other ways of paradox (PhilPapers)",
+        "url": "https://api.philpapers.org/rec/LYCTOW"
+      },
+      {
+        "title": "Paradox in physics, the consistency of inconsistency (arXiv)",
+        "url": "https://arxiv.org/pdf/0812.2541"
+      },
+      {
+        "title": "Paradox (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Paradox"
       }
     ]
   }

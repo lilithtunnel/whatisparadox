@@ -468,6 +468,367 @@
       "swipe": "Kaydırmalı görünüm",
       "prevAria": "Önceki kareye dön",
       "nextAria": "Sonraki kare"
+    },
+    "about": {
+      "title": "Hakkında",
+      "paragraphs": [
+        "Paradokslar, basitçe anlatılıyor, her seferinde tek bir fikir. \"Dünyanın bütün paradoksları\" bir kapsam değil, bir yön: önce ünlü olanlarla başlıyoruz ve yürümeye devam ediyoruz."
+      ],
+      "sections": [
+        {
+          "title": "Paradoks nedir?",
+          "text": "Burada paradoks, dikkatli akıl yürütmenin yanlış hissettiren bir yere vardığı bulmaca demek. Bazen yanlış olan his oluyor. Bazen akıl yürütme. Bazen de kimse henüz bilmiyor. Hangisine baktığını bulmak işin eğlenceli kısmı."
+        },
+        {
+          "title": "Burada ne bulacaksın",
+          "text": "Her paradoks için bir kart. Her kart bulmacayı yedi kısa karede, her karede tek bir fikirle, sade sözcüklerle anlatıyor. Herhangi bir ön bilgiye ihtiyacın yok. Bir kart sayı kullanıyorsa, sayıların nereden geldiğini de gösteriyor."
+        },
+        {
+          "title": "Bir kart nasıl okunur",
+          "text": "Kareleri sırayla kaydır ya da sol ve sağ ok tuşlarına bas. İlk kare kanca. Düz aşağı okumayı tercih edersen Kaydırma görünümüne geç. Her kartın altında rozetini, o rozeti neden aldığına dair kısa bir notu ve kaynaklarını bulacaksın."
+        },
+        {
+          "title": "Rozetler ne demek",
+          "text": "Her paradoks üç rozetten birini taşır. Rozet, bulmacanın bugün nerede durduğunu söyler, ne kadar zekice olduğunu değil. Çözüldü: bulmacanın sağlam duran bir yanıtı var ve akıl yürütmeyi adım adım kontrol edebilirsin. Tartışmalı: bulmacanın birkaç ciddi yanıtı var ve düşünceli insanlar hâlâ anlaşamıyor. Açık: bulmacanın henüz geniş kabul gören bir yanıtı yok. Her kartta nedenini açıklayan bir \"Bu rozet neden?\" notu var."
+        },
+        {
+          "title": "Gerçekleri nasıl kontrol ediyoruz",
+          "text": "Her kart bir kaynak notuyla başlıyor: neyi okuduk ve hangi iddialar sallantılı. Sonra ikinci bir okuyucu bitmiş kartı baştan sona gözden geçiriyor. Doğrulayamadığımız bir iddia dışarıda kalıyor ve gerçekten kullandığımız kaynaklar kartta listeleniyor."
+        },
+        {
+          "title": "Ne yapmayacağız",
+          "text": "Uzmanlar hâlâ tartışırken bir bulmacaya çözüldü demeyeceğiz. Anlaşmadıkları yerde bir kazanan seçmeyeceğiz; anlaşmazlığın nerede olduğunu göstereceğiz. Yorum oylarını kanıt saymıyoruz. Ve bir hikâye daha iyi görünsün diye uydurma ayrıntı eklemiyoruz."
+        },
+        {
+          "title": "Akışı mı tercih edersin?",
+          "text": "Bizi Instagram'da takip et: ",
+          "link": {
+            "label": "@whatisparadox",
+            "url": "https://www.instagram.com/whatisparadox/"
+          }
+        }
+      ]
+    },
+    "calendar": {
+      "title": "Takvim",
+      "paragraphs": [
+        "Instagram hesabı 10 Aralık 2026'da 17:00 GMT'de açılıyor. Ondan sonra yeni paradokslar orada Salı, Perşembe ve Cumartesi geliyor. Pazartesi izin günü.",
+        "Çoğu hafta tek bir rozet taşıyor: bir Çözüldü haftası, sonra bir Tartışmalı haftası, sonra bir Açık haftası ve yeniden başa. Bu site Instagram'dan önde gidiyor, bu yüzden aşağıdaki her kart şimdiden okumaya açık."
+      ]
+    },
+    "meaning": {
+      "nav": "Anlamı",
+      "title": "\"Paradoks\" ne demek?",
+      "paragraphs": [
+        "Gündelik İngilizcede paradoks, kendiyle çelişiyor ya da sağduyuya aykırı görünen, yine de doğru olabilen bir şey. Merriam-Webster ayrıca, gösterişi sevmeyen ama ilgi bekleyen mütevazı bir adam gibi, görünürde karşıt özellikler taşıyan bir kişiyi ya da şeyi de sayıyor.",
+        "Sözcüğün arkasında uzun bir yol var. İşte düz anlamından Yunanca köklerine."
+      ],
+      "sections": [
+        {
+          "title": "Düz anlam",
+          "text": "Merriam-Webster iki ana anlam veriyor. Biri, sağduyuya aykırı görünen ama yine de doğru olabilen bir ifade. Öbürü, birbirinin karşıtı görünen özellikler taşıyan bir kişi ya da şey. \"Az çoktur\" klasik kısa örnek."
+        },
+        {
+          "title": "Bulmaca anlamı",
+          "text": "Mantıkçılar daha katı bir anlam kullanıyor. Dictionary.com, gerçekten çelişkili olan ama iyi görünen öncüllerden çıkan bir ifadeyi tarif ediyor. Yaygın bir ders kitabı biçimi: görünürde geçerli bir argüman, görünürde doğru öncüller ve görünürde yanlış bir sonuç. Bu sitenin topladığı tür bu."
+        },
+        {
+          "title": "Kısaca üç tür",
+          "text": "Filozof W. V. Quine paradoksları üçe ayırdı. Doğrulayıcı olanın sonucu saçma görünse de doğrudur. Yanıltıcı olan, bulabileceğin bir safsatayı gizler. Üçüncü tür, antinomi, düzgün yapılmış gibi görünen bir akıl yürütmeyle kendiyle çelişen bir sonuca varır."
+        },
+        {
+          "title": "İngilizceye",
+          "text": "İngilizce sözcüğü 1500'lerde ödünç aldı. Dictionary.com bunu 1530-40'a tarihliyor: Orta Fransızca paradoxe, o da Latince paradoxum'dan. Merriam-Webster paradoxical sıfatını 1598'e kaydediyor. İlk kullanımda genel inanca ya da beklentiye aykırı bir ifade anlamına geliyordu."
+        },
+        {
+          "title": "Yunanca kökler",
+          "text": "Latince sözcük, \"beklentiye aykırı\" ya da \"inanılmaz\" anlamındaki paradoxos sıfatından türeyen Yunanca paradoxon adından geldi. Bu sıfat, Etymonline'ın \"karşıt\" diye açıkladığı para- ile \"görüş\" anlamındaki doxa'yı birleştiriyor. Yani paradoks, tam anlamıyla, insanların düşünmeyi beklediğinin ötesinde ya da karşısında bir şey."
+        },
+        {
+          "title": "Bir bükülme daha",
+          "text": "Etimoloji bize bir sözcüğün nereden geldiğini söyler, bugün ne anlama geldiğini değil; Saturday Evening Post bunu hatırlatıyor. Yunanca sözcük görüşle ilgiliydi. Bugün bulmacalar mantıkla ilgili. Paradoksun komşularından nasıl ayrıldığını görmek istersen Karşılaştırma sayfasına bak.",
+          "link": {
+            "label": "Paradoks ve benzerleri",
+            "url": "/tr/versus/"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Paradox (Merriam-Webster)",
+          "url": "https://www.merriam-webster.com/dictionary/paradox"
+        },
+        {
+          "title": "Paradox, word history (Merriam-Webster)",
+          "url": "https://www.merriam-webster.com/dictionary/paradoxes"
+        },
+        {
+          "title": "Paradox (Dictionary.com)",
+          "url": "https://www.dictionary.com/browse/paradox"
+        },
+        {
+          "title": "Paradox, etymology (Etymonline)",
+          "url": "https://www.etymonline.com/word/paradox"
+        },
+        {
+          "title": "In a Word: An Unorthodox Paradox (Saturday Evening Post)",
+          "url": "https://www.saturdayeveningpost.com/2022/08/in-a-word-an-unorthodox-paradox/"
+        },
+        {
+          "title": "The other ways of paradox (PhilPapers)",
+          "url": "https://api.philpapers.org/rec/LYCTOW"
+        },
+        {
+          "title": "Paradox in physics, the consistency of inconsistency (arXiv)",
+          "url": "https://arxiv.org/pdf/0812.2541"
+        },
+        {
+          "title": "Paradox (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Paradox"
+        }
+      ]
+    },
+    "versus": {
+      "nav": "Karşılaştırma",
+      "title": "Paradoks ve benzerleri",
+      "paragraphs": [
+        "Paradoks, yakınındaki bir avuç sözcükle karıştırılıyor. Burada paradoks, dikkatli akıl yürütmenin yanlış hissettiren, hatta kendiyle çelişen bir yere vardığı bulmaca demek. Bunlar insanların en çok sorduğu benzerler ve her birinin nasıl ayrıldığı.",
+        "Bir şey daha: yazarlar \"az çoktur\" gibi çarpıcı bir söz için de \"paradoks\" diyor. Bu site çoğunlukla bulmaca türünü kapsıyor."
+      ],
+      "sections": [
+        {
+          "title": "Paradoks ve çelişki",
+          "text": "Bir çelişki doğru olamaz: kare daire ya da aynı anda hem doğru hem yanlış bir ifade. Bir paradoks yalnızca kendiyle çelişiyor gibi görünür. Daha yakından bak, doğru çıkabilir, akıl yürütme bir hata saklıyor olabilir ya da uzmanlar hâlâ tartışıyor olabilir.",
+          "see": "liar"
+        },
+        {
+          "title": "Paradoks ve oksimoron",
+          "text": "Oksimoron iki karşıt sözcüğü sıkıştırır, \"sağır edici sessizlik\" ya da \"koca karides\" gibi. Çatışma sözcükler arasındadır ve ifade genellikle sadece bir söz sanatıdır. Paradoks fikir düzeyinde çatışır: imkânsız görünen ve çözmen gereken bütün bir ifade ya da argüman."
+        },
+        {
+          "title": "Paradoks ve ikilem",
+          "text": "İkilem, ikisi de açıkça iyi olmayan iki seçenek arasında zor bir seçimdir. İçinde mantığı bozan bir şey yok; yalnızca seçmek acı verici. Paradoks mantığın kendisiyle ilgili: akıl yürütme sağlam görünüyor ve yanıt yine de imkânsız görünüyor.",
+          "see": "prisoners-dilemma"
+        },
+        {
+          "title": "Paradoks ve safsata",
+          "text": "Safsata, kusuru fark edene kadar sağlam görünen hatalı akıl yürütmedir. Bazı paradokslar, bütün atların aynı renk olduğunu \"kanıtlayan\" argüman gibi bir tane saklıyor. Gerçek bir paradoks farklı: kusuru arıyorsun ve bulmaca yine de ayakta kalıyor."
+        },
+        {
+          "title": "Paradoks ve bulmaca",
+          "text": "Bulmaca, yanıtı bulunmayı bekleyen bir problemdir. Sözlükler bulmaca ve bilmeceyi paradoksun eş anlamlıları olarak bile listeliyor ve beklenmedik asılma gibi bazı paradokslar bulmaca olarak tarif ediliyor. Paradoksu ayıran, yanıtının yalnızca gizli değil, yanlış hissettirmesi."
+        },
+        {
+          "title": "Paradoks ve yanılsama",
+          "text": "Yanılsama, duyularının ya da beyninin bir şeyi yanlış okumasıdır, farklı görünen iki eşit çizgi gibi. Ölç ve hile biter. Scientific American bu çatışmanın algı ile akıl arasında olduğunu, gerçek bir paradoks olmadığını savunuyor. \"Bu ifade yanlıştır\" ise dilde ve mantıkta yaşıyor."
+        },
+        {
+          "title": "Paradoks ve ironi",
+          "text": "İroni, beklediğin ile olan arasındaki ya da söylenen ile kastedilen arasındaki boşluktur. Yanan bir itfaiye istasyonu ironiktir, ama bunda mantıksız bir şey yok. Paradoks, seni şaşırtan olaylarla değil, çatışıyor gibi görünen fikirlerle ilgilidir."
+        },
+        {
+          "title": "Paradoks ve antitez",
+          "text": "Antitez, \"yanılmak insana, bağışlamak ilahi olana özgü\" gibi dengeli bir sözde iki karşıt fikri yan yana koyar. Karşıtlık bilerek yapılmıştır ve içinde mantığı bozan bir şey yok. Paradoksta karşıtlar birbirini yok ediyor gibi görünür ve bulmaca bu."
+        },
+        {
+          "title": "Paradoks ve yan yana koyma",
+          "text": "Yan yana koyma, iki şeyi karşılaştırasın diye basitçe yan yana yerleştirir, bir saray ve bir gecekondu gibi. İkisinin karşıt olması gerekmez ve hiçbir şeyin çelişmesi gerekmez. Paradoks imkânsız görünen bir çatışma ister; yan yana koyma yazarların bunu kurma yollarından biri."
+        },
+        {
+          "title": "Paradoks ve ikili bölünme",
+          "text": "İkili bölünme, bir şeyi kırmızı ve kırmızı olmayan gibi örtüşmeyen, güçlü biçimde zıt iki parçaya ayırır. Bir sınıflandırma yöntemidir ve hiçbir şeyi çürütmez. İnsanlar bu sözcüğü şaşırtıcı her bölünme için de kullanıyor ve bazı sözlükler paradoksu benzer sözcük olarak listeliyor; ikisinin karışmasının nedeni bu."
+        },
+        {
+          "title": "Paradoks ve paradigma",
+          "text": "Paradigma yalnızca paradoksa benziyor. Kalıp anlamına gelen bir Yunanca sözcükten geliyor ve bilimde bir alanın içinde çalıştığı kuramlar ve yöntemler bütünü demek. Paradoks, görüşe aykırı anlamındaki Yunancadan geliyor. Biri bir çerçeve; öbürü bir bulmaca."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Paradox (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Paradox"
+        },
+        {
+          "title": "Paradox (literature) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Paradox_(literature)"
+        },
+        {
+          "title": "Dilemma (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Dilemma"
+        },
+        {
+          "title": "Paradigm (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Paradigm"
+        },
+        {
+          "title": "Oxymoron (Grammarly)",
+          "url": "https://www.grammarly.com/blog/oxymoron/"
+        },
+        {
+          "title": "Paradox vs Contradiction (ProWritingAid)",
+          "url": "https://prowritingaid.com/paradox-vs-contradiction"
+        },
+        {
+          "title": "Contradiction and Paradox (Ligonier)",
+          "url": "https://learn.ligonier.org/podcasts/simply-put/contradiction-and-paradox"
+        },
+        {
+          "title": "Paradox (StudySmarter)",
+          "url": "https://www.studysmarter.co.uk/explanations/english/lexis-and-semantics/paradox"
+        },
+        {
+          "title": "Juxtaposition, paradox, and irony (Fiveable)",
+          "url": "https://fiveable.me/ap-lit/unit-8/juxtaposition-paradox-irony-poetry/study-guide/phq47azle7xu4ut5ukpr"
+        },
+        {
+          "title": "Dichotomy (World Wide Words)",
+          "url": "https://www.worldwidewords.org/qa/qa-dic1.htm"
+        },
+        {
+          "title": "Dichotomy (Merriam-Webster Thesaurus)",
+          "url": "https://www.merriam-webster.com/thesaurus/dichotomy"
+        },
+        {
+          "title": "Paradox in physics, the consistency of inconsistency (arXiv)",
+          "url": "https://arxiv.org/pdf/0812.2541"
+        },
+        {
+          "title": "Fallacy (Britannica)",
+          "url": "https://www.britannica.com/topic/fallacy/Introduction"
+        },
+        {
+          "title": "The other ways of paradox (PhilPapers)",
+          "url": "https://api.philpapers.org/rec/LYCTOW"
+        },
+        {
+          "title": "Paradox vs. oxymoron (Dictionary.com)",
+          "url": "https://www.dictionary.com/articles/paradox-oxymoron"
+        },
+        {
+          "title": "Logic puzzle (Britannica)",
+          "url": "https://britannica.com/topic/logic-puzzle"
+        },
+        {
+          "title": "Paradoxical Perceptions (Scientific American)",
+          "url": "https://www.scientificamerican.com/article/paradoxical-perceptions/"
+        },
+        {
+          "title": "Visual curiosities and mathematical paradoxes (Plus Magazine)",
+          "url": "https://plus.maths.org/content/comment/2076"
+        }
+      ]
+    },
+    "works": {
+      "nav": "Eserler",
+      "title": "Kitaplarda, öykülerde ve resimlerde paradokslar",
+      "paragraphs": [
+        "Paradokslar uzun zamandır ders kitaplarının dışında da yaşıyor. İşte onlarla oynayan kısa bir kitap, öykü ve resim rafı, her biri bir iki cümleyle. Eserleri sözcüklerle anlatıyor ve daha fazlasını okuyabileceğin yere bağlantı veriyoruz.",
+        "Önce yazılı eserler, sonra resimler. Bir eser kartlarımızdan birine değiyorsa bir bağlantı var."
+      ],
+      "sections": [
+        {
+          "title": "Kitap: Gödel, Escher, Bach (Douglas Hofstadter, 1979)",
+          "text": "Mantıkçı Gödel'i, sanatçı Escher'i ve besteci Bach'ı birbirine örgüleyen kalın bir kitap. Kendine gönderme baştan sona akıyor; kendi kanıtlanamazlığını öne süren bir cümle de bunlardan biri. Genel kurgu dışı dalında Pulitzer Ödülü'nü kazandı.",
+          "see": "liar"
+        },
+        {
+          "title": "Kitap: What Is the Name of This Book? (Raymond Smullyan, 1978)",
+          "text": "Yaklaşık 200 mantık bulmacası ve bilmece, çoğu her zaman doğru söyleyen şövalyeler ve her zaman yalan söyleyen düzenbazlar üzerine. Mantığın ve küme kuramının en derin paradokslarından bazılarına çıkıyorlar. Martin Gardner kitabı harikulade özgün ve esprili diye övdü."
+        },
+        {
+          "title": "Kitap: The Ways of Paradox (W. V. Quine, 1966)",
+          "text": "Başlık denemesi paradoksları nasıl bittiklerine göre sınıflıyor. Doğrulayıcı olan doğru çıkıyor, yanıltıcı olan bir safsata saklıyor. Quine berber hikâyesini, böyle bir berberin var olamayacağının sağlam bir kanıtı olarak okuyor. 1976'da genişletilmiş bir baskı çıktı.",
+          "see": "barber-paradox"
+        },
+        {
+          "title": "Kitap: Paradoxes (R. M. Sainsbury)",
+          "text": "Ünlü paradoksları aktaran ve nasıl yanıt verilebileceğini gösteren bir Cambridge University Press kitabı. Üçüncü baskı Zenon'un kaplumbağayı geçemeyen koşucusunu kapsıyor ve ahlaki paradokslar üzerine bir bölüm ekliyor. Bir eleştirmen kitabın biçimsel mantığa yaslandığını belirtiyor.",
+          "see": "achilles-tortoise"
+        },
+        {
+          "title": "Roman: Catch-22 (Joseph Heller, 1961)",
+          "text": "Savaşın ve bürokrasinin bir taşlaması ve deyimin kaynağı. Romanda bir pilot ancak deliyse uçmaktan muaf tutulabiliyor, ama muafiyet istemesi onun akıllı olduğunu kanıtlıyor. Terim artık çelişen kurallardan kurulmuş bir tuzak anlamına geliyor."
+        },
+        {
+          "title": "Öykü: \"—All You Zombies—\" (Robert A. Heinlein, 1959)",
+          "text": "Soy ağacı kendi üstüne dönen bir kişi hakkında bir zaman yolculuğu öyküsü. Filozof David Lewis onu \"kusursuz tutarlı\" zaman yolculuğu öyküleri arasında saydı. 2014 yapımı Predestination filmi ona dayanıyor.",
+          "see": "grandfather-paradox"
+        },
+        {
+          "title": "Baskı: Ascending and Descending (M. C. Escher, 1960)",
+          "text": "Hiç yükselmeyen ya da alçalmayan bir merdivende çıkan ve inen figürlerin bir taş baskısı. İlk kez 1937'de Oscar Reutersvärd'in çizdiği ve 1958'de Lionel ve Roger Penrose'un yayımladığı imkânsız nesne olan Penrose merdivenine dayanıyor."
+        },
+        {
+          "title": "Resim: The Treachery of Images (René Magritte, 1929)",
+          "text": "Fransızca \"Bu bir pipo değildir\" sözcüklerinin üstünde gerçekçi bir pipo. Çelişki gibi görünüyor ama aslında doğru: tablo bir pipo resmi, içebileceğin bir pipo değil."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gödel, Escher, Bach (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+        },
+        {
+          "title": "Gödel, Escher, Bach (Basic Books)",
+          "url": "https://www.hachettebookgroup.com/titles/douglas-r-hofstadter/godel-escher-bach/9780465026562?lens=basic-books"
+        },
+        {
+          "title": "What Is the Name of This Book? (raymondsmullyan.com)",
+          "url": "https://raymondsmullyan.com/books/what-is-the-name-of-this-book/"
+        },
+        {
+          "title": "What Is the Name of This Book? (Goodreads)",
+          "url": "https://www.goodreads.com/book/show/3338696"
+        },
+        {
+          "title": "The Ways of Paradox (Quine, Dartmouth reader)",
+          "url": "https://math.dartmouth.edu/~matc/Readers/HowManyAngels/Paradox.html"
+        },
+        {
+          "title": "The Ways of Paradox, library record (Texas A&M)",
+          "url": "https://libcat.library.tamu.edu/Record/in00000447296"
+        },
+        {
+          "title": "Paradoxes (Sainsbury, Cambridge University Press)",
+          "url": "https://cambridge.org/core/books/paradoxes/1634F4E927B9478D1538AB06E8861F4F"
+        },
+        {
+          "title": "Review of Paradoxes, third edition (Times Higher Education)",
+          "url": "https://www.timeshighereducation.com/node/106097"
+        },
+        {
+          "title": "Catch-22 (logic) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Catch-22_(logic)"
+        },
+        {
+          "title": "Catch-22 (Britannica)",
+          "url": "https://www.britannica.com/topic/Catch-22-novel-by-Heller"
+        },
+        {
+          "title": "\"—All You Zombies—\" (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/%27%E2%80%94All_You_Zombies%E2%80%94%27"
+        },
+        {
+          "title": "Ascending and Descending (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ascending_and_Descending"
+        },
+        {
+          "title": "Penrose stairs (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Penrose_stairs"
+        },
+        {
+          "title": "Ascending and Descending (Escher in Het Paleis)",
+          "url": "https://escherinhetpaleis.nl/en/escher-today/ascending-and-descending"
+        },
+        {
+          "title": "The Treachery of Images (Britannica)",
+          "url": "https://www.britannica.com/topic/The-Treachery-of-Images"
+        },
+        {
+          "title": "René Magritte (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+        }
+      ]
     }
   }
 }

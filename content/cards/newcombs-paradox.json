@@ -101,17 +101,17 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: üstünde kısa ışınlar olan büyük, açık bir göz aşağıda oturan küçük bir büst figüre bakıyor.",
-        "text_site": "Tuhaf bir oyunla tanış. Güvenilir bir tahminci, insanların ne seçeceği konusunda neredeyse her zaman haklı. Senden önce birçok oyuncuyu izledi ve her birinin ne yapacağını tahmin etti. Bu gece senin hakkında da bir tahminde bulundu.",
+        "text_site": "Tuhaf bir oyunla tanış. Güvenilir bir tahminci, insanların ne seçeceği konusunda neredeyse her zaman haklı. Senden önce birçok oyuncuyu izledi ve her birinin ne yapacağını tahmin etti. Bu gece senin hakkında da bir tahminde bulundu. Oyun basit görünüyor ama hızla kafa karıştırıcı hâle geliyor.",
         "text_ig": "İnsanların ne seçeceği konusunda neredeyse her zaman haklı olan bir tahminciyle oyun. Bu gece senin hakkında da tahminde bulundu."
       },
       {
         "alt": "Çerçeveli bir sahne: zemin çizgisinde iki kutu; A kutusunun yanı açık ve içinde birkaç madeni para görünüyor, B kutusu kapalı ve üstünde soru işareti var.",
-        "text_site": "Masada iki kutu var. A kutusu şeffaf ve içinde bin dolar görüyorsun. B kutusu kapalı. İçinde ya bir milyon dolar ya da hiçbir şey var. Ya yalnızca B kutusunu alabilirsin ya da iki kutuyu birden.",
+        "text_site": "Masada iki kutu var. A kutusu şeffaf ve içinde bin dolar görüyorsun. B kutusu kapalı. İçinde ya bir milyon dolar ya da hiçbir şey var. Ya yalnızca B kutusunu alabilirsin ya da iki kutuyu birden. Seçim tamamen senin elinde ve kimse seni zorlamıyor.",
         "text_ig": "İki kutu. A kutusu şeffaf: bin dolar. B kutusu kapalı: bir milyon dolar ya da hiçbir şey. Yalnız B'yi al ya da ikisini birden."
       },
       {
         "alt": "Çerçeveli bir sahne: solda küçük bir göz, üstünde bir saat ve üstünde soru işareti olan kapalı bir kutuyu gösteren bir ok.",
-        "text_site": "Kural şöyle. Sen gelmeden önce tahminci tahminini yaptı. Yalnızca B kutusunu alacağını tahmin ettiyse içine bir milyon dolar koydu. İkisini de alacağını tahmin ettiyse B kutusunu boş bıraktı. Kutular çoktan dolduruldu.",
+        "text_site": "Kural şöyle. Sen gelmeden önce tahminci tahminini yaptı. Yalnızca B kutusunu alacağını tahmin ettiyse içine bir milyon dolar koydu. İkisini de alacağını tahmin ettiyse B kutusunu boş bıraktı. Kutular çoktan dolduruldu. Yani şimdi hangi kutuyu seçersen seç, kutuların içeriğine artık dokunamazsın.",
         "text_ig": "Sen gelmeden önce tahminci tahmin yaptı. Yalnız B'yi alacağını tahmin ettiyse B'de bir milyon var. Etmediyse B boş."
       },
       {
@@ -121,17 +121,17 @@
       },
       {
         "alt": "Çerçeveli bir sahne: bir artı işaretiyle bağlı yan yana A kutusu ve B kutusu ve ikisini bir arada tutan altlarındaki uzun bir eğri.",
-        "text_site": "İkisini de al, diyor öbür taraf. Kutular çoktan dolu ve şimdi yapacağın hiçbir şey içindekini değiştiremez. B kutusunda ne varsa, ikisini birden almak sana bin dolar fazla veriyor. Yalnızca bir kutu almak masada bedava parayı bırakmak demek.",
+        "text_site": "İkisini de al, diyor öbür taraf. Kutular çoktan dolu ve şimdi yapacağın hiçbir şey içindekini değiştiremez. B kutusunda ne varsa, ikisini birden almak sana bin dolar fazla veriyor. Yalnızca bir kutu almak masada bedava parayı bırakmak demek. Bu argüman da kendi içinde tutarlı görünüyor.",
         "text_ig": "İkisini de al, diyor öbür taraf. Kutular çoktan dolu. B'de ne varsa, ikisini almak sana bin dolar fazla veriyor."
       },
       {
         "alt": "Çerçeveli bir sahne: dengede tutulan bir terazi; sol kefede küçük bir nokta yığını, sağ kefede kapalı bir kutu.",
-        "text_site": "İki argüman da mantıklı görünüyor, ama zıt cevaplar veriyor. Biri her seçici türüne genellikle ne olduğuna bakıyor. Öbürü seçiminin hâlâ neyi değiştirebileceğine bakıyor. Her biri apaçık doğru görünen bir şeyden başlıyor, bu yüzden ikisini de bir kenara atmak zor.",
+        "text_site": "İki argüman da mantıklı görünüyor, ama zıt cevaplar veriyor. Biri her seçici türüne genellikle ne olduğuna bakıyor. Öbürü seçiminin hâlâ neyi değiştirebileceğine bakıyor. Her biri apaçık doğru görünen bir şeyden başlıyor, bu yüzden ikisini de bir kenara atmak zor. Sorun tam olarak bu.",
         "text_ig": "İki argüman da mantıklı görünüyor, ama zıt cevaplar veriyor. Biri genellikle ne olduğuna bakıyor. Öbürü hâlâ neyi değiştirebileceğine."
       },
       {
         "alt": "Çerçeveli bir sahne: solu tek bir kapalı kutu, sağı iki kutu tutan iki kemerli kapı; üstlerinde güneş ve aralarında noktalı bir çizgi.",
-        "text_site": "Filozoflar hâlâ ayrışıyor. 2020 anketinde yaklaşık yüzde 39 iki kutuyu, yüzde 31 tek kutuyu seçti. Bazıları hikâyenin tam olarak belirtilmediğini düşünüyor. Her cevabın ciddi savunucuları var ve hiçbir cevap üzerinde anlaşılmış değil. Tartışma sürüyor.",
+        "text_site": "Filozoflar hâlâ ayrışıyor. 2020 anketinde yaklaşık yüzde 39 iki kutuyu, yüzde 31 tek kutuyu seçti. Bazıları hikâyenin tam olarak belirtilmediğini düşünüyor. Her cevabın ciddi savunucuları var ve hiçbir cevap üzerinde anlaşılmış değil. Tartışma sürüyor. Bu ayrılık, sorunun ne kadar derin olduğunu gösteriyor.",
         "text_ig": "Filozoflar hâlâ ayrışıyor. 2020 anketinde yaklaşık yüzde 39 iki kutuyu, yüzde 31 tek kutuyu seçti. Hiçbir cevap üzerinde anlaşılmış değil."
       }
     ],

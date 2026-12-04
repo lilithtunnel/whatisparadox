@@ -101,17 +101,17 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: bütün bir fincan ve bir yığın kırık parça; fincandan parçalara dolu bir ok ve soru işaretli geri noktalı bir ok.",
-        "text_site": "Bir fincanı düşür, paramparça olur. Hiç kimse parçaların geri toplanıp bir araya geldiğini görmedi. Yine de küçücük parçaların temel hareket yasaları geriye doğru da ileriye doğru olduğu kadar işliyor. Peki tek yönlü sokak nereden geliyor?",
+        "text_site": "Bir fincanı düşür, paramparça olur. Hiç kimse parçaların geri toplanıp bir araya geldiğini görmedi. Yine de küçücük parçaların temel hareket yasaları geriye doğru da ileriye doğru olduğu kadar işliyor. Peki tek yönlü sokak nereden geliyor? Zaman neden tek yöne akıyor gibi görünüyor?",
         "text_ig": "Bir fincan kırılıyor. Hiç kimse parçaların geri toplandığını görmedi. Yine de hareket yasaları geriye doğru da aynı işliyor. Neden tek yön?"
       },
       {
         "alt": "Çerçeveli bir sahne: noktaların bir köşede toplandığı bir kutu, bir ok ve noktaların eşit yayıldığı bir kutu.",
-        "text_site": "1870'lerde Ludwig Boltzmann gazın neden yayıldığını açıkladı. Bütün gazın bir köşeye sıkıştığı bir kutu düşün. Molekülleri birbirine çarpmaya bırak, kutu eşit dolana kadar yayılıyorlar. Hesabı, gazın neden eşit bir yayılmaya yöneldiğini gösterdi.",
+        "text_site": "1870'lerde Ludwig Boltzmann gazın neden yayıldığını açıkladı. Bütün gazın bir köşeye sıkıştığı bir kutu düşün. Molekülleri birbirine çarpmaya bırak, kutu eşit dolana kadar yayılıyorlar. Hesabı, gazın neden eşit bir yayılmaya yöneldiğini gösterdi. Bu açıklama, gazın neden kendiliğinden yayıldığını ve geri toplanmadığını olasılıklarla anlatıyor.",
         "text_ig": "1870'lerde Ludwig Boltzmann gazın neden yayıldığını açıkladı. Molekülleri çarpmaya bırak, kutuyu eşit dolduruyorlar."
       },
       {
         "alt": "Çerçeveli bir sahne: yayılmış noktaların olduğu bir kutu, her noktada noktalı bir köşeye geri bakan küçük bir ok.",
-        "text_site": "1876'da Josef Loschmidt itiraz etti. Yayılmış gazı al ve zihninde her molekülün hızını ters çevir. Yasalar o hareketi de mümkün kılıyor. Moleküller izlerini geri sürüp köşeye sıkışırdı. Yasalar iki yönde de işliyorsa bu neden hiç görülmüyor?",
+        "text_site": "1876'da Josef Loschmidt itiraz etti. Yayılmış gazı al ve zihninde her molekülün hızını ters çevir. Yasalar o hareketi de mümkün kılıyor. Moleküller izlerini geri sürüp köşeye sıkışırdı. Yasalar iki yönde de işliyorsa bu neden hiç görülmüyor? Bu itiraz basit ama oldukça güçlü.",
         "text_ig": "1876'da Josef Loschmidt itiraz etti: her molekülün hızını ters çevir, gaz izlerini geri sürüp köşeye döner. Yasalar buna izin veriyor. Neden hiç görülmüyor?"
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: sağda dağınık kırık parçalar, soldaki düzenli ızgara kutusuna geri uzanan uzun noktalı bir ok.",
-        "text_site": "Yani paradoks küçüldü ama kaybolmadı. Zamanda simetrik yasalar ve olasılıklar, başlangıç düzenliyse karmaşanın neden büyüdüğünü açıklıyor. Loschmidt'in sorusu daha büyük bir soruya dönüştü: evren neden öyle başladı? Kırılan her fincan ona işaret ediyor.",
+        "text_site": "Yani paradoks küçüldü ama kaybolmadı. Zamanda simetrik yasalar ve olasılıklar, başlangıç düzenliyse karmaşanın neden büyüdüğünü açıklıyor. Loschmidt'in sorusu daha büyük bir soruya dönüştü: evren neden öyle başladı? Kırılan her fincan ona işaret ediyor. Bu yüzden soru hâlâ kozmolojinin açık sorularından biri.",
         "text_ig": "Tersine çevrilebilir yasalar ve olasılıklar, başlangıç düzenliyse karmaşanın neden büyüdüğünü açıklıyor. Loschmidt'in sorusu daha büyük bir soruya dönüştü: evren neden öyle başladı?"
       }
     ],

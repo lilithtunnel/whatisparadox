@@ -101,27 +101,27 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: buharı tüten sıcak bir bardak ve soğuk bir bardak, bir ok ve soru işaretli bir dondurucu kutusu.",
-        "text_site": "Bir bardak sıcak ve bir bardak soğuk suyu dondurucuya koy. Sağduyu soğuk olanın önce donacağını söylüyor. Bazıları sıcak olanın kazanabileceğinde ısrar ediyor. Daha sıcak başlayan su gerçekten daha önce donabilir mi?",
+        "text_site": "Bir bardak sıcak ve bir bardak soğuk suyu dondurucuya koy. Sağduyu soğuk olanın önce donacağını söylüyor. Bazıları sıcak olanın kazanabileceğinde ısrar ediyor. Daha sıcak başlayan su gerçekten daha önce donabilir mi? Basit bir deney gibi görünüyor, yine de sonucu çok şaşırtabilir.",
         "text_ig": "Sıcak ve soğuk suyu dondurucuya koy. Sağduyu soğuk olanın önce donacağını söylüyor. Bazıları sıcak olanın kazanabileceğini söylüyor. Olabilir mi?"
       },
       {
         "alt": "Çerçeveli bir sahne: iki top dondurmalı bir külah ve 1969 yazan bir kâğıt.",
-        "text_site": "Etkiye adını, 1960'larda sıcak dondurma karışımının daha serin karışımlardan önce donduğunu fark eden Tanzanyalı öğrenci Erasto Mpemba verdi. Fizikçi Denis Osborne'la 1969'da bir makale yayımladı. Aristoteles'e kadar uzanan düşünürler benzer iddialardan söz etmişti.",
+        "text_site": "Etkiye adını, 1960'larda sıcak dondurma karışımının daha serin karışımlardan önce donduğunu fark eden Tanzanyalı öğrenci Erasto Mpemba verdi. Fizikçi Denis Osborne'la 1969'da bir makale yayımladı. Aristoteles'e kadar uzanan düşünürler benzer iddialardan söz etmişti. Böylece bir okul sorusu bilimsel bir tartışmaya dönüştü.",
         "text_ig": "1960'larda Tanzanyalı öğrenci Erasto Mpemba sıcak dondurma karışımının önce dondu­ğunu fark etti. Ardından Denis Osborne'la 1969'da bir makale geldi."
       },
       {
         "alt": "Çerçeveli bir sahne: sıcak için dolu, soğuk için noktalı eğrisi olan sıcaklık-zaman grafiği; soğuğun başladığı yeri gösteren noktalı bir çizgi.",
-        "text_site": "İmkânsız gibi duruyor, çünkü sıcak suyun önce soğuk suyun başladığı sıcaklıktan geçerek soğuması gerekiyor. Soğuk bardak zaten orada başlıyor. Sıcak bardağın kazanması için yol boyunca soğumasını başka bir şeyin hızlandırması gerekir.",
+        "text_site": "İmkânsız gibi duruyor, çünkü sıcak suyun önce soğuk suyun başladığı sıcaklıktan geçerek soğuması gerekiyor. Soğuk bardak zaten orada başlıyor. Sıcak bardağın kazanması için yol boyunca soğumasını başka bir şeyin hızlandırması gerekir. Bu yüzden etki mantıksız gibi duruyor ve ciddi bir açıklama gerektiriyor.",
         "text_ig": "Sıcak su önce soğuk suyun başladığı sıcaklıktan geçerek soğumalı. Kazanması için soğumasını bir şeyin hızlandırması gerekir."
       },
       {
         "alt": "Çerçeveli bir sahne: buharlaşma, çözünmüş gaz, kırağı ve hidrojen bağları etiketli dört küçük çizim.",
-        "text_site": "Birçok açıklama önerildi. Sıcak su buharlaşıp azalıyor olabilir. Ilık su daha az çözünmüş gaz tutuyor olabilir. Kırağı soğuk bardağı yalıtıyor olabilir. Isıtma su moleküllerinin birbirine bağlanışını değiştiriyor olabilir. Her fikir, etkinin gerçek olduğunu baştan varsayıyor.",
+        "text_site": "Birçok açıklama önerildi. Sıcak su buharlaşıp azalıyor olabilir. Ilık su daha az çözünmüş gaz tutuyor olabilir. Kırağı soğuk bardağı yalıtıyor olabilir. Isıtma su moleküllerinin birbirine bağlanışını değiştiriyor olabilir. Her fikir, etkinin gerçek olduğunu baştan varsayıyor. Bunlardan hiçbiri henüz kesin olarak kanıtlanmış değil.",
         "text_ig": "Birçok açıklama var: buharlaşma, çözünmüş gaz, soğuk bardağı yalıtan kırağı, moleküler bağların değişmesi. Hepsi etkinin gerçek olduğunu varsayıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: farklı yüksekliklerde termometre noktası olan iki bardak ve bir santimetreyi gösteren ayraç.",
-        "text_site": "2016'da Henry Burridge ve Paul Linden bunu dikkatle sınadı. Sonuçların termometrenin nerede durduğu gibi küçük ayrıntılara çok duyarlı olduğunu buldular. Yaklaşık bir santimetrelik fark görünürde bir etki yaratabiliyordu. İncelediği önceki çalışmaların çoğu da bir etkiyi açıkça göstermiyordu.",
+        "text_site": "2016'da Henry Burridge ve Paul Linden bunu dikkatle sınadı. Sonuçların termometrenin nerede durduğu gibi küçük ayrıntılara çok duyarlı olduğunu buldular. Yaklaşık bir santimetrelik fark görünürde bir etki yaratabiliyordu. İncelediği önceki çalışmaların çoğu da bir etkiyi açıkça göstermiyordu. Yani sonuç ölçüm ayrıntısına bağlı.",
         "text_ig": "2016'da Burridge ve Linden sonuçların ayrıntılara duyarlı olduğunu buldu. Termometrenin yaklaşık bir santimetre daha yüksek ya da alçak olması sahte bir etki yaratabilir."
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: aralarında büyük bir soru işareti olan sıcak bir bardak ve soğuk bir bardak.",
-        "text_site": "Yani soru şimdilik açık. Sıcak suyun gerçekten soğuktan hızlı donup donmadığı hâlâ tartışılıyor ve araştırmacılar deneylerin ne gösterdiği konusunda aynı fikirde değil. En temiz kanıt başka sistemlerden geliyor, su ise hâlâ inatçı vaka.",
+        "text_site": "Yani soru şimdilik açık. Sıcak suyun gerçekten soğuktan hızlı donup donmadığı hâlâ tartışılıyor ve araştırmacılar deneylerin ne gösterdiği konusunda aynı fikirde değil. En temiz kanıt başka sistemlerden geliyor, su ise hâlâ inatçı vaka. Yani bulmaca hem laboratuvarda hem kuramda açık duruyor.",
         "text_ig": "Sıcak suyun soğuktan hızlı donup donmadığı hâlâ tartışılıyor. En net kanıt başka sistemlerden geliyor. Su hâlâ çözülmedi."
       }
     ],

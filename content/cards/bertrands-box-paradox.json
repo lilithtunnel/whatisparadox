@@ -97,37 +97,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: iki altın, iki gümüş ve birer altın gümüş madeni para içeren üç kutu.",
-        "text_site": "Masada üç kutu duruyor. Birinde iki altın, birinde iki gümüş, birinde bir altın ve bir gümüş madeni para var. Rastgele bir kutu seçip diğer parayı görmeden bir para çekiyorsun. Altın çıkıyor.",
+        "text_site": "Masada üç kutu duruyor. Birinde iki altın, birinde iki gümüş, birinde bir altın ve bir gümüş madeni para var. Rastgele bir kutu seçip diğer parayı görmeden bir para çekiyorsun. Altın çıkıyor. Diğer parayı henüz bilmiyorsun ve bütün kutular senin için eşit görünüyor.",
         "text_ig": "Üç kutu: iki altın, iki gümüş ya da birer tane. Rastgele bir kutu seçip bir para çekiyorsun. Altın."
       },
       {
         "alt": "Çerçeveli bir sahne: soru işaretli iki kutunun üstünde bir altın para ve iki kutu kaldı yazısı.",
-        "text_site": "Kutundaki diğer paranın da altın olma olasılığı nedir? Akla gelen yanıt ikide bir. İki altınlı kutuyu ya da karışık kutuyu tutuyor olmalısın, o hâlde ikisi de eşit olasılıklı. Bu akıl yürütme sağlam hissettiriyor.",
+        "text_site": "Kutundaki diğer paranın da altın olma olasılığı nedir? Akla gelen yanıt ikide bir. İki altınlı kutuyu ya da karışık kutuyu tutuyor olmalısın, o hâlde ikisi de eşit olasılıklı. Bu akıl yürütme sağlam hissettiriyor. Çoğu kişi bu cevabı neredeyse hiç düşünmeden verir.",
         "text_ig": "Diğer paranın altın olma olasılığı nedir? Akla gelen yanıt ikide bir: iki kutu kaldı, ikisi de eşit olasılıklı."
       },
       {
         "alt": "Çerçeveli bir sahne: üçü altın, üçü gümüş altı madeni paralık bir sıra ve altın olanların altında bir çizgi.",
-        "text_site": "Kutular yerine paraları saymayı dene. Toplam altı para var ve tam üçü altın. Altı paranın herhangi birini çekme olasılığın eşitti, yani elindeki para eşit olasılıklı üç altın paradan biri.",
+        "text_site": "Kutular yerine paraları saymayı dene. Toplam altı para var ve tam üçü altın. Altı paranın herhangi birini çekme olasılığın eşitti, yani elindeki para eşit olasılıklı üç altın paradan biri. Bu sayım kutuları değil, çekilebilecek her olası altın parayı ayrı ayrı hesaba katıyor.",
         "text_ig": "Kutuları değil paraları say. Altı para, üç altın. Çektiğin para eşit olasılıklı üç altın paradan biri."
       },
       {
         "alt": "Çerçeveli bir sahne: iki altınlı kutu ve karışık kutu, üstlerinde altın bir, altın iki ve altın üç işaretleyen oklar.",
-        "text_site": "O üç altın paradan ikisi iki altınlı kutuda. Üçüncüsü karışık kutuda. Altın çekmiş olmak sana bir şey söylüyor: iki altınlı kutuyu karışık kutudan daha olası kılıyor, çünkü çekilecek daha çok altın barındırıyor.",
+        "text_site": "O üç altın paradan ikisi iki altınlı kutuda. Üçüncüsü karışık kutuda. Altın çekmiş olmak sana bir şey söylüyor: iki altınlı kutuyu karışık kutudan daha olası kılıyor, çünkü çekilecek daha çok altın barındırıyor. Kutu seçimi eşitti, ama altın çekmek seni bu eşitlikten çıkarıyor.",
         "text_ig": "Üç altın paradan ikisi iki altınlı kutuda. Altın çekmek o kutuyu daha olası kılıyor, çünkü çekilecek daha çok altın var."
       },
       {
         "alt": "Çerçeveli bir sahne: üç durumdan ikisi ve üç durumdan biri etiketli, iki altınlı kutu ve karışık kutu.",
-        "text_site": "Yani eşit olasılıklı üç durumdan ikisinde diğer para altın. Yalnızca birinde gümüş. Yanıt ikide bir değil, üçte iki. İlk çekişin bir bilgiydi ve olasılıkları kaydırdı; elindeki altın para, iki altınlı kutudan gelmiş olmaya daha yatkın.",
+        "text_site": "Yani eşit olasılıklı üç durumdan ikisinde diğer para altın. Yalnızca birinde gümüş. Yanıt ikide bir değil, üçte iki. İlk çekişin bir bilgiydi ve olasılıkları kaydırdı; elindeki altın para, iki altınlı kutudan gelmiş olmaya daha yatkın. Sezgi çoğu zaman bu kaymayı gözden kaçırıyor.",
         "text_ig": "Eşit olasılıklı üç durumdan ikisinde diğer para altın. Yanıt ikide bir değil, üçte iki."
       },
       {
         "alt": "Çerçeveli bir sahne: bir kitabın üstünde Bertrand, 1889 ve durumları saymak yetmez sözleri.",
-        "text_site": "Joseph Bertrand bunu 1889 tarihli olasılık ders kitabında ortaya attı. Vurgusu, kalan olasılıkları basitçe saymanın her zaman doğru olmadığıydı. Her durumun gördüğün şeyi üretme olasılığını tartmalısın; çift altınlı kutunun iki kez sayılmasının nedeni bu.",
+        "text_site": "Joseph Bertrand bunu 1889 tarihli olasılık ders kitabında ortaya attı. Vurgusu, kalan olasılıkları basitçe saymanın her zaman doğru olmadığıydı. Her durumun gördüğün şeyi üretme olasılığını tartmalısın; çift altınlı kutunun iki kez sayılmasının nedeni bu. Yani yalnızca saymak yetmez, her durumu tartmak gerekir.",
         "text_ig": "Joseph Bertrand bunu 1889'da ortaya attı. Vurgusu: olasılıkları saymak her zaman doğru değil. Her birinin ne kadar olası olduğunu tart."
       },
       {
         "alt": "Çerçeveli bir sahne: üçte iki kesrinin ve diğer para altın sözlerinin üstünde bir altın para.",
-        "text_site": "Bu çözülmüş: yanıt üçte iki. Yeni bilginin olasılıkları sessizce kaydırdığı Monty Hall problemiyle yakın akraba. İkisi de iç güdümüzün eşit olmayan durumları ne kadar kolay eşitmiş gibi ele aldığını gösteriyor.",
+        "text_site": "Bu çözülmüş: yanıt üçte iki. Yeni bilginin olasılıkları sessizce kaydırdığı Monty Hall problemiyle yakın akraba. İkisi de iç güdümüzün eşit olmayan durumları ne kadar kolay eşitmiş gibi ele aldığını gösteriyor. Altın para çektiğinde kutu hakkındaki tahminin de sessizce değişiyor, bu da sonucu belirliyor.",
         "text_ig": "Yanıt üçte iki. Monty Hall'ın akrabası: yeni bilgi olasılıkları sessizce kaydırıyor."
       }
     ],

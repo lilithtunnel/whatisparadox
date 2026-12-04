@@ -105,17 +105,17 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: A, B ve C harflerinin üstünde farklı yüksekliklerde üç çubuk.",
-        "text_site": "Bir ülke yasama organındaki koltukları nüfusa göre eyaletler arasında paylaştırıyor. Sayılar nadiren tam bölünüyor, bu yüzden artanları nasıl ele alacağına birinin karar vermesi gerekiyor. Farklı yuvarlama kuralları farklı kazananlar veriyor ve bazı kurallar şaşırtıcı davranıyor.",
+        "text_site": "Bir ülke yasama organındaki koltukları nüfusa göre eyaletler arasında paylaştırıyor. Sayılar nadiren tam bölünüyor, bu yüzden artanları nasıl ele alacağına birinin karar vermesi gerekiyor. Farklı yuvarlama kuralları farklı kazananlar veriyor ve bazı kurallar şaşırtıcı davranıyor. Basit gibi duran bu işin ayrıntısında sorun çıkıyor.",
         "text_ig": "Koltuklar nüfusa göre eyaletlere paylaştırılıyor. Sayılar nadiren tam bölünüyor, bu yüzden yuvarlama kuralları önemli ve bazıları şaşırtıcı davranıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: 2,78 sayısının tam kısım ve kesre ayrıldığı iki adımı anlatan bir sahne.",
-        "text_site": "Alexander Hamilton bir kural önerdi. Önce her eyalete payının tam kısmını ver. Sonra artan koltukları en büyük kesirlere sahip eyaletlere dağıt. Örneğin 2,78 koltuk hak eden bir eyalet iki koltuğu kesin alıyor ve üçüncüyü kazanabiliyor.",
+        "text_site": "Alexander Hamilton bir kural önerdi. Önce her eyalete payının tam kısmını ver. Sonra artan koltukları en büyük kesirlere sahip eyaletlere dağıt. Örneğin 2,78 koltuk hak eden bir eyalet iki koltuğu kesin alıyor ve üçüncüyü kazanabiliyor. Kural basit ve ilk bakışta adil görünüyor.",
         "text_ig": "Hamilton'ın kuralı: her eyalete payının tam kısmını ver, artan koltukları en büyük kesirlere dağıt."
       },
       {
         "alt": "Çerçeveli bir sahne: iki sayı satırı: 299 koltukta 8, 300 koltukta 7.",
-        "text_site": "1880 ABD nüfus sayımından sonra memurlar Temsilciler Meclisi'nin farklı büyüklüklerini denedi. 299 koltukla Hamilton'ın kuralı Alabama'ya sekiz verdi. 300 koltukla yalnızca yedi verdi. Meclise bir koltuk eklendi, yine de Alabama bir koltuk kaybetti. Nüfusu hiç azalmamıştı.",
+        "text_site": "1880 ABD nüfus sayımından sonra memurlar Temsilciler Meclisi'nin farklı büyüklüklerini denedi. 299 koltukla Hamilton'ın kuralı Alabama'ya sekiz verdi. 300 koltukla yalnızca yedi verdi. Meclise bir koltuk eklendi, yine de Alabama bir koltuk kaybetti. Nüfusu hiç azalmamıştı. Bu bir hesap hatası değildi, kuralın kendisinin sonucuydu.",
         "text_ig": "1880 sayımından sonra: 299 koltuk Alabama'ya sekiz verdi. 300 kişilik Meclis yedi verdi. Koltuk ekle, koltuk kaybet."
       },
       {
@@ -130,12 +130,12 @@
       },
       {
         "alt": "Çerçeveli bir sahne: Meclis monotonluğu sözleri ve daha çok koltuğun bir eyalet için asla daha az koltuk anlamına gelmemesi üzerine bir alt yazı.",
-        "text_site": "Alabama paradoksu denen bu tuhaflık, bulunan birkaç paylaştırma paradoksunun ilkiydi. Sonunda Hamilton yönteminin ABD'de bırakılmasına yol açtı. Ayrıca sonraki yöntemlerin sağlamaya çalıştığı, Meclis monotonluğu denen bir adalet ilkesinin de doğmasına neden oldu.",
+        "text_site": "Alabama paradoksu denen bu tuhaflık, bulunan birkaç paylaştırma paradoksunun ilkiydi. Sonunda Hamilton yönteminin ABD'de bırakılmasına yol açtı. Ayrıca sonraki yöntemlerin sağlamaya çalıştığı, Meclis monotonluğu denen bir adalet ilkesinin de doğmasına neden oldu. Fikir basit: daha çok koltuk hiçbir eyalete zarar vermemeli.",
         "text_ig": "Alabama paradoksu Hamilton yönteminin bırakılmasına yol açtı. Meclis monotonluğunu doğurdu: daha çok koltuk bir eyalete asla koltuk kaybettirmemeli."
       },
       {
         "alt": "Çerçeveli bir sahne: üç koltuğun yanında hiç, dört koltuğun yanında bir ve aralarında bir ok.",
-        "text_site": "Matematik kesin. Hamilton yöntemi böyle davranabiliyor ve 1880 rakamları bunu gösteriyor. Başka yöntemler bu özel sorunu önlüyor. Ders şu: adil görünen bir yuvarlama kuralı, toplam değiştiğinde tuhaf davranışları gizleyebilir.",
+        "text_site": "Matematik kesin. Hamilton yöntemi böyle davranabiliyor ve 1880 rakamları bunu gösteriyor. Başka yöntemler bu özel sorunu önlüyor. Ders şu: adil görünen bir yuvarlama kuralı, toplam değiştiğinde tuhaf davranışları gizleyebilir. Yani kural sayılar üzerinde kusursuz çalışıyor, yine de beklenmedik bir sonuç doğurabiliyor.",
         "text_ig": "Matematik kesin. Hamilton yöntemi bunu yapabiliyor. Başka yöntemler bu sorunu önlüyor. Adil görünen bir yuvarlama kuralı tuhaf davranışı gizleyebilir."
       }
     ],

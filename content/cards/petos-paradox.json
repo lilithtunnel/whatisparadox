@@ -101,7 +101,7 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: “sen” yazan küçük bir nokta kümesinin yanında “balina” yazan dev bir nokta kümesi.",
-        "text_site": "Bir balinanın hücre sayısı sende olandan yaklaşık bin kat fazla ve on yıllarca yaşayabiliyor. Kanser tek bir hücrenin yanlış gitmesiyle başlıyor. Yani balinalar sürekli kansere yakalanıyor olmalı. Bir an bunu düşün. Yakalanıyorlar mı?",
+        "text_site": "Bir balinanın hücre sayısı sende olandan yaklaşık bin kat fazla ve on yıllarca yaşayabiliyor. Kanser tek bir hücrenin yanlış gitmesiyle başlıyor. Yani balinalar sürekli kansere yakalanıyor olmalı. Bir an bunu düşün. Yakalanıyorlar mı? Beklenti açık: daha çok hücre, daha çok olasılık, yani daha çok kanser.",
         "text_ig": "Bir balinanın hücre sayısı sende olandan yaklaşık 1.000 kat fazla. Kanser tek bir hücrenin yanlış gitmesiyle başlıyor. O hâlde balinalar neden çok daha fazla kansere yakalanmıyor?"
       },
       {
@@ -111,7 +111,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: fare ve insan iki sıra, çok farklı hücre sayıları ve yıllarla ama aynı büyüklükte iki kanser riski halkasıyla.",
-        "text_site": "1970'lerin sonunda istatistikçi Richard Peto fareleri ve insanları karşılaştırdı. Bir insanın hücreleri yaklaşık 1.000 kat fazla ve yaklaşık 30 kat daha uzun yaşıyor. Yalnızca sayıma bakılırsa insanlarda kanser riski çok daha yüksek olmalı. Oysa çok farklı değil.",
+        "text_site": "1970'lerin sonunda istatistikçi Richard Peto fareleri ve insanları karşılaştırdı. Bir insanın hücreleri yaklaşık 1.000 kat fazla ve yaklaşık 30 kat daha uzun yaşıyor. Yalnızca sayıma bakılırsa insanlarda kanser riski çok daha yüksek olmalı. Oysa çok farklı değil. Bu fark beklenenden çok küçük.",
         "text_ig": "Richard Peto fareleri ve insanları karşılaştırdı. Bizim hücrelerimiz yaklaşık 1.000 kat fazla ve yaklaşık 30 kat uzun yaşıyoruz. Kanser riskimiz çok farklı değil."
       },
       {
@@ -121,17 +121,17 @@
       },
       {
         "alt": "Çerçeveli bir sahne: “insan” yazan büyük bir kalkanın yanında “fil” yazan yirmi küçük kalkandan oluşan bir ızgara.",
-        "text_site": "Bazı cevaplar ortaya çıkıyor. Bir Afrika filinde TP53 adlı bir koruyucu genin yirmi kopyası var, insanlarda ise bir tane. Fil hücreleri hasar gördüğünde bölünmeye devam etmektense kendini yok etme olasılıkları daha yüksek. Fazladan koruyucular onları güvende tutmaya yardımcı olabilir.",
+        "text_site": "Bazı cevaplar ortaya çıkıyor. Bir Afrika filinde TP53 adlı bir koruyucu genin yirmi kopyası var, insanlarda ise bir tane. Fil hücreleri hasar gördüğünde bölünmeye devam etmektense kendini yok etme olasılıkları daha yüksek. Fazladan koruyucular onları güvende tutmaya yardımcı olabilir. Bu bulgu dikkat çekici.",
         "text_ig": "Fillerde TP53 adlı hücre koruyucu genin yirmi kopyası var. İnsanlarda bir tane. Hasar gören fil hücrelerinin kendini yok etme olasılığı daha yüksek."
       },
       {
         "alt": "Çerçeveli bir sahne: dört ucu olan dallanan bir ağaç: bir kalkan, soru işaretli noktalı bir halka, bir zikzak ve bir damla.",
-        "text_site": "Bu tek bir numara değil. Balinaların fazladan TP53 kopyaları taşımadığı görülüyor ve grönland balinasında bile fazladan koruyucu kopya izi yok. Çıplak köstebek fareleri ve kör köstebek farelerinin kendi, farklı savunmaları var. Her soy kendi yolunu bulmuş gibi.",
+        "text_site": "Bu tek bir numara değil. Balinaların fazladan TP53 kopyaları taşımadığı görülüyor ve grönland balinasında bile fazladan koruyucu kopya izi yok. Çıplak köstebek fareleri ve kör köstebek farelerinin kendi, farklı savunmaları var. Her soy kendi yolunu bulmuş gibi. Yani tek bir cevap yok.",
         "text_ig": "Bu tek bir numara değil. Balinalar fazladan TP53 kopyası taşımıyor gibi. Köstebek fareleri başka savunmalar kullanıyor. Her grup kendi yolunu bulmuş gibi."
       },
       {
         "alt": "Çerçeveli bir sahne: beklenen işaretli dik noktalı bir çizgi ve noktaların izlediği gözlenen işaretli yumuşak düz bir çizgi içeren bir saçılım grafiği.",
-        "text_site": "Tablo netleşiyor. Hayvanat bahçesi hayvanlarıyla yapılan yeni bir çalışma, daha büyük türlerin gerçekten daha çok kanser olduğunu, ama yalnızca büyüklüğün öngördüğünden daha az olduğunu buldu. Evrim bulmacayı birçok kez çözmüş gibi görünüyor. Her türün bunu nasıl yaptığı hâlâ çözülüyor.",
+        "text_site": "Tablo netleşiyor. Hayvanat bahçesi hayvanlarıyla yapılan yeni bir çalışma, daha büyük türlerin gerçekten daha çok kanser olduğunu, ama yalnızca büyüklüğün öngördüğünden daha az olduğunu buldu. Evrim bulmacayı birçok kez çözmüş gibi görünüyor. Her türün bunu nasıl yaptığı hâlâ çözülüyor. Bu ilerleme umut verici.",
         "text_ig": "Yeni veriler: daha büyük türlerde gerçekten daha çok kanser var, yalnızca büyüklüğün öngördüğünden az. Evrim bunu birçok kez çözmüş gibi. Nasıl olduğu hâlâ bulunuyor."
       }
     ],

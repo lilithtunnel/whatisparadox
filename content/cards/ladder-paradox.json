@@ -101,37 +101,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: çok hızlı etiketli bir okla, daha kısa ve iki ucu açık bir garajın üstünde uzun bir merdiven.",
-        "text_site": "Bir merdiven durgunken elli fit uzunluğunda. Bir garaj kırk beş fit. Normalde merdiven sığamaz. Peki merdiven garajdan ışık hızının beşte üçü hızla geçirilirse? Özel görelilik, hareket eden nesnelerin hareket yönünde kısaldığını söylüyor.",
+        "text_site": "Bir merdiven durgunken elli fit uzunluğunda. Bir garaj kırk beş fit. Normalde merdiven sığamaz. Peki merdiven garajdan ışık hızının beşte üçü hızla geçirilirse? Özel görelilik, hareket eden nesnelerin hareket yönünde kısaldığını söylüyor. Işık hızına yakın hızlarda bu kısalma gözle görülür hâle geliyor.",
         "text_ig": "50 fitlik bir merdiven, 45 fitlik bir garaj. Şimdi merdiveni ışık hızının beşte üçüyle geçir. Hareket eden nesneler hareket yönünde kısalır."
       },
       {
         "alt": "Çerçeveli bir sahne: bir garajın içindeki kısa merdiven ve içine sığar diyen bir alt yazı.",
-        "text_site": "Garajın bakış açısından merdiven kırk fite kısalıyor. Kırk fit, kırk beşin içine rahatça sığıyor. Doğru anda, bütün merdiven içerideyken iki kapıyı da kapatabilirsin. Yani garajın çerçevesinde merdiven sığıyor.",
+        "text_site": "Garajın bakış açısından merdiven kırk fite kısalıyor. Kırk fit, kırk beşin içine rahatça sığıyor. Doğru anda, bütün merdiven içerideyken iki kapıyı da kapatabilirsin. Yani garajın çerçevesinde merdiven sığıyor. Yani garajı ölçen biri için merdiven rahatlıkla içeri sığıyor ve kapılar hiçbir şeye çarpmadan kapanıyor.",
         "text_ig": "Garajın bakışında merdiven kırk fite kısalıyor. Kırk beşin içine sığıyor. İki kapı da etrafında kapanabilir."
       },
       {
         "alt": "Çerçeveli bir sahne: uzun bir merdiven ve çok daha kısa bir garaj ve merdiven sığmaz diyen bir alt yazı.",
-        "text_site": "Şimdi merdivenin bakış açısını al. O çerçevede merdiven durgun ve garaj ona doğru hızla geliyor. Garaj otuz altı fite kısalıyor. Elli fitlik bir merdiven otuz altı fite sığamaz. Yani merdiven sığmıyor.",
+        "text_site": "Şimdi merdivenin bakış açısını al. O çerçevede merdiven durgun ve garaj ona doğru hızla geliyor. Garaj otuz altı fite kısalıyor. Elli fitlik bir merdiven otuz altı fite sığamaz. Yani merdiven sığmıyor. Bu hesap da en az ilki kadar doğru ve aynı kurala dayanıyor.",
         "text_ig": "Merdivenin bakışında garaj ona doğru hızla geliyor ve otuz altı fite kısalıyor. Elli fitlik merdiven sığamaz. Sığmıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: altında büyük bir soru işareti olan bir merdiven ve garaj.",
-        "text_site": "İşte paradoks. Bir gözlemci merdivenin sığdığını ve kapıların etrafında kapanabileceğini söylüyor. Öbür gözlemci kesinlikle sığamayacağını söylüyor. İki hesap da doğru ve ikisi de aynı doğa yasasına dayanıyor. İkisi birden haklı olamaz, değil mi?",
+        "text_site": "İşte paradoks. Bir gözlemci merdivenin sığdığını ve kapıların etrafında kapanabileceğini söylüyor. Öbür gözlemci kesinlikle sığamayacağını söylüyor. İki hesap da doğru ve ikisi de aynı doğa yasasına dayanıyor. İkisi birden haklı olamaz, değil mi? Yani bulmaca tam olarak iki doğru hesabın çatışmasından doğuyor.",
         "text_ig": "Bir gözlemci merdivenin sığdığını söylüyor. Öbürü sığamayacağını. İki hesap da doğru. İkisi de haklı olabilir mi?"
       },
       {
         "alt": "Çerçeveli bir sahne: sığar sözcüğünü aynı anda içerideki iki uca ve kime sorulduğuna bağlıdır ifadesine bağlayan bir sahne.",
-        "text_site": "Olabilir, çünkü sığmanın ne demek olduğu belirleyici. Merdivenin iki ucunun aynı anda içeride olması demek. Ama görelilikte iki olayın aynı anda olup olmadığı kimin baktığına bağlı. Eşzamanlılık herkes için aynı değil.",
+        "text_site": "Olabilir, çünkü sığmanın ne demek olduğu belirleyici. Merdivenin iki ucunun aynı anda içeride olması demek. Ama görelilikte iki olayın aynı anda olup olmadığı kimin baktığına bağlı. Eşzamanlılık herkes için aynı değil. İki ucun aynı anda içeride olması, farklı gözlemciler için farklı bir olay.",
         "text_ig": "Sığmak, iki ucun aynı anda içeride olması demek. Ama görelilikte aynı anın ne olduğu kimin baktığına bağlı."
       },
       {
         "alt": "Çerçeveli bir sahne: iki kapının birlikte kapandığı bir garaj bakışı ve kapıların birbiri ardına kapandığı bir merdiven bakışı.",
-        "text_site": "İki kapının kapanışına bak. Garajın bakışında birlikte oluyorlar ve merdiven içeride kalıyor. Merdivenin bakışında olmuyorlar: bir kapı öbüründen önce kapanıyor. Hiçbir çerçeve bütün merdiveni iki kapalı kapı arasında aynı anda sıkışmış görmüyor.",
+        "text_site": "İki kapının kapanışına bak. Garajın bakışında birlikte oluyorlar ve merdiven içeride kalıyor. Merdivenin bakışında olmuyorlar: bir kapı öbüründen önce kapanıyor. Hiçbir çerçeve bütün merdiveni iki kapalı kapı arasında aynı anda sıkışmış görmüyor. Aynı iki olay, yani iki kapının kapanışı, iki çerçevede farklı sırayla gerçekleşiyor.",
         "text_ig": "Garajın bakışında iki kapı birlikte kapanıyor. Merdivenin bakışında biri öbüründen önce kapanıyor. Aynı olgular, farklı sıra."
       },
       {
         "alt": "Çerçeveli bir sahne: ikisi de haklı ve sığmak çerçeveye bağlıdır sözleri.",
-        "text_site": "Yani bulmaca çözüldü. Çelişki yok, çünkü sorunun herkes için tek bir yanıtı yok. Merdivenin sığıp sığmadığı, ölçtüğün çerçeveye bağlı. İki gözlemci de yanılmıyor ve fizik gayet iyi tutarlı.",
+        "text_site": "Yani bulmaca çözüldü. Çelişki yok, çünkü sorunun herkes için tek bir yanıtı yok. Merdivenin sığıp sığmadığı, ölçtüğün çerçeveye bağlı. İki gözlemci de yanılmıyor ve fizik gayet iyi tutarlı. Kısacası paradoks, tek bir doğru yanıt olduğunu varsaymamızdan çıkıyor; görelilikte böyle bir yanıt yok.",
         "text_ig": "Bulmaca çözüldü. Merdivenin sığıp sığmadığı ölçtüğün çerçeveye bağlı. İki gözlemci de yanılmıyor."
       }
     ],

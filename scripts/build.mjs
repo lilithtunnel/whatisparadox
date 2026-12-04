@@ -32,8 +32,8 @@ const CATEGORIES = [
 ];
 const catSlug = (name) => CATEGORIES.find((c) => c[1] === name)?.[0];
 
-// Word limits per language. Turkish lower bound is 28 (not 40): Turkish needs about 20% fewer words for the same sentence; upper bound unchanged. Proposal until Yunus Emre confirms.
-const TR_LIMITS = { site: [28, 50], ig: 30 };
+// Word limits per language (Yunus Emre kept the Turkish site text at 40-50 words, 4 Dec 2026).
+const TR_LIMITS = { site: [40, 50], ig: 30 };
 
 const SITE_EN = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
 const TR = SITE_EN.tr ?? null;

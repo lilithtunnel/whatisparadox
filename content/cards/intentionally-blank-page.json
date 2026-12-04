@@ -97,7 +97,7 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: ortasında kısa bir cümle bandı olan tek bir dik sayfa.",
-        "text_site": "Bu sayfayı kılavuzlarda, sınav kitapçıklarında ve hukuki belgelerde görmüşsündür. Tek bir cümle dışında boş: “Bu sayfa bilerek boş bırakılmıştır.” Bir an ona bak. Sayfa boşsa, o cümle orada ne yapıyor?",
+        "text_site": "Bu sayfayı kılavuzlarda, sınav kitapçıklarında ve hukuki belgelerde görmüşsündür. Tek bir cümle dışında boş: “Bu sayfa bilerek boş bırakılmıştır.” Bir an ona bak. Sayfa boşsa, o cümle orada ne yapıyor? Bu cümle sayfanın tek içeriği ve kendi sayfasına gerçekten yazılmış durumda.",
         "text_ig": "Şöyle yazan bir sayfa: “Bu sayfa bilerek boş bırakılmıştır.” Sayfa boşsa, o cümle orada ne yapıyor?"
       },
       {
@@ -107,27 +107,27 @@
       },
       {
         "alt": "Çerçeveli bir sahne: sırayla üç sayfa: bir metin sayfası, soru işaretli noktalı boş bir sayfa ve bir metin sayfası daha.",
-        "text_site": "O zaman neden üstüne yazıyoruz? Boş bir sayfa bir baskı hatasına ya da kaybolmuş bir sayfaya benzeyebilir. Sınavlarda, kılavuzlarda ve hukuki belgelerde bu önemli. Kısa bir not okuyucuya boşluğun kasıtlı olduğunu ve hiçbir şeyin kaybolmadığını söylüyor.",
+        "text_site": "O zaman neden üstüne yazıyoruz? Boş bir sayfa bir baskı hatasına ya da kaybolmuş bir sayfaya benzeyebilir. Sınavlarda, kılavuzlarda ve hukuki belgelerde bu önemli. Kısa bir not okuyucuya boşluğun kasıtlı olduğunu ve hiçbir şeyin kaybolmadığını söylüyor. Bu yüzden uyarı gereksiz değil, yararlı.",
         "text_ig": "Boş bir sayfa hata gibi görünebilir. Kısa bir not okuyucuya boşluğun kasıtlı olduğunu ve hiçbir şeyin eksik olmadığını söylüyor."
       },
       {
         "alt": "Çerçeveli bir sahne: kıvrık oku üzerinde durduğu sayfanın kenarına geri bakan bir cümle bandı olan bir sayfa.",
-        "text_site": "Asıl sorun şu. Uyarı, anlattığı sayfanın üstüne basılmış. Cümle orada olduğu an sayfa artık boş değil. Cümle kendini geri alıyor gibi: kendi sözcüklerinin ortadan kaldırdığı bir boşluğu iddia ediyor.",
+        "text_site": "Asıl sorun şu. Uyarı, anlattığı sayfanın üstüne basılmış. Cümle orada olduğu an sayfa artık boş değil. Cümle kendini geri alıyor gibi: kendi sözcüklerinin ortadan kaldırdığı bir boşluğu iddia ediyor. Boşluğu bildiren şey, boşluğu bozan şey oluyor ve bu küçük kendine gönderme zincirini başlatıyor.",
         "text_ig": "Uyarı, anlattığı sayfaya basılmış. Cümle orada olduğu an sayfa artık boş değil. Kendini geri alıyor gibi."
       },
       {
         "alt": "Çerçeveli bir sahne: iki sayfa; solda yanında çarpı olan bir cümle bandı, sağda noktalı boş bir metin alanı ve alanın dışında cümle bandı.",
-        "text_site": "Her şey bir sözcüğe bağlı. “Boş” hiçbir şeyin basılmamış olması demekse uyarı yanlış. Belgeye ait içerik olmaması demekse uyarı yerinde: metnin parçası değil, sayfa hakkında bir not. Hangi okumayı seçeceğimiz bize kalmış.",
+        "text_site": "Her şey bir sözcüğe bağlı. “Boş” hiçbir şeyin basılmamış olması demekse uyarı yanlış. Belgeye ait içerik olmaması demekse uyarı yerinde: metnin parçası değil, sayfa hakkında bir not. Hangi okumayı seçeceğimiz bize kalmış. Yani gerilim, tek bir sözcüğün hangi anlamda kullanıldığından doğuyor.",
         "text_ig": "Belki bir sözcüğe bağlı. “Boş” hiçbir şeyin basılmamış olması demekse uyarı yanlış. Belge için içerik olmaması demekse yerinde."
       },
       {
         "alt": "Çerçeveli bir sahne: cümle bandı olan iki sayfa; bir bandın üstünde “bilerek değil” işaretli küçük bir daire var, öbürü eski bir boş alanın noktalı taslağının içinde.",
-        "text_site": "Yazarlar bu düğümden hoşlanıyor. Komedyen Demetri Martin kitaplarından birinde uyarıdaki “bilerek” yerine “istemeden” yazdı. Bir kategori kuramı ders kitabında bilerek artık boş olmayan bir sayfa var. Bu şakalar kimseyi incitmiyor, çünkü uyarının ne için olduğunu biliyoruz.",
+        "text_site": "Yazarlar bu düğümden hoşlanıyor. Komedyen Demetri Martin kitaplarından birinde uyarıdaki “bilerek” yerine “istemeden” yazdı. Bir kategori kuramı ders kitabında bilerek artık boş olmayan bir sayfa var. Bu şakalar kimseyi incitmiyor, çünkü uyarının ne için olduğunu biliyoruz. Şakanın gücü de bu dolambaçtan geliyor.",
         "text_ig": "Yazarlar bununla oynuyor. Bir komedyen “istemeden boş bırakılmıştır” yazdı. Bir kategori kuramı ders kitabı sayfasının bilerek artık boş olmadığını söylüyor."
       },
       {
         "alt": "Çerçeveli bir sahne: açık alanda tek başına duran gerçekten boş bir sayfa.",
-        "text_site": "Peki bu bir paradoks mu? Yalnızca yumuşak bir tanesi. Tek başına kendine atıf bir çelişkiyi garantilemiyor ve burada “boş”un neyi kapsadığını söyleyince gerilim sönüyor. Cazip kalan şey, bir sayfa hakkındaki cümlenin ne sıklıkla o sayfaya yazılmış çıkması.",
+        "text_site": "Peki bu bir paradoks mu? Yalnızca yumuşak bir tanesi. Tek başına kendine atıf bir çelişkiyi garantilemiyor ve burada “boş”un neyi kapsadığını söyleyince gerilim sönüyor. Cazip kalan şey, bir sayfa hakkındaki cümlenin ne sıklıkla o sayfaya yazılmış çıkması. Yine de bu küçük bulmaca insanı gülümsetiyor.",
         "text_ig": "Tek başına kendine atıf bir paradoks yapmaz. Burada “boş”un neyi kapsadığını söyleyince gerilim sönüyor. Sayfa sessiz küçük bir bulmaca olarak kalıyor."
       }
     ],

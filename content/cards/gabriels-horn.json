@@ -101,37 +101,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: sağa doğru daralan uzun bir boru ve geniş ucunda dairesel bir ok.",
-        "text_site": "x eşittir bir olduğu yerden başlayarak y eşittir bir bölü x eğrisini al ve yatay eksen etrafında döndür. Uzadıkça gitgide incelen bir boru elde edersin. Hiç bitmiyor. Adı Cebrail'in borusu, ya da Torricelli'nin trompeti.",
+        "text_site": "x eşittir bir olduğu yerden başlayarak y eşittir bir bölü x eğrisini al ve yatay eksen etrafında döndür. Uzadıkça gitgide incelen bir boru elde edersin. Hiç bitmiyor. Adı Cebrail'in borusu, ya da Torricelli'nin trompeti. Şekil bir boruya, yani ucu açık bir trompete benziyor.",
         "text_ig": "Bir bölü x eğrisini birden başlayarak eksen etrafında döndür. Sonsuza dek incelen ve hiç bitmeyen bir boru elde edersin."
       },
       {
         "alt": "Çerçeveli bir sahne: dikey çizgilerle gölgelenmiş boru ve sonlu hacim üzerine bir alt yazı.",
-        "text_site": "Kalkülüs içinde ne kadar yer olduğunu hesaplayabiliyor. Yanıt pi birim küp, yaklaşık 3,14. Boru sonsuz uzun, yine de içindeki yer sonlu. İlke olarak onu sonlu miktarda boyayla, fazlasıyla değil, doldurabilirsin.",
+        "text_site": "Kalkülüs içinde ne kadar yer olduğunu hesaplayabiliyor. Yanıt pi birim küp, yaklaşık 3,14. Boru sonsuz uzun, yine de içindeki yer sonlu. İlke olarak onu sonlu miktarda boyayla, fazlasıyla değil, doldurabilirsin. Yani sonsuz uzunlukta bir şeyin içi sonlu miktarda boyayla tamamen dolabiliyor.",
         "text_ig": "Kalkülüse göre borunun içindeki yer pi birim küp, yaklaşık 3,14. Sonlu miktarda boya onu doldurur."
       },
       {
         "alt": "Çerçeveli bir sahne: yüzeyinin etrafında noktalı bir çizgi olan boru ve sonsuz alan üzerine bir alt yazı.",
-        "text_site": "Şimdi borunun yüzey alanını, boyaman gereken kabuğu hesapla. Hesap bir sınır vermiyor: alan sınırsız büyüyor. Borunun neresinde durup sorsan da yüzey alanı sonsuz, ve büyümeye devam ediyor; boya bunu karşılayamaz.",
+        "text_site": "Şimdi borunun yüzey alanını, boyaman gereken kabuğu hesapla. Hesap bir sınır vermiyor: alan sınırsız büyüyor. Borunun neresinde durup sorsan da yüzey alanı sonsuz, ve büyümeye devam ediyor; boya bunu karşılayamaz. Hesap, kalkülüsün kesin bir sonucu; bir tahmin ya da yaklaşım değil.",
         "text_ig": "Şimdi yüzey alanını, boyayacağın kabuğu hesapla. Hesap sınırsız büyüyor. Sonsuz."
       },
       {
         "alt": "Çerçeveli bir sahne: doldur ve boya alt yazılı boru.",
-        "text_site": "Bu boyacının paradoksu. Sonlu miktarda boya içini doldurabiliyor, yine de hiçbir sonlu miktar yüzeyi kaplayamıyormuş gibi görünüyor. Boya borunun tamamını dolduruyorsa, değdiği duvarı neden kaplamıyor? İki sonuç da kalkülüsün kanıtladığı sonuçlar.",
+        "text_site": "Bu boyacının paradoksu. Sonlu miktarda boya içini doldurabiliyor, yine de hiçbir sonlu miktar yüzeyi kaplayamıyormuş gibi görünüyor. Boya borunun tamamını dolduruyorsa, değdiği duvarı neden kaplamıyor? İki sonuç da kalkülüsün kanıtladığı sonuçlar. Mantık kuralları açısından ortada bir çelişki yok, ama sezgimiz buna isyan ediyor.",
         "text_ig": "Sonlu miktarda boya boruyu doldurabiliyor, yine de hiçbir sonlu miktar yüzeyini kaplayamıyor gibi. İkisi birden nasıl doğru?"
       },
       {
         "alt": "Çerçeveli bir sahne: gitgide incelen bir katmanı gösteren daha ince bir iç ana hattı olan boru.",
-        "text_site": "Yanıt kalınlıkla ilgili. Yüzeyi kaplamak, sonsuz alana sabit kalınlıkta boya sürmek demek ve bu sonsuz boya ister. Boruyu doldurmak sabit bir kalınlık gerektirmiyor. Uzaklarda boya katmanı, gerçek bir molekülden bile ince olurdu.",
+        "text_site": "Yanıt kalınlıkla ilgili. Yüzeyi kaplamak, sonsuz alana sabit kalınlıkta boya sürmek demek ve bu sonsuz boya ister. Boruyu doldurmak sabit bir kalınlık gerektirmiyor. Uzaklarda boya katmanı, gerçek bir molekülden bile ince olurdu. Gerçek boya bu inceliğe inemez, matematiksel boya ise inebilir.",
         "text_ig": "Kaplamak, sonsuz alanda sabit kalınlık ister. Doldurmak istemez. Borunun uzağında boya katmanı bir molekülden ince olurdu."
       },
       {
         "alt": "Çerçeveli bir sahne: 1640'lar, Torricelli, kalkülüsten önce ve bölünmezler yöntemi yazan bir zaman çizgisi.",
-        "text_site": "Evangelista Torricelli bu şekli 1640'larda, kalkülüs henüz yokken, bölünmezler yöntemiyle inceledi. Dönemin bazı düşünürleri, sonsuz nesneler hakkında kendinden emin iddialarda bulunmanın budalalık olduğunu söyleyerek itiraz etti. Bugün standart bir kalkülüs alıştırması.",
+        "text_site": "Evangelista Torricelli bu şekli 1640'larda, kalkülüs henüz yokken, bölünmezler yöntemiyle inceledi. Dönemin bazı düşünürleri, sonsuz nesneler hakkında kendinden emin iddialarda bulunmanın budalalık olduğunu söyleyerek itiraz etti. Bugün standart bir kalkülüs alıştırması. Yani bu şekil, kalkülüs daha bulunmadan önce de insanları düşündürüyordu.",
         "text_ig": "Torricelli bu şekli 1640'larda, kalkülüsten önce inceledi. Bazı düşünürler sonsuzluk iddialarına itiraz etti. Bugün bir kalkülüs alıştırması."
       },
       {
         "alt": "Çerçeveli bir sahne: sonlu hacim, sonsuz alan ve ikisi de doğru alt yazıları olan boru.",
-        "text_site": "Yani matematik kesin ve hiçbir şey çelişkili değil. Bir şeklin hacmi sonlu, yüzey alanı sonsuz olabilir. Paradoks, gerçek kalınlığı olan gerçek boyayı hayal etmekten geliyor. Saf matematikte iki olgu yan yana duruyor.",
+        "text_site": "Yani matematik kesin ve hiçbir şey çelişkili değil. Bir şeklin hacmi sonlu, yüzey alanı sonsuz olabilir. Paradoks, gerçek kalınlığı olan gerçek boyayı hayal etmekten geliyor. Saf matematikte iki olgu yan yana duruyor. Boya hikâyesi sezgiyi yanıltıyor, ama matematiği kesinlikle yanıltmıyor.",
         "text_ig": "Matematik kesin. Bir şeklin hacmi sonlu, yüzey alanı sonsuz olabilir. Paradoks gerçek boyayı hayal etmekten geliyor."
       }
     ],

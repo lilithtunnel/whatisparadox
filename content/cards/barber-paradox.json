@@ -97,37 +97,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: biri kendini tıraş eden erkekler, biri etmeyenler için iki daire, aralarında halkalı bir nokta ve üstünde soru işareti.",
-        "text_site": "Bir kasabada tek bir berber var. Kuralı şu: kendini tıraş etmeyen her erkeği tıraş eder, başka kimseyi etmez. Bu yeterince basit gibi duruyor. Şimdi sade bir soru sor. Berberi kim tıraş ediyor? Devam etmeden önce bir an düşün.",
+        "text_site": "Bir kasabada tek bir berber var. Kuralı şu: kendini tıraş etmeyen her erkeği tıraş eder, başka kimseyi etmez. Bu yeterince basit gibi duruyor. Şimdi sade bir soru sor. Berberi kim tıraş ediyor? Devam etmeden önce bir an düşün. Sence cevap ne olabilir?",
         "text_ig": "Bir kasabada tek berber var. Kendini tıraş etmeyen her erkeği tıraş ediyor, başka kimseyi etmiyor. Peki berberi kim tıraş ediyor?"
       },
       {
         "alt": "Çerçeveli bir sahne: kendini tıraş eden erkekler dairesinin içindeki halkalı nokta ve onu öbür daireye gönderen kıvrık bir ok.",
-        "text_site": "Berberin kendini tıraş ettiğini varsay. O zaman kendini tıraş eden bir adam. Ama kuralı yalnızca kendini tıraş etmeyen erkekleri tıraş ettiğini söylüyor. Yani kendini tıraş ediyor olamaz. İlk tahmin doğrudan bir çelişkiye götürdü.",
+        "text_site": "Berberin kendini tıraş ettiğini varsay. O zaman kendini tıraş eden bir adam. Ama kuralı yalnızca kendini tıraş etmeyen erkekleri tıraş ettiğini söylüyor. Yani kendini tıraş ediyor olamaz. İlk tahmin doğrudan bir çelişkiye götürdü. Kuralın içinde kendini tıraş eden adama yer yok.",
         "text_ig": "Kendini tıraş ettiğini varsay. Ama yalnızca kendini tıraş etmeyenleri tıraş ediyor. Yani kendini tıraş ediyor olamaz."
       },
       {
         "alt": "Çerçeveli bir sahne: kendini tıraş etmeyen erkekler dairesinin içindeki halkalı nokta ve onu ilk daireye geri gönderen kıvrık bir ok.",
-        "text_site": "Şimdi kendini tıraş etmediğini varsay. O zaman kendini tıraş etmeyen erkeklerden biri. Ama kuralı bu erkeklerin hepsini tıraş ettiğini söylüyor. Yani sonuçta kendini tıraş etmek zorunda. Tahmin yine kendini yendi.",
+        "text_site": "Şimdi kendini tıraş etmediğini varsay. O zaman kendini tıraş etmeyen erkeklerden biri. Ama kuralı bu erkeklerin hepsini tıraş ettiğini söylüyor. Yani sonuçta kendini tıraş etmek zorunda. Tahmin yine kendini yendi. Bu sefer de kuralın tam tersine varıyoruz, yani iki yol da bir çıkmaza çıkıyor.",
         "text_ig": "Etmediğini varsay. O zaman kendini tıraş etmeyen bir adam ve kural bunların hepsini tıraş ettiğini söylüyor. Bir çelişki daha."
       },
       {
         "alt": "Çerçeveli bir sahne: iki dairenin arasındaki boşlukta noktalı, hayalet gibi, üstü çizilmiş bir halka.",
-        "text_site": "Sade cevap şu: böyle bir berber yok. Bir adamı hem kendini tıraş eden hem etmeyen yapan bir kuralı kimse izleyemez. Bulmaca hiçbir zaman gerçek bir kasaba hakkında değildi. Var olamayacak bir kişiyi anlatıyordu.",
+        "text_site": "Sade cevap şu: böyle bir berber yok. Bir adamı hem kendini tıraş eden hem etmeyen yapan bir kuralı kimse izleyemez. Bulmaca hiçbir zaman gerçek bir kasaba hakkında değildi. Var olamayacak bir kişiyi anlatıyordu. Kural kâğıt üzerinde iyi duruyor ama gerçekte uygulanamıyor.",
         "text_ig": "Sade cevap: böyle bir berber var olamaz. Bir adamı hem kendini tıraş eden hem etmeyen yapan bir kuralı kimse izleyemez."
       },
       {
         "alt": "Çerçeveli bir sahne: soru işaretli noktalı bir dairenin etrafında beş küçük daire taşıyan büyük bir daire ve büyük daireden noktalı olanın içine bir ok.",
-        "text_site": "1901'de Bertrand Russell aynı döngüyle matematikte, berberler yerine kümelerle karşılaştı. Bazı kümeler kendilerini içerir, bazıları içermez. Kendini içermeyen bütün kümeleri tek büyük bir kümede topla. Bu büyük küme kendini içeriyor mu?",
+        "text_site": "1901'de Bertrand Russell aynı döngüyle matematikte, berberler yerine kümelerle karşılaştı. Bazı kümeler kendilerini içerir, bazıları içermez. Kendini içermeyen bütün kümeleri tek büyük bir kümede topla. Bu büyük küme kendini içeriyor mu? Aynı soru aynı çıkmaza çıkıyor, ama bu sefer matematiğin tam kendisinde.",
         "text_ig": "1901'de Bertrand Russell aynı döngüyü kümelerle buldu. Kendini içermeyen bütün kümeleri topla. Bu küme kendini içeriyor mu?"
       },
       {
         "alt": "Çerçeveli bir sahne: üç küçük simge: seviyelerden bir merdiven, bir kural kitabı ve üç noktalı bir halka.",
-        "text_site": "Matematik omuz silkip geçemezdi. Herhangi bir kuralın bir küme tanımlayabileceğini varsaymıştı ve bu varsayım çöktü. Bu yüzden insanlar kuralları değiştirdi. Russell şeyleri seviyelere ayırdı. Zermelo 1908'de yeni kurallar yazdı ve yakın akrabaları bugün kullanılıyor. Başka çözümler de önerildi.",
+        "text_site": "Matematik omuz silkip geçemezdi. Herhangi bir kuralın bir küme tanımlayabileceğini varsaymıştı ve bu varsayım çöktü. Bu yüzden insanlar kuralları değiştirdi. Russell şeyleri seviyelere ayırdı. Zermelo 1908'de yeni kurallar yazdı ve yakın akrabaları bugün kullanılıyor. Başka çözümler de önerildi. Çözüm tek bir hamleden gelmedi.",
         "text_ig": "Matematikçiler küme kurma kurallarını değiştirdi. Russell şeyleri seviyelere ayırdı. Zermelo 1908'de yeni kurallar yazdı. Başka çözümler de var."
       },
       {
         "alt": "Çerçeveli bir sahne: açık alanda tek başına duran noktalı bir halka.",
-        "text_site": "Berberin kısa bir cevabı var: yok. Daha zor ders kurallar hakkında. Düzgün duyulan bir tarif, ona uyan bir şeyin olduğunu kanıtlamaz. Matematik bunu zor yoldan öğrendi ve tek bir çareyle değil, birden fazla onarımla cevap verdi.",
+        "text_site": "Berberin kısa bir cevabı var: yok. Daha zor ders kurallar hakkında. Düzgün duyulan bir tarif, ona uyan bir şeyin olduğunu kanıtlamaz. Matematik bunu zor yoldan öğrendi ve tek bir çareyle değil, birden fazla onarımla cevap verdi. Mesele berber değil, kuralın kendisi.",
         "text_ig": "Berberin kısa bir cevabı var: yok. Daha derin bulmaca, matematiği böyle döngüler olmadan nasıl kuracağımız, birden fazla cevap aldı."
       }
     ],

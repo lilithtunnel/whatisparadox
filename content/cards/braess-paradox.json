@@ -101,17 +101,17 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: soldaki Başlangıç'tan sağdaki Varış'a dört ince yoldan oluşan bir baklava, Başlangıç'ta küçük noktalardan bir kalabalık ve ortadan geçen soru işaretli noktalı bir yol.",
-        "text_site": "Dört bin sürücü Başlangıç'tan Varış'a gitmek istiyor ve her biri en hızlı rotayı seçiyor. Sonra şehir onlara yardım etmek için yeni bir yol yapıyor. Elbette bu yolculuğu yalnızca hızlandırabilir. Yine de basit bir trafik modelinde tam tersini yapabilir.",
+        "text_site": "Dört bin sürücü Başlangıç'tan Varış'a gitmek istiyor ve her biri en hızlı rotayı seçiyor. Sonra şehir onlara yardım etmek için yeni bir yol yapıyor. Elbette bu yolculuğu yalnızca hızlandırabilir. Yine de basit bir trafik modelinde tam tersini yapabilir. Sence ne olur?",
         "text_ig": "4000 sürücü Başlangıç'tan Varış'a gidiyor. Şehir yardım etmek için yeni bir yol yapıyor. Yolculuklar hızlanır, değil mi? Her zaman değil."
       },
       {
         "alt": "Çerçeveli bir sahne: A ve B kasabalarından geçen Başlangıç'tan Varış'a bir baklava yol haritası; trafikle yavaşlayan kalın yollar, hep 45 dakika süren kesikli yollar ve altta küçük bir anahtar.",
-        "text_site": "İşte harita. Sürücüler A kasabasından ya da B kasabasından geçiyor. Her rotanın dolduğunda yavaşlayan bir yolu ve her zaman 45 dakika süren bir yolu var. Yavaş yol yüz araba başına bir dakika alıyor, yani 4000 araba 40 dakika gerektirir.",
+        "text_site": "İşte harita. Sürücüler A kasabasından ya da B kasabasından geçiyor. Her rotanın dolduğunda yavaşlayan bir yolu ve her zaman 45 dakika süren bir yolu var. Yavaş yol yüz araba başına bir dakika alıyor, yani 4000 araba 40 dakika gerektirir. Her sürücü kendi rotasını seçiyor.",
         "text_ig": "İki rota, A kasabasından ya da B kasabasından. Her birinin trafikle yavaşlayan bir yolu ve hep 45 dakika süren bir yolu var."
       },
       {
         "alt": "Çerçeveli bir sahne: her rotada aynı sayıda küçük araba bulunan, yol süreleri 20 ve 45 işaretli baklava yol haritası ve ortada 65 dakika sayısı.",
-        "text_site": "İki rotayla sürücüler eşit bölünüyor: her birinde 2000 araba. Yavaş yol o zaman 20 dakika alıyor, öbürü 45, yani her yolculuk 65 dakika sürüyor. Hiçbir sürücü değiştirerek zaman kazanamıyor, çünkü öbür rota tıpatıp aynı.",
+        "text_site": "İki rotayla sürücüler eşit bölünüyor: her birinde 2000 araba. Yavaş yol o zaman 20 dakika alıyor, öbürü 45, yani her yolculuk 65 dakika sürüyor. Hiçbir sürücü değiştirerek zaman kazanamıyor, çünkü öbür rota tıpatıp aynı. Bu durum sürücüler için dengeli ve kararlı.",
         "text_ig": "Sürücüler eşit bölünüyor: her rotada 2000. Her yolculuk 20 artı 45, yani 65 dakika. Değiştirmek bir şey kazandırmıyor."
       },
       {
@@ -121,7 +121,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: bütün küçük arabaların Başlangıç'tan A'ya, B'ye geçip Varış'a gittiği baklava yol haritası; iki yavaş yol 40'ar işaretli, eski yollar noktalı ve kullanılmıyor, ortada 80 dakika.",
-        "text_site": "Her sürücü aynı şekilde akıl yürütüp kestirmeyi alıyor. Şimdi her yavaş yol 4000 arabanın hepsini taşıyor ve 40 dakika sürüyor, yani her yolculuk 80 dakika, öncekinin 65'inden kötü. Geri dönmek de yardımcı olmaz: eski rotalar 85 dakika sürerdi.",
+        "text_site": "Her sürücü aynı şekilde akıl yürütüp kestirmeyi alıyor. Şimdi her yavaş yol 4000 arabanın hepsini taşıyor ve 40 dakika sürüyor, yani her yolculuk 80 dakika, öncekinin 65'inden kötü. Geri dönmek de yardımcı olmaz: eski rotalar 85 dakika sürerdi. Kimse tek başına durumu iyileştiremiyor.",
         "text_ig": "4000 sürücünün hepsi kestirmeyi alıyor. Her yavaş yol 40 dakika sürüyor, yani her yolculuk 65 değil 80. Geri dönmek 85 sürerdi."
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: tepesinde güneş olan kemerli bir kapı, ortasında kestirmeli küçük bir baklava yol haritası ve altında bir onay işareti.",
-        "text_site": "Peki neden Çözülmüş? Matematik kesin: Dietrich Braess bunu 1968'de tanımladı ve insanların rota seçme biçiminden çıkıyor. Yeni yolların her zaman zarar verdiğini söylemiyor. Gerçek yollar gerçek ağa ve sürücülerin nasıl seçtiğine bağlı, ama modelin sonucu geçerli.",
+        "text_site": "Peki neden Çözülmüş? Matematik kesin: Dietrich Braess bunu 1968'de tanımladı ve insanların rota seçme biçiminden çıkıyor. Yeni yolların her zaman zarar verdiğini söylemiyor. Gerçek yollar gerçek ağa ve sürücülerin nasıl seçtiğine bağlı, ama modelin sonucu geçerli. Yani paradoks bir hata değil, bir sonuç.",
         "text_ig": "Neden Çözülmüş? Matematik kesin. Yeni yolların her zaman zarar verdiğini söylemiyor, yalnızca sürücüler kendileri seçince neler olabileceğini söylüyor."
       }
     ],

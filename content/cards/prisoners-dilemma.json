@@ -97,17 +97,17 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: dolu bir duvarla ayrılmış iki kemerli kapı, her birinin içinde küçük, oturan bir figür.",
-        "text_site": "İki kişi aynı küçük hata için ayrı odalarda sorguya alınıyor. Birbirleriyle konuşamıyorlar. İkisine de aynı teklif yapılıyor: diğerinin aleyhine konuşmak ya da susmak. Sana ne olacağı, ikinizin de seçimine bağlı.",
+        "text_site": "İki kişi aynı küçük hata için ayrı odalarda sorguya alınıyor. Birbirleriyle konuşamıyorlar. İkisine de aynı teklif yapılıyor: diğerinin aleyhine konuşmak ya da susmak. Sana ne olacağı, ikinizin de seçimine bağlı. Odalar ayrı ve konuşmak mümkün değil, o yüzden güvenmek zor.",
         "text_ig": "İki kişi ayrı odalarda sorguda. Konuşamıyorlar. Her biri ya diğerinin aleyhine konuşur ya da susar. Herkesin payı iki seçime bağlı."
       },
       {
         "alt": "Çerçeveli bir sahne: her kenarında “sus” ve “konuş” yazan iki çarpı iki bir ızgara; dört hücrede 1 ve 1, 5 ve 0, 0 ve 5, 3 ve 3.",
-        "text_site": "Teklifin bir sürümü şöyle. İkisi de susarsa her biri 1 yıl alıyor. Biri konuşup öteki susarsa, konuşan serbest kalıyor, susan 5 yıl alıyor. İkisi de konuşursa her biri 3 yıl alıyor.",
+        "text_site": "Teklifin bir sürümü şöyle. İkisi de susarsa her biri 1 yıl alıyor. Biri konuşup öteki susarsa, konuşan serbest kalıyor, susan 5 yıl alıyor. İkisi de konuşursa her biri 3 yıl alıyor. Yani seçenekler sayılarla net biçimde belli, kimse tahmin yürütmek zorunda değil.",
         "text_ig": "İkisi de susarsa herkese 1 yıl. Biri konuşursa o serbest, öteki 5 alır. İkisi de konuşursa herkese 3 yıl."
       },
       {
         "alt": "Çerçeveli bir sahne: iki sütun sayı, 0'ın üstünde 1 ve 3'ün üstünde 5, her ikisinde de iki sayının arasında aşağı bir ok.",
-        "text_site": "Onlardan biri gibi düşün. Öteki susarsa, konuşmak bana bir yıl yerine özgürlük kazandırıyor. Öteki konuşursa, konuşmak beni 5 yıl yerine 3 yıla mal oluyor. Öteki ne yaparsa yapsın, konuşmak benim için daha iyi. Yani konuşmak açık seçim gibi görünüyor.",
+        "text_site": "Onlardan biri gibi düşün. Öteki susarsa, konuşmak bana bir yıl yerine özgürlük kazandırıyor. Öteki konuşursa, konuşmak beni 5 yıl yerine 3 yıla mal oluyor. Öteki ne yaparsa yapsın, konuşmak benim için daha iyi. Yani konuşmak açık seçim gibi görünüyor. Yani mantık tek yönü gösteriyor.",
         "text_ig": "Onlardan biri gibi düşün. Öteki ne yaparsa yapsın konuşmak benim için daha iyi. Konuşmak açık seçim gibi görünüyor."
       },
       {
@@ -127,7 +127,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: noktalı bir duvarla ayrılmış iki boş kemerli kapı.",
-        "text_site": "Burada kimse kandırılmıyor. Birkaç sade kural ve iki seçim, her kişi için en iyi olanla ikisi için en iyi olanın birbirinden ayrılabildiğini göstermeye yetiyor. Mantıklı oyuncuların işbirliği yapıp yapmaması gerektiği ve nedeni hâlâ tartışılıyor.",
+        "text_site": "Burada kimse kandırılmıyor. Birkaç sade kural ve iki seçim, her kişi için en iyi olanla ikisi için en iyi olanın birbirinden ayrılabildiğini göstermeye yetiyor. Mantıklı oyuncuların işbirliği yapıp yapmaması gerektiği ve nedeni hâlâ tartışılıyor. Yani mesele, iki kişinin seçimlerinin birlikte nasıl işlediği.",
         "text_ig": "Burada kimse kandırılmıyor. Her kişi için en iyi olanla ikisi için en iyi olan ayrılabilir. Oyuncuların işbirliği yapıp yapmaması gerektiği hâlâ tartışılıyor."
       }
     ],

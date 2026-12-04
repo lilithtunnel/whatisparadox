@@ -101,37 +101,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: yağmur yağdıran bir bulut ve yağmur yağıyor ama buna inanmıyorum cümlesi.",
-        "text_site": "Bunu yüksek sesle söylemeyi dene: yağmur yağıyor, ama buna inanmıyorum. Bir şey yanlış. Saçma geliyor, ciddi söylemek neredeyse imkânsız. Yine de bariz bir çelişki değil. Bu tuhaflığa Moore paradoksu deniyor.",
+        "text_site": "Bunu yüksek sesle söylemeyi dene: yağmur yağıyor, ama buna inanmıyorum. Bir şey yanlış. Saçma geliyor, ciddi söylemek neredeyse imkânsız. Yine de bariz bir çelişki değil. Bu tuhaflığa Moore paradoksu deniyor. Cümlenin içeriği tutarlı görünüyor ama söylenmesi tuhaf bir biçimde doğru gelmiyor.",
         "text_ig": "Söylemeyi dene: yağmur yağıyor, ama buna inanmıyorum. Saçma geliyor, yine de düz bir çelişki değil."
       },
       {
         "alt": "Çerçeveli bir sahne: G. E. Moore ve Wittgenstein adları ve P ve ben P'ye inanmıyorum örüntüsü.",
-        "text_site": "Filozof G. E. Moore bu tür cümleyi fark etti ve Ludwig Wittgenstein bulmacaya adını vererek bunu Moore'un felsefeye en önemli katkısı olarak nitelendirdi. Cümlelerin basit bir örüntüsü var: P doğrudur ve ben P'ye inanmıyorum.",
+        "text_site": "Filozof G. E. Moore bu tür cümleyi fark etti ve Ludwig Wittgenstein bulmacaya adını vererek bunu Moore'un felsefeye en önemli katkısı olarak nitelendirdi. Cümlelerin basit bir örüntüsü var: P doğrudur ve ben P'ye inanmıyorum. Bulmacanın bütün gücü bu basit örüntüden doğuyor.",
         "text_ig": "G. E. Moore fark etti, Wittgenstein adlandırdı. Örüntü: P doğrudur ve ben P'ye inanmıyorum."
       },
       {
         "alt": "Çerçeveli bir sahne: içeriği, tutarlı, söylemeyle, saçma, karşılaştıran bir sahne.",
-        "text_site": "Tuhaf olan, içeriğin gayet tutarlı olması. Belki gerçekten yağmur yağıyor ve belki gerçekten ona inanmıyorum. Bu iki şey birlikte doğru olabilir. Yine de bunları şimdi, kendi sesimle, birlikte söylemek saçma geliyor. Neden?",
+        "text_site": "Tuhaf olan, içeriğin gayet tutarlı olması. Belki gerçekten yağmur yağıyor ve belki gerçekten ona inanmıyorum. Bu iki şey birlikte doğru olabilir. Yine de bunları şimdi, kendi sesimle, birlikte söylemek saçma geliyor. Neden? Mantıkta çelişki yok, ama söylemek yine de bir şekilde olmuyor.",
         "text_ig": "İçerik tutarlı: yağmur yağıyor olabilir ve ben inanmıyor olabilirim. Yine de ikisini birlikte söylemek saçma geliyor. Neden?"
       },
       {
         "alt": "Çerçeveli bir sahne: geçmiş zamanda ve üçüncü kişide iki kabul edilebilir çeşit ve yalnızca şimdi ve ben yanlış gidiyor notu.",
-        "text_site": "Zamanı ya da konuşanı değiştir, tuhaflık kaybolur. Yağmur yağıyordu, ama buna inanmıyordum gayet normal. Yağmur yağıyor, ama o buna inanmıyor da öyle. Bulmaca şimdiki zamana ve birinci tekil kişiye ihtiyaç duyuyor.",
+        "text_site": "Zamanı ya da konuşanı değiştir, tuhaflık kaybolur. Yağmur yağıyordu, ama buna inanmıyordum gayet normal. Yağmur yağıyor, ama o buna inanmıyor da öyle. Bulmaca şimdiki zamana ve birinci tekil kişiye ihtiyaç duyuyor. Yani tuhaflık içerikten değil, o cümleyi kendi ağzından söylemekten ve şimdi söylemekten geliyor.",
         "text_ig": "Zamanı ya da konuşanı değiştir, sorun yok: inanmıyordum. O inanmıyor. Yalnızca şimdi ve ben yanlış gidiyor."
       },
       {
         "alt": "Çerçeveli bir sahne: bir ihmal ve bir üstlenme sürümünü adlandıran, altlarında birer cümle olan bir sahne.",
-        "text_site": "İkinci bir sürüm var: yağmur yağıyor, ama yağmadığına inanıyorum. Filozoflar iki biçime ihmal ve üstlenme sürümü diyor. İkisinde de cümleyi söylemek kendini baltalıyor gibi, oysa anlattığı olgular doğru olabilir.",
+        "text_site": "İkinci bir sürüm var: yağmur yağıyor, ama yağmadığına inanıyorum. Filozoflar iki biçime ihmal ve üstlenme sürümü diyor. İkisinde de cümleyi söylemek kendini baltalıyor gibi, oysa anlattığı olgular doğru olabilir. Bu ikinci biçim de ilk biçim kadar tuhaf ve aynı bulmacaya işaret ediyor.",
         "text_ig": "İkinci bir biçim: yağmur yağıyor, ama yağmadığına inanıyorum. Filozoflar iki sürüme ihmal ve üstlenme diyor."
       },
       {
         "alt": "Çerçeveli bir sahne: tuhaflığın üç rakip açıklamasını sıralayan bir sahne.",
-        "text_site": "Açıklamalar yarışıyor. Bazılarına göre bir şeyi ileri sürmek ona inandığını düşündürür, bu yüzden cümle kendini yok eder. Bazılarına göre iki parçaya da inanmak kendi zihnin hakkında tutarsız inançlar bırakır. Üçüncü görüş kanıta başvuruyor: ileri sürmek dayanağın olduğunu gösterir.",
+        "text_site": "Açıklamalar yarışıyor. Bazılarına göre bir şeyi ileri sürmek ona inandığını düşündürür, bu yüzden cümle kendini yok eder. Bazılarına göre iki parçaya da inanmak kendi zihnin hakkında tutarsız inançlar bırakır. Üçüncü görüş kanıta başvuruyor: ileri sürmek dayanağın olduğunu gösterir. Hiçbiri henüz üstün gelmedi.",
         "text_ig": "Açıklamalar yarışıyor: ileri sürmek inancı düşündürür, ikisine de inanmak tutarsız, ya da ileri sürmek dayanağın olduğunu gösterir."
       },
       {
         "alt": "Çerçeveli bir sahne: yağmur yağdıran bir bulut ve söylemek ve inanmak, nasıl bağlantılı sözleri.",
-        "text_site": "Hiçbir tek açıklama kazanmadı. Wittgenstein bulmacayı sonraki yazılarında uzun uzun ele aldı ve o hâlâ ileri sürme ve inanç üzerine çalışmaları sürüyor. Bir şeyi söylemekle ona inanmak arasındaki bağ hakkında ne ortaya çıkardığı hâlâ tartışılıyor.",
+        "text_site": "Hiçbir tek açıklama kazanmadı. Wittgenstein bulmacayı sonraki yazılarında uzun uzun ele aldı ve o hâlâ ileri sürme ve inanç üzerine çalışmaları sürüyor. Bir şeyi söylemekle ona inanmak arasındaki bağ hakkında ne ortaya çıkardığı hâlâ tartışılıyor. Bu yüzden konu felsefede hâlâ canlı.",
         "text_ig": "Hiçbir açıklama kazanmadı. Bulmaca, bir şeyi söylemenin ona inanmakla nasıl bağlandığına dair çalışmaları hâlâ sürüklüyor."
       }
     ],

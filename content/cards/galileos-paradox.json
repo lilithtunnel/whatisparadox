@@ -101,37 +101,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: kutu içine alınmış bir, dört, dokuz ve on altı tam kareleriyle iki sıra doğal sayı ve altta bir soru işareti.",
-        "text_site": "Bazı doğal sayılar tam kare: 1, 4, 9, 16. Çoğu değil. O hâlde doğal sayılar karelerden fazla olmalı, değil mi? 1638'de Galileo, listeler hiç bitmediğinde bu basit fikrin ciddi bir sorunla karşılaştığını fark etti.",
+        "text_site": "Bazı doğal sayılar tam kare: 1, 4, 9, 16. Çoğu değil. O hâlde doğal sayılar karelerden fazla olmalı, değil mi? 1638'de Galileo, listeler hiç bitmediğinde bu basit fikrin ciddi bir sorunla karşılaştığını fark etti. Sonsuz listelerde bu sezgi hızla çöküyor gibi.",
         "text_ig": "Bazı doğal sayılar kare: 1, 4, 9, 16. Çoğu değil. Sayılar karelerden fazla olmalı, değil mi?"
       },
       {
         "alt": "Çerçeveli bir sahne: kareleri kutulanmış iki sıra doğal sayı ve altında hepsi karelerden büyük yazısı.",
-        "text_site": "Birinci argüman: doğal sayılar her kareyi ve 2, 3 ve 5 gibi kare olmayan birçok sayıyı da içeriyor. Yani kareler doğal sayıların yalnızca bir parçası. Bir şeyin parçası bütününden küçük olmalı.",
+        "text_site": "Birinci argüman: doğal sayılar her kareyi ve 2, 3 ve 5 gibi kare olmayan birçok sayıyı da içeriyor. Yani kareler doğal sayıların yalnızca bir parçası. Bir şeyin parçası bütününden küçük olmalı. Bu, ilk bakışta çok sağlam ve sağduyuya uygun bir akıl yürütme.",
         "text_ig": "Her kare bir doğal sayı, ama 2, 3 ve 5 kare değil. O hâlde kareler daha az olmalı."
       },
       {
         "alt": "Çerçeveli bir sahne: bir sırada bir ile beş arası doğal sayılar, her biri düşey bir çizgiyle altındaki bir, dört, dokuz, on altı ve yirmi beş karesine bağlı, noktalar uzanıyor.",
-        "text_site": "İkinci argüman: her sayıya karesini ver. 1, 1 ile; 2, 4 ile; 3, 9 ile; 4, 16 ile eşleşiyor ve bu sonsuza dek sürüyor. Her sayı tam bir kare alıyor ve her kare tam bir sayıdan geliyor. Kimse artmıyor.",
+        "text_site": "İkinci argüman: her sayıya karesini ver. 1, 1 ile; 2, 4 ile; 3, 9 ile; 4, 16 ile eşleşiyor ve bu sonsuza dek sürüyor. Her sayı tam bir kare alıyor ve her kare tam bir sayıdan geliyor. Kimse artmıyor. Eşleşme kusursuz.",
         "text_ig": "Her sayıyı karesiyle eşle: 1 ile 1, 2 ile 4, 3 ile 9. Kimse artmıyor, yani tam olarak eşleşiyorlar."
       },
       {
         "alt": "Çerçeveli bir sahne: biri daha az, parçası, öbürü eşit, birebir etiketli iki kutu ve altta büyük bir soru işareti.",
-        "text_site": "Şimdi iki yanıtımız var. Kareler daha az, çünkü sayıların yalnızca bir kısmı. Kareler sayıca eşit, çünkü birebir eşleşiyorlar. İki argüman da adil görünüyor ve ikisi birden doğru olamaz. Paradoks bu.",
+        "text_site": "Şimdi iki yanıtımız var. Kareler daha az, çünkü sayıların yalnızca bir kısmı. Kareler sayıca eşit, çünkü birebir eşleşiyorlar. İki argüman da adil görünüyor ve ikisi birden doğru olamaz. Paradoks bu. Sonsuz topluluklarda sağduyu bize iki farklı ve çelişen cevap veriyor gibi görünüyor.",
         "text_ig": "Daha az, çünkü kareler sayıların yalnızca bir kısmı. Eşit, çünkü birebir eşleşiyorlar. İkisi de adil. Paradoks bu."
       },
       {
         "alt": "Çerçeveli bir sahne: daha az, eşit, daha fazla sözlerinin altında, sonlu etiketli dolu bir oval ve sonsuz etiketli noktalar uzayan kesikli bir oval.",
-        "text_site": "Galileo'nun çıkış yolu, az, eşit ve çok kavramlarının yalnızca sonlu topluluklara ait olduğunu söylemekti. Ona göre sonsuzlar için bu sözcükler anlamını yitiriyor. 1638'deki yanıtı buydu ve bulmacayı kapatmadı, yalnızca sessizleştirdi.",
+        "text_site": "Galileo'nun çıkış yolu, az, eşit ve çok kavramlarının yalnızca sonlu topluluklara ait olduğunu söylemekti. Ona göre sonsuzlar için bu sözcükler anlamını yitiriyor. 1638'deki yanıtı buydu ve bulmacayı kapatmadı, yalnızca sessizleştirdi. Yani Galileo, sonsuz topluluklar için karşılaştırma sözcüklerinin geçerli olmadığını özetle söylüyordu.",
         "text_ig": "Galileo'nun çıkış yolu: az, eşit ve çok yalnızca sonlu topluluklarda işler. Sonsuzlar için anlamını yitirir."
       },
       {
         "alt": "Çerçeveli bir sahne: çok sayıda düşey çizgiyle bağlı iki uzun nokta ovali; üstte aynı büyüklük, altta birebir yazıyor.",
-        "text_site": "1800'lerde Cantor yeni bir yol önerdi. Üyeleri birebir eşleştirilebiliyorsa iki topluluğa aynı büyüklükte de. Bu kurala göre doğal sayılar ve kareler aynı büyüklükte. Bazı sonsuz toplulukların ötekilerden büyük olduğunu da gösterdi.",
+        "text_site": "1800'lerde Cantor yeni bir yol önerdi. Üyeleri birebir eşleştirilebiliyorsa iki topluluğa aynı büyüklükte de. Bu kurala göre doğal sayılar ve kareler aynı büyüklükte. Bazı sonsuz toplulukların ötekilerden büyük olduğunu da gösterdi. Bu kural sonsuz toplulukları artık kesin bir biçimde karşılaştırılabilir kılıyor.",
         "text_ig": "Cantor'un kuralı: aynı büyüklük, birebir eşleşmek demek. Bu kurala göre doğal sayılar ve kareler aynı büyüklükte."
       },
       {
         "alt": "Çerçeveli bir sahne: içinde daha küçük bir kareler ovali bulunan büyük bir doğal sayı ovali ve üstünde bir onay işareti.",
-        "text_site": "Peki bu neden Çözüldü? Matematikte artık sonsuz toplulukları karşılaştırmak için kesin bir kural var ve ona göre kareler doğal sayılarla eşleşiyor. Sonuç şaşırtıcı, ama hiçbir şey kendiyle çelişmiyor: sonsuz bir kümenin parçası bütünü kadar büyük olabilir.",
+        "text_site": "Peki bu neden Çözüldü? Matematikte artık sonsuz toplulukları karşılaştırmak için kesin bir kural var ve ona göre kareler doğal sayılarla eşleşiyor. Sonuç şaşırtıcı, ama hiçbir şey kendiyle çelişmiyor: sonsuz bir kümenin parçası bütünü kadar büyük olabilir. Bu, matematiğin sonsuzlukla başa çıkma biçimi.",
         "text_ig": "Çözüldü: Cantor'un kuralıyla hiçbir şey çelişmiyor. Sonsuz bir kümenin parçası bütünü kadar büyük olabilir."
       }
     ],

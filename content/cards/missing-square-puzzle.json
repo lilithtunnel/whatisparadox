@@ -101,37 +101,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: ölçekli değil alt yazısıyla dört parçaya bölünmüş bir üçgen.",
-        "text_site": "Şu dik üçgene bak: 13 birim uzun, 5 birim yüksek. İki üçgen ve iki acayip şekil olmak üzere dört parçaya kesilmiş. Hiçbir şey eksik değil ve parçalar boşluksuz oturuyor. En azından öyle görünüyor.",
+        "text_site": "Şu dik üçgene bak: 13 birim uzun, 5 birim yüksek. İki üçgen ve iki acayip şekil olmak üzere dört parçaya kesilmiş. Hiçbir şey eksik değil ve parçalar boşluksuz oturuyor. En azından öyle görünüyor. Gözle bakınca hiçbir şey yanlış görünmüyor ve parçalar yerli yerinde.",
         "text_ig": "13 birim uzun ve 5 yüksek bir üçgen, iki üçgen ve iki acayip şekil olarak dört parçaya kesilmiş. Hiçbir şey eksik görünmüyor."
       },
       {
         "alt": "Çerçeveli bir sahne: parçaları değiştirilmiş bir üçgen ve küçük kesikli bir kare.",
-        "text_site": "Şimdi iki parçanın yerini değiştir; aynı dört parça yine aynı üçgeni yapıyor gibi görünüyor. Ama bu sefer tam bir kare büyüklüğünde bir delik beliriyor. Parçalar hiç değişmedi, yine de koca bir kare kaybolmuş ya da ortaya çıkmış.",
+        "text_site": "Şimdi iki parçanın yerini değiştir; aynı dört parça yine aynı üçgeni yapıyor gibi görünüyor. Ama bu sefer tam bir kare büyüklüğünde bir delik beliriyor. Parçalar hiç değişmedi, yine de koca bir kare kaybolmuş ya da ortaya çıkmış. Bu nasıl mümkün olabilir?",
         "text_ig": "İki parçayı değiştir, aynı üçgeni oluşturuyor gibi görünüyor ama şimdi bir karelik delik var. Nereden çıktı?"
       },
       {
         "alt": "Çerçeveli bir sahne: bir açıyla birleşen iki üçgen ve daha dik ve daha yatık kenarlarla ilgili sorular.",
-        "text_site": "Hile uzun kenarda. İlk resimde daha yatık bir parça daha dik olanın yanında duruyor. İkincisinde yer değiştiriyorlar. Her iki kenar da gerçekten düz olsaydı, iki resmin alanı tam olarak aynı olurdu.",
+        "text_site": "Hile uzun kenarda. İlk resimde daha yatık bir parça daha dik olanın yanında duruyor. İkincisinde yer değiştiriyorlar. Her iki kenar da gerçekten düz olsaydı, iki resmin alanı tam olarak aynı olurdu. Yani iki parçanın birleştiği yerde gerçekten küçük bir bükülme gizleniyor.",
         "text_ig": "Hile uzun kenarda. Daha yatık bir parça daha dik olanın yanında duruyor. İkinci resimde yer değiştiriyorlar."
       },
       {
         "alt": "Çerçeveli bir sahne: altlarında genişlik, yükseklik ve eğimleri yazılı iki üçgen.",
-        "text_site": "İki küçük üçgen birbirine uymuyor. Biri 8 geniş ve 3 yüksek, eğimi 0,375. Öbürü 5 geniş ve 2 yüksek, eğimi 0,4. Farklı eğimler, uzun kenarın hiç de tek bir düz çizgi olmadığı anlamına geliyor.",
+        "text_site": "İki küçük üçgen birbirine uymuyor. Biri 8 geniş ve 3 yüksek, eğimi 0,375. Öbürü 5 geniş ve 2 yüksek, eğimi 0,4. Farklı eğimler, uzun kenarın hiç de tek bir düz çizgi olmadığı anlamına geliyor. Bu fark gözle fark edilemeyecek kadar küçük.",
         "text_ig": "Bir küçük üçgen 8 geniş ve 3 yüksek, eğim 0,375. Öbürü 5 geniş ve 2 yüksek, eğim 0,4. Kenar düz değil."
       },
       {
         "alt": "Çerçeveli bir sahne: noktalı düz bir çizgiyle karşılaştırılan bükülmüş bir çizgi.",
-        "text_site": "Yani iki büyük şekil de gerçekten üçgen değil. En uzun kenarları çok hafif bükülmüş, gözle fark edilemeyecek kadar az. Bir düzenleme içe bükülüp bir parça alan kaybediyor. Öbürü dışa bükülüp bir karelik alan kazanıyor.",
+        "text_site": "Yani iki büyük şekil de gerçekten üçgen değil. En uzun kenarları çok hafif bükülmüş, gözle fark edilemeyecek kadar az. Bir düzenleme içe bükülüp bir parça alan kaybediyor. Öbürü dışa bükülüp bir karelik alan kazanıyor. Bu kayıp ya da kazanç bükülmenin içinde saklı.",
         "text_ig": "İki büyük şekil de gerçek bir üçgen değil. Uzun kenarı hafifçe bükülüyor, birinci düzenlemede bir yana, ikincide öbür yana."
       },
       {
         "alt": "Çerçeveli bir sahne: 2, 3, 5, 8 ve 13 numaralı beş kutu.",
-        "text_site": "2, 3, 5, 8 ve 13 ardışık Fibonacci sayıları ve bu bir rastlantı değil. Eğimleri o kadar yakın ki bükülme neredeyse görünmez. Sihirbaz Paul Curry bu sürümü 1953'te tasarladı ve buna benzer parçalamalar çok daha önceden biliniyordu.",
+        "text_site": "2, 3, 5, 8 ve 13 ardışık Fibonacci sayıları ve bu bir rastlantı değil. Eğimleri o kadar yakın ki bükülme neredeyse görünmez. Sihirbaz Paul Curry bu sürümü 1953'te tasarladı ve buna benzer parçalamalar çok daha önceden biliniyordu. Bu yüzden bükülme fark edilmiyor.",
         "text_ig": "2, 3, 5, 8 ve 13 Fibonacci sayıları, bu yüzden eğimler neredeyse eşit. Paul Curry bu sürümü 1953'te tasarladı."
       },
       {
         "alt": "Çerçeveli bir sahne: karenin bükülmenin içinde olduğunu söyleyen bir alt yazılı ilk düzenleme.",
-        "text_site": "Bu tamamen çözülmüş. Kare hiç gitmedi; bükülmüş kenar boyunca ince bir şeridin içinde saklandı, gözün fark edemeyeceği kadar ince yayılmış. Yararlı bir ders veriyor: şekle değil, ölçümlere güven.",
+        "text_site": "Bu tamamen çözülmüş. Kare hiç gitmedi; bükülmüş kenar boyunca ince bir şeridin içinde saklandı, gözün fark edemeyeceği kadar ince yayılmış. Yararlı bir ders veriyor: şekle değil, ölçümlere güven. Yani kayıp kare hiç kaybolmadı; yalnızca iki şeklin kenarı arasında ince bir bükülmede saklandı.",
         "text_ig": "Kare hiç gitmedi. Bükülmüş kenar boyunca ince bir şeritte saklandı. Şekle değil, ölçümlere güven."
       }
     ],

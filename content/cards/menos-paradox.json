@@ -105,32 +105,32 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: Platon, Menon sözleri ve bilmediğin şeyi nasıl arayacağın sorusu.",
-        "text_site": "Platon'un MÖ 385 dolaylarında yazılan Menon diyaloğunda bir karakter Sokrates'e zor bir soru soruyor. Ne olduğunu hiç bilmediğin bir şeyi nasıl arayacaksın? Menon, yanıt aramak fikrinin kendisinin sallantılı olduğunu ileri sürüyor.",
+        "text_site": "Platon'un MÖ 385 dolaylarında yazılan Menon diyaloğunda bir karakter Sokrates'e zor bir soru soruyor. Ne olduğunu hiç bilmediğin bir şeyi nasıl arayacaksın? Menon, yanıt aramak fikrinin kendisinin sallantılı olduğunu ileri sürüyor. Bu soru, öğrenmenin nasıl mümkün olduğunu sorguluyor ve diyalogun merkezinde duruyor.",
         "text_ig": "Platon'un Menon'unda zor bir soru: ne olduğunu hiç bilmediğin bir şeyi nasıl arayacaksın?"
       },
       {
         "alt": "Çerçeveli bir sahne: bildiğin ve bilmediğin şeyleri ayıran, ikisi de soruşturma yok sonucuna götüren bir sahne.",
-        "text_site": "Sokrates meydan okumayı bir ikilem olarak yeniden kuruyor. Bildiğin şeyi arayamazsın, çünkü onu zaten biliyorsun. Bilmediğin şeyi de arayamazsın, çünkü neyi arayacağını bilemezsin. Her iki durumda da aranacak bir şey kalmıyor gibi.",
+        "text_site": "Sokrates meydan okumayı bir ikilem olarak yeniden kuruyor. Bildiğin şeyi arayamazsın, çünkü onu zaten biliyorsun. Bilmediğin şeyi de arayamazsın, çünkü neyi arayacağını bilemezsin. Her iki durumda da aranacak bir şey kalmıyor gibi. Bu ikilem ilk bakışta sağlam bir mantık yapısı gibi görünüyor.",
         "text_ig": "Sokrates yeniden kuruyor: bildiğini arayamazsın ve bilmediğini de arayamazsın."
       },
       {
         "alt": "Çerçeveli bir sahne: büyük bir soru işareti ve bulduğun şeyi tanımaya dair bir alt yazı.",
-        "text_site": "Üçüncü bir kaygı geliyor. Yanıtı şans eseri bulduğunu varsay. Onu nasıl tanırsın? Yanıtı önceden bilmiyorsan, aradığın şeyin bu olduğunu sana hiçbir şey söylemez. Bulmak da aramak kadar imkânsız görünüyor.",
+        "text_site": "Üçüncü bir kaygı geliyor. Yanıtı şans eseri bulduğunu varsay. Onu nasıl tanırsın? Yanıtı önceden bilmiyorsan, aradığın şeyin bu olduğunu sana hiçbir şey söylemez. Bulmak da aramak kadar imkânsız görünüyor. Bu yüzden Menon'un meydan okuması yalnızca aramayı değil, bulduğunu tanımayı da kapsıyor.",
         "text_ig": "Üçüncü kaygı: yanıta rastlasan bile aradığın şeyin bu olduğunu nasıl bilirsin?"
       },
       {
         "alt": "Çerçeveli bir sahne: soruşturma gereksiz, ya da soruşturma imkânsız ve yine de insanlar öğreniyor sözleri.",
-        "text_site": "Birleştirince argüman, soruşturmanın ya gereksiz ya imkânsız olduğunu söylüyor. Yanıtı biliyorsan bakmana gerek yok. Bilmiyorsan bakamazsın. Yine de insanlar her gün açıkça öğreniyor, soru soruyor ve keşifler yapıyor, demek ki bir şey yanlış.",
+        "text_site": "Birleştirince argüman, soruşturmanın ya gereksiz ya imkânsız olduğunu söylüyor. Yanıtı biliyorsan bakmana gerek yok. Bilmiyorsan bakamazsın. Yine de insanlar her gün açıkça öğreniyor, soru soruyor ve keşifler yapıyor, demek ki bir şey yanlış. Bu, argümanın iki ucundan birden sıkıştırdığı bir çıkmaz gibi.",
         "text_ig": "Yani soruşturma ya gereksiz ya imkânsız. Yine de insanlar her gün açıkça öğreniyor ve keşifler yapıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: anımsama sözcüğü, köşegenli bir kare ve köle çocuk ve kare üzerine bir not.",
-        "text_site": "Platon bunu ciddiye aldı. Diyalogta Sokrates anımsama öğretisiyle yanıt veriyor: ruh doğumdan önce bazı şeyleri biliyordu ve öğrenmek onları hatırlamak. Bunu Menon'un kölelerinden birine geometri hakkında sorular sorup yanıta yönlendirerek gösteriyor.",
+        "text_site": "Platon bunu ciddiye aldı. Diyalogta Sokrates anımsama öğretisiyle yanıt veriyor: ruh doğumdan önce bazı şeyleri biliyordu ve öğrenmek onları hatırlamak. Bunu Menon'un kölelerinden birine geometri hakkında sorular sorup yanıta yönlendirerek gösteriyor. Anımsama, öğrenmeyi hatırlamaya çeviriyor, böylece ikilem ortadan kalkıyor gibi görünüyor.",
         "text_ig": "Platon bunu ciddiye aldı. Yanıtı anımsama: ruh doğumdan önce bazı şeyleri biliyordu ve öğrenmek onları hatırlamak."
       },
       {
         "alt": "Çerçeveli bir sahne: soruyu bilmekle yanıtı bilmeyi karşılaştıran ve bilmek sözcüğünün anlam kaydırdığını belirten bir not.",
-        "text_site": "Birçok filozof argümanın bir belirsizlikten yararlandığını düşünüyor. Neyi aradığını bilmek, soruyu bilmek ya da yanıtı bilmek demek olabilir. Birini ötekini bilmeden bilebilirsin, bu yüzden ikilemin iki yarısı aynı anlamda birlikte geçerli olamaz.",
+        "text_site": "Birçok filozof argümanın bir belirsizlikten yararlandığını düşünüyor. Neyi aradığını bilmek, soruyu bilmek ya da yanıtı bilmek demek olabilir. Birini ötekini bilmeden bilebilirsin, bu yüzden ikilemin iki yarısı aynı anlamda birlikte geçerli olamaz. Bu ayrım ikilemin gücünü önemli ölçüde azaltıyor gibi görünüyor.",
         "text_ig": "Birçokları bir belirsizlik görüyor. Aradığını bilmek soruyu bilmek demek olabilir, yanıtı değil. İkilem çökebilir."
       },
       {

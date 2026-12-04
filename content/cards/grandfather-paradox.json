@@ -106,32 +106,32 @@
       },
       {
         "alt": "Çerçeveli bir aile ağacı: yalnızca noktalı bir çizgiyle bağlı, içi boş iki büyükanne ve büyükbaba dairesi; ikisi de bir ebeveyn dairesine, oradan senin için dolu bir daireye bağlanıyor.",
-        "text_site": "Orada henüz tanışmamış iki genç görüyorsun. Onlar senin büyükanne ve büyükbaban. Bir gün tanışacaklar, âşık olacaklar ve senin ebeveynin olan bir çocukları olacak. Ailendeki her şey o buluşmanın gerçekleşmesine bağlı. Bunu aklında tut.",
+        "text_site": "Orada henüz tanışmamış iki genç görüyorsun. Onlar senin büyükanne ve büyükbaban. Bir gün tanışacaklar, âşık olacaklar ve senin ebeveynin olan bir çocukları olacak. Ailendeki her şey o buluşmanın gerçekleşmesine bağlı. Bunu aklında tut. Her şey bu iki kişinin birbirine rastlamasına dayanıyor.",
         "text_ig": "Henüz tanışmamış iki genç. Onlar senin büyükanne ve büyükbaban. Ailen onların tanışmasına bağlı."
       },
       {
         "alt": "Çerçeveli bir aile ağacı: iki büyükanne ve büyükbaba dairesinin arasında dolu bir duvar; ebeveyn ve sen daireleri yalnızca soluklaşan noktalı çizgilerle çizilmiş.",
-        "text_site": "Şimdi, kazara bile olsa, onların hiç tanışmasını engelleyen bir şey yaptığını varsay. Belki yanlış yol tarif ediyorsun ya da birinin trene yetişmesini önlüyorsun. Çift olmuyorlar. Yani ebeveynin hiç doğmuyor ve sen de doğmuyorsun.",
+        "text_site": "Şimdi, kazara bile olsa, onların hiç tanışmasını engelleyen bir şey yaptığını varsay. Belki yanlış yol tarif ediyorsun ya da birinin trene yetişmesini önlüyorsun. Çift olmuyorlar. Yani ebeveynin hiç doğmuyor ve sen de doğmuyorsun. Küçük bir kazanın bile büyük sonuçları olabilir.",
         "text_ig": "Kazara bile olsa onların hiç tanışmasını engellediğini varsay. Çift olmuyorlar. Ebeveynin hiç doğmuyor. Sen de doğmuyorsun."
       },
       {
         "alt": "Çerçeveli bir sahne: bir daire içinde oklarla bağlı dört durak: üstte sen için dolu bir nokta, solda küçük bir saat, sağda bir duvarla bölünmüş iki daire ve altta noktalı bir daire; döngü hiç oturmuyor.",
-        "text_site": "Ama hiç doğmasaydın, geriye gidip hiçbir şeyi engelleyemezdin. O zaman büyükanne ve büyükbaban yine de tanışırdı, sen doğardın ve sonra geriye gidebilirdin. Hikâye kendi kendini geri alıyor ve hiç oturmuyor. Paradoks bu.",
+        "text_site": "Ama hiç doğmasaydın, geriye gidip hiçbir şeyi engelleyemezdin. O zaman büyükanne ve büyükbaban yine de tanışırdı, sen doğardın ve sonra geriye gidebilirdin. Hikâye kendi kendini geri alıyor ve hiç oturmuyor. Paradoks bu. Böylece zaman yolculuğu kendi kendisini ortadan kaldırıyor gibi görünüyor.",
         "text_ig": "Ama hiç doğmasaydın geriye gidemezdin. O zaman yine de tanışırlardı. Hikâye kendi kendini geri alıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: iki dairenin bağlı olduğu, yani tanıştığı düz bir zaman çizgisi ve çizgiden yükselip çizgiye dönen, üzerinde dolu bir noktanın gezdiği bir ilmek.",
-        "text_site": "Bir cevap geçmişin değiştirilemeyeceğini söylüyor. Ne denersen dene planın başarısız oluyor ya da tam da onların tanışmasının nedeni çıkıyor. Sen her zaman zaten olmuş olanın bir parçasıydın. Bu fikrin bir sürümüne öz tutarlılık deniyor.",
+        "text_site": "Bir cevap geçmişin değiştirilemeyeceğini söylüyor. Ne denersen dene planın başarısız oluyor ya da tam da onların tanışmasının nedeni çıkıyor. Sen her zaman zaten olmuş olanın bir parçasıydın. Bu fikrin bir sürümüne öz tutarlılık deniyor. Böylece paradoks ortadan kalkıyor ama yeni sorular doğuyor.",
         "text_ig": "Bir cevap: geçmiş değiştirilemez. Planın başarısız olur, hatta onları bir araya getirir. Sen her zaman zaten olmuş olanın parçasıydın."
       },
       {
         "alt": "Çerçeveli bir sahne: senin tarihin için dikey bir çizgi ve ondan daha erken bir noktada ayrılan ikinci bir çizgi; dolu bir noktadan o ayrılma noktasına geri kıvrılan noktalı bir ok.",
-        "text_site": "Başka bir cevap, tarihin farklı bir dalına (başka bir zaman çizgisi) adım attığını söylüyor. Orada büyükanne ve büyükbaban hiç tanışmıyor, ama geldiğin tarih olduğu gibi kalıyor. Bazıları bunun aslında kendi geçmişine dönmek olmadığını savunuyor.",
+        "text_site": "Başka bir cevap, tarihin farklı bir dalına (başka bir zaman çizgisi) adım attığını söylüyor. Orada büyükanne ve büyükbaban hiç tanışmıyor, ama geldiğin tarih olduğu gibi kalıyor. Bazıları bunun aslında kendi geçmişine dönmek olmadığını savunuyor. Bu cevap da yine kendi zorluklarını getiriyor.",
         "text_ig": "Başka bir cevap: tarihin farklı bir dalına giriyorsun. Seninki olduğu gibi kalıyor. Bazıları bunun gerçekten geriye gitmek olmadığını söylüyor."
       },
       {
         "alt": "Çerçeveli bir sahne: kapalı bir döngüye, çatallanan bir çizgiye ve üstü çizili bir daireye giden üç noktalı yolu olan tek bir nokta, üstünde bir soru işareti.",
-        "text_site": "Üçüncü bir görüş geçmişe yolculuğun basitçe imkânsız olduğunu söylüyor. Hiçbir görüş herkesçe kabul edilmiyor, kısmen böyle bir yolculuğun fiziksel olarak mümkün olup olmadığını hiç bilmediğimiz için. Her cevabın bir bedeli var, bu yüzden bulmaca tartışmalı kalıyor.",
+        "text_site": "Üçüncü bir görüş geçmişe yolculuğun basitçe imkânsız olduğunu söylüyor. Hiçbir görüş herkesçe kabul edilmiyor, kısmen böyle bir yolculuğun fiziksel olarak mümkün olup olmadığını hiç bilmediğimiz için. Her cevabın bir bedeli var, bu yüzden bulmaca tartışmalı kalıyor. Hâlâ kesin bir yanıt yok.",
         "text_ig": "Üçüncü görüş: geriye gitmek imkânsız. Mümkün olup olmadığını bilmiyoruz. Her cevabın bir bedeli var, bu yüzden tartışmalı kalıyor."
       }
     ],

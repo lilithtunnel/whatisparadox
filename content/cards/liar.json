@@ -101,27 +101,27 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: kısa bir cümle bandı bir halkanın içinde; halkanın ok uçlu ucu kendi başlangıç noktasına geri dönüyor.",
-        "text_site": "Şu cümleyi oku: “Bu cümle yanlıştır.” Şimdi basit bir soru sor. Doğru mu, yanlış mı? Biraz dur ve karar vermeye çalış. Zararsız bir bulmaca gibi görünüyor, birkaç sade sözcük, ama iki cevaptan hiçbirinin yanında durmak istemiyor.",
+        "text_site": "Şu cümleyi oku: “Bu cümle yanlıştır.” Şimdi basit bir soru sor. Doğru mu, yanlış mı? Biraz dur ve karar vermeye çalış. Zararsız bir bulmaca gibi görünüyor, birkaç sade sözcük, ama iki cevaptan hiçbirinin yanında durmak istemiyor. Cevabın ne olacağını merak et.",
         "text_ig": "“Bu cümle yanlıştır.” Doğru mu, yanlış mı? Biraz dur ve karar ver. Zararsız görünüyor. Değil."
       },
       {
         "alt": "Çerçeveli bir sahne: “doğru” ve “yanlış” yazan iki daire; doğrudan yanlışa doğru kıvrılan bir ok.",
-        "text_site": "Cümlenin doğru olduğunu varsay. O zaman söylediği şey geçerli olmalı, o da yanlış olduğunu söylüyor. Yani doğruysa yanlıştır. Bu şimdiden tuhaf, ama cümle daha yeni dönmeye başladı. Şimdi öbür cevabı deneyelim.",
+        "text_site": "Cümlenin doğru olduğunu varsay. O zaman söylediği şey geçerli olmalı, o da yanlış olduğunu söylüyor. Yani doğruysa yanlıştır. Bu şimdiden tuhaf, ama cümle daha yeni dönmeye başladı. Şimdi öbür cevabı deneyelim. Mantık burada bir kapı kapatıyor ve henüz bir çıkış göstermiyor.",
         "text_ig": "Doğruysa söylediği şey geçerli, o da yanlış olduğunu söylüyor. Yani doğru demek yanlış demek."
       },
       {
         "alt": "Çerçeveli bir sahne: “doğru” ve “yanlış” yazan iki daire, kapalı bir döngü oluşturan iki kıvrık okla birbirine bağlı.",
-        "text_site": "Şimdi cümlenin yanlış olduğunu varsay. O zaman söylediği şey geçerli değildir, yani aslında yanlış değildir. Yanlışsa doğru olmak zorunda. Doğru yanlışa, yanlış doğruya çıkıyor. Dönüp duruyoruz, durulacak bir yer yok.",
+        "text_site": "Şimdi cümlenin yanlış olduğunu varsay. O zaman söylediği şey geçerli değildir, yani aslında yanlış değildir. Yanlışsa doğru olmak zorunda. Doğru yanlışa, yanlış doğruya çıkıyor. Dönüp duruyoruz, durulacak bir yer yok. İki cevap da bizi aynı yere, yani tam başladığımız noktaya geri döndürüyor.",
         "text_ig": "Yanlışsa söylediği şey geçerli değil, yani doğru. Yanlış demek doğru demek. Çıkışı olmayan bir döngü."
       },
       {
         "alt": "Çerçeveli bir sahne: birbirinden uzak “doğru” ve “yanlış” daireleri, ikisinin arasında “hiçbiri” yazan noktalı boş bir daire ve içine ok yönelten küçük bir cümle bandı.",
-        "text_site": "Belki ne doğru ne yanlıştır? Bu bir çıkış yolu gibi geliyor. Cümle ikisinin arasındaki boşluğa düşebilir ve döngünün dönecek bir şeyi kalmaz. Bir an bu iyi bir cevap gibi görünüyor. Sonra cümle biraz değişiyor.",
+        "text_site": "Belki ne doğru ne yanlıştır? Bu bir çıkış yolu gibi geliyor. Cümle ikisinin arasındaki boşluğa düşebilir ve döngünün dönecek bir şeyi kalmaz. Bir an bu iyi bir cevap gibi görünüyor. Sonra cümle biraz değişiyor. Bu çıkış yolu çok umut verici görünüyor.",
         "text_ig": "Belki ne doğru ne yanlıştır? İkisinin arasında bir boşluk. Bir an için döngünün dönecek yeri yok."
       },
       {
         "alt": "Çerçeveli bir sahne: “doğru değil” yazan noktalı bir daire; oku boşluğu kapatmış ve kendi başlangıç noktasına dokunan bir halka onu sarıyor.",
-        "text_site": "Cümleyi şuna çevir: “Bu cümle doğru değildir.” Boşluktaysa doğru değildir. Ama cümle tam olarak bunu söylüyor, yani söylediği geçerli ve cümle yine de doğru. Çıkış yolu arkandan kapanıyor gibi.",
+        "text_site": "Cümleyi şuna çevir: “Bu cümle doğru değildir.” Boşluktaysa doğru değildir. Ama cümle tam olarak bunu söylüyor, yani söylediği geçerli ve cümle yine de doğru. Çıkış yolu arkandan kapanıyor gibi. Yani ne doğru ne yanlış demek de bulmacayı çözmeye yetmiyor, çünkü cümle yeniden dönüyor.",
         "text_ig": "Şunu dene: “Bu cümle doğru değildir.” Boşlukta doğru değildir. Cümle de tam bunu söylüyor. Yani doğru. Çıkış kapanıyor gibi."
       },
       {

@@ -101,17 +101,17 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: biri A, biri B işaretli iki kemerli kapı, üstlerinde bir soru işareti ve ikisinin arasında yerde küçük bir taş.",
-        "text_site": "Böbrek taşları için A ve B adlı iki tedavi gerçek bir çalışmada karşılaştırıldı. Doktorlar her tedavinin kaç hastaya yardım ettiğini saydı. Bu, hangisinin daha iyi işlediğini söylemeli. Ama yakından bakınca sayılar birbiriyle çelişen iki cevap veriyor gibi.",
+        "text_site": "Böbrek taşları için A ve B adlı iki tedavi gerçek bir çalışmada karşılaştırıldı. Doktorlar her tedavinin kaç hastaya yardım ettiğini saydı. Bu, hangisinin daha iyi işlediğini söylemeli. Ama yakından bakınca sayılar birbiriyle çelişen iki cevap veriyor gibi. Bu, gerçek verilerle ortaya çıkan bir durum.",
         "text_ig": "Böbrek taşları için A ve B adlı iki tedavi gerçek bir çalışmada karşılaştırıldı. Hangisi daha iyi? Sayılar birbiriyle çelişmek üzere."
       },
       {
         "alt": "Çerçeveli bir sahne: iki yatay çubuğun üstünde küçük bir taş; A çubuğu neredeyse sonuna kadar dolu, B çubuğu biraz daha az.",
-        "text_site": "Önce küçük taşı olan hastalara bak. A tedavisi bunların yüzde 93'üne, B tedavisi yüzde 87'sine yardım etti. Yani küçük taşlarda A daha iyi sonuç verdi. Henüz tuhaf bir şey yok. A önde ve bu hasta grubunu çözmüş gibi görünüyor.",
+        "text_site": "Önce küçük taşı olan hastalara bak. A tedavisi bunların yüzde 93'üne, B tedavisi yüzde 87'sine yardım etti. Yani küçük taşlarda A daha iyi sonuç verdi. Henüz tuhaf bir şey yok. A önde ve bu hasta grubunu çözmüş gibi görünüyor. Yani küçük taşlar için A tedavisi daha başarılı.",
         "text_ig": "Önce küçük taşlar. A tedavisi hastaların yüzde 93'üne, B yüzde 87'sine yardım etti. A önde."
       },
       {
         "alt": "Çerçeveli bir sahne: iki yatay çubuğun üstünde büyük bir taş; A çubuğu yaklaşık dörtte üç dolu, B çubuğu biraz daha az.",
-        "text_site": "Şimdi büyük taşı olan hastalara bak. A tedavisi bunların yüzde 73'üne, B tedavisi yüzde 69'una yardım etti. A yine daha iyi sonuç verdi. Yani A küçük taşlarda kazanıyor, büyük taşlarda da kazanıyor. Herkesi birlikte saydığımızda da A'nın kazanması gerekir.",
+        "text_site": "Şimdi büyük taşı olan hastalara bak. A tedavisi bunların yüzde 73'üne, B tedavisi yüzde 69'una yardım etti. A yine daha iyi sonuç verdi. Yani A küçük taşlarda kazanıyor, büyük taşlarda da kazanıyor. Herkesi birlikte saydığımızda da A'nın kazanması gerekir. Beklenti bu yönde.",
         "text_ig": "Şimdi büyük taşlar. A tedavisi yüzde 73'e, B yüzde 69'a yardım etti. A yine kazanıyor. Genelde de kazanmalı."
       },
       {

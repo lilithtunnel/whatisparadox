@@ -97,7 +97,7 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: havada dönen, çevresinde noktalı oklar olan büyük bir madeni para ve altında bir çizgiyle bağlı bir yazı parası ile bir tura parası.",
-        "text_site": "Bir kumarhane sana bir oyun öneriyor. Adil bir parayı, para tura gelene kadar tekrar tekrar atıyor. Sonra oyun duruyor ve sana ödeme yapılıyor. Oynamadan önce katılmak için bir fiyat söylemen gerekiyor. Adil bir fiyat ne olurdu?",
+        "text_site": "Bir kumarhane sana bir oyun öneriyor. Adil bir parayı, para tura gelene kadar tekrar tekrar atıyor. Sonra oyun duruyor ve sana ödeme yapılıyor. Oynamadan önce katılmak için bir fiyat söylemen gerekiyor. Adil bir fiyat ne olurdu? Yani kural basit, fiyat ise zor.",
         "text_ig": "Bir kumarhane, tura gelene kadar adil bir para atıyor. Sonra oyun duruyor ve sana ödeme yapılıyor. Oynamanın adil fiyatı ne?"
       },
       {
@@ -107,12 +107,12 @@
       },
       {
         "alt": "Çerçeveli bir sahne: her biri 1 dolar işaretli özdeş kutulardan oluşan bir sıranın üstünde bir sonsuz işareti, çizgilerle bağlı; noktalar sıranın sürdüğünü gösteriyor.",
-        "text_site": "Şimdi ortalama ödülü hesapla. Olası her sonlanma bir öncekinden yarı kadar olası ama iki kat ödüyor. Yani her sonlanma ortalamaya aynı miktarı, 1 doları ekliyor. Sonsuz sonlanma olduğundan ortalama ödülün hiçbir sınırı yok.",
+        "text_site": "Şimdi ortalama ödülü hesapla. Olası her sonlanma bir öncekinden yarı kadar olası ama iki kat ödüyor. Yani her sonlanma ortalamaya aynı miktarı, 1 doları ekliyor. Sonsuz sonlanma olduğundan ortalama ödülün hiçbir sınırı yok. Yani her yeni turda toplam beklenti biraz daha büyüyor ve bu hiç durmuyor, toplam sonsuza kadar uzanıyor.",
         "text_ig": "Her sonlanma yarı kadar olası ama iki kat ödüyor. Yani her biri ortalama ödüle 1 dolar ekliyor. Sonsuz sonlanmayla ortalama sonsuz."
       },
       {
         "alt": "Çerçeveli bir sahne: içinde sonsuz işareti olan bir daire, bir eşit değildir işareti ve üç madeni paralık küçük bir yığın; ortalama ödül ve insanların ödediği yazıyor.",
-        "text_site": "Ortalama ödül sonsuzsa adil fiyat da sonsuz olmalı. Yine de çoğu insan oynamak için yalnızca küçük bir miktar öderdi. Hesaplar sahip olduğun her şeyi ver diyor, iç sesimiz hayır diyor. Bu çatışma paradoks.",
+        "text_site": "Ortalama ödül sonsuzsa adil fiyat da sonsuz olmalı. Yine de çoğu insan oynamak için yalnızca küçük bir miktar öderdi. Hesaplar sahip olduğun her şeyi ver diyor, iç sesimiz hayır diyor. Bu çatışma paradoks. Yani hesap bir şey söylüyor, sezgi tam tersini söylüyor ve bu da bizi ikilemde bırakıyor.",
         "text_ig": "Sonsuz ortalama, sonsuz fiyat demek gibi. Yine de çoğu insan yalnızca küçük bir miktar öderdi. Hesaplar ve iç sesimiz uyuşmuyor."
       },
       {
@@ -127,7 +127,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: hafifçe eğilmiş bir terazi; bir kefede sonsuz işareti, ötekinde küçük bir madeni para; üstünde bir soru işareti.",
-        "text_site": "Hesaplar şüpheli değil: ortalama ödül gerçekten sonsuz. Bunun bize ne söylediği tartışmalı. Her cevabın eleştirmenleri var ve oyunun daha zekice bir sürümü bazılarını yenebiliyor. Birçok çözüm var, ama hiçbiri üzerinde anlaşılmış değil.",
+        "text_site": "Hesaplar şüpheli değil: ortalama ödül gerçekten sonsuz. Bunun bize ne söylediği tartışmalı. Her cevabın eleştirmenleri var ve oyunun daha zekice bir sürümü bazılarını yenebiliyor. Birçok çözüm var, ama hiçbiri üzerinde anlaşılmış değil. Yani paradoks, matematikte değil, matematiği günlük karara çevirmekte yatıyor ve bu hâlâ tartışılıyor.",
         "text_ig": "Hesaplar belli. Anlamı değil. Her cevabın eleştirmenleri var ve hiçbir cevap üzerinde anlaşılmış değil."
       }
     ],

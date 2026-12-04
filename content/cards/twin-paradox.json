@@ -105,37 +105,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: üstünde bir figür duran küçük bir gezegen, sağ üstte bir yıldız, bir roket ve yıldıza gidip dönen noktalı bir yol, altta büyük bir soru işareti.",
-        "text_site": "İki özdeş ikiz vedalaşıyor. Biri Dünya'da kalıyor. Öbürü bir roketle ışık hızına yakın bir hızla uzak bir yıldıza uçup geri dönüyor. Yeniden buluştuklarında ikisi hâlâ tam olarak aynı yaşta mı olacak?",
+        "text_site": "İki özdeş ikiz vedalaşıyor. Biri Dünya'da kalıyor. Öbürü bir roketle ışık hızına yakın bir hızla uzak bir yıldıza uçup geri dönüyor. Yeniden buluştuklarında ikisi hâlâ tam olarak aynı yaşta mı olacak? Yani ikisi aynı yerden, aynı yaşta ve aynı saatle yola çıkıyor.",
         "text_ig": "Özdeş ikizler. Biri Dünya'da kalıyor. Öbürü ışık hızına yakın hızla uzak bir yıldıza gidip dönüyor. Hâlâ aynı yaşta mılar?"
       },
       {
         "alt": "Çerçeveli bir sahne: biri uzun akrepli ve ev yazan, öbürü daha kısa akrepli ve yolculuk yazan iki saat kadranı ve aralarında büyüktür işareti.",
-        "text_site": "Özel görelilik, yolculuk eden ikizin eve daha genç döndüğünü söylüyor. Yanından hızla geçen bir saat, senin ölçtüğüne göre yavaş işliyor. Uzun ve hızlı bir yolculukta aradaki fark büyük olabilir. Tuhaf geliyor, ama kuramın öngördüğü bu.",
+        "text_site": "Özel görelilik, yolculuk eden ikizin eve daha genç döndüğünü söylüyor. Yanından hızla geçen bir saat, senin ölçtüğüne göre yavaş işliyor. Uzun ve hızlı bir yolculukta aradaki fark büyük olabilir. Tuhaf geliyor, ama kuramın öngördüğü bu. Yani etki gerçek ve ölçülebilir, yalnızca günlük hayatta fark etmeyiz.",
         "text_ig": "Görelilik yolculuk eden ikizin eve daha genç döndüğünü söylüyor. Hızla hareket eden saat, geride kalana göre yavaş işler."
       },
       {
         "alt": "Çerçeveli bir sahne: iki kutu. Üstte Dünya'nın bakışı etiketli, durağan bir gezegen ve bir okla uzaklaşan küçük bir roket; altta roketin bakışı etiketli, durağan bir roket ve ters yönde uzaklaşan gezegen.",
-        "text_site": "Şimdi bulmaca. Hareket göreli, bu yüzden yolcu roketin değil Dünya'nın uzaklaştığını söyleyebilir. O zaman Dünya'nın saati yavaş işlemeli ve evdeki ikiz daha genç olmalı. Her ikiz öbürünün saatinin yavaş işlediğini görüyor. Kim haklı?",
+        "text_site": "Şimdi bulmaca. Hareket göreli, bu yüzden yolcu roketin değil Dünya'nın uzaklaştığını söyleyebilir. O zaman Dünya'nın saati yavaş işlemeli ve evdeki ikiz daha genç olmalı. Her ikiz öbürünün saatinin yavaş işlediğini görüyor. Kim haklı? Yani iki bakış da eşit görünüyor ve çelişki buradan doğuyor, bulmaca çözülmez gibi duruyor.",
         "text_ig": "Ama hareket göreli. Yolcu Dünya'nın uzaklaştığını söyleyebilir. O zaman evdeki ikiz daha genç olmalı. Kim haklı?"
       },
       {
         "alt": "Çerçeveli bir sahne: kalır etiketli düz bir dikey çizgi ve aynı noktadan ayrılıp dönüyor etiketli bir noktada bükülen, sonra ona geri dönen ikinci bir yol.",
-        "text_site": "İkizler aynı durumda değil. Evde kalan ikiz boyunca tek bir sabit çerçevede duruyor. Yolcu ise dönmek, yani gidiş çerçevesinden dönüş çerçevesine geçmek zorunda. Bu geçiş simetriyi bozuyor ve saatlerin uyuşması için bir neden kalmıyor.",
+        "text_site": "İkizler aynı durumda değil. Evde kalan ikiz boyunca tek bir sabit çerçevede duruyor. Yolcu ise dönmek, yani gidiş çerçevesinden dönüş çerçevesine geçmek zorunda. Bu geçiş simetriyi bozuyor ve saatlerin uyuşması için bir neden kalmıyor. Yani asimetri, hız değil dönüşten geliyor.",
         "text_ig": "İkizler eşit değil. Biri tek bir çerçevede kalıyor. Öbürü dönmek ve çerçeve değiştirmek zorunda. Bu simetriyi bozuyor."
       },
       {
         "alt": "Çerçeveli bir sahne: yan yana etiketli bir ayraç altında iki saat kadranı; solda ev yazan daha geniş taralı bir dilim, sağda yolculuk yazan daha küçük bir dilim.",
-        "text_site": "Her ikiz zamanın normal aktığını hissediyor, saniyede bir saniye. Kimse kendi saatinin yavaşladığını görmüyor. Fark yalnızca ikizler buluşup saatleri yan yana karşılaştırınca ortaya çıkıyor. O zaman yolcunun saati daha az zaman gösteriyor ve ikisi de bunu kabul etmek zorunda.",
+        "text_site": "Her ikiz zamanın normal aktığını hissediyor, saniyede bir saniye. Kimse kendi saatinin yavaşladığını görmüyor. Fark yalnızca ikizler buluşup saatleri yan yana karşılaştırınca ortaya çıkıyor. O zaman yolcunun saati daha az zaman gösteriyor ve ikisi de bunu kabul etmek zorunda. Yani çelişki, saatleri yan yana koyunca kendiliğinden çözülüyor.",
         "text_ig": "Her ikiz zamanın normal aktığını hissediyor. Fark yalnızca buluşup saatleri yan yana karşılaştırınca ortaya çıkıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: etrafında noktalı bir rota dolanan bir küre, rotada küçük bir uçak ve altında uçan ve yerdeki etiketli iki küçük saat.",
-        "text_site": "Bu yalnızca kuram değil. 1971'de fizikçiler atom saatlerini yolcu uçaklarıyla dünyanın çevresinde iki kez uçurdu ve yerde bırakılan saatlerle karşılaştırdı. Uçan saatler, yer saatlerinden göreliliğin öngördüğüne yakın miktarlarda farklıydı.",
+        "text_site": "Bu yalnızca kuram değil. 1971'de fizikçiler atom saatlerini yolcu uçaklarıyla dünyanın çevresinde iki kez uçurdu ve yerde bırakılan saatlerle karşılaştırdı. Uçan saatler, yer saatlerinden göreliliğin öngördüğüne yakın miktarlarda farklıydı. Yani deney, kuramı doğrudan ve açık biçimde destekledi, bu da bulmacayı kâğıttan çıkarıp gerçek dünyaya taşıdı.",
         "text_ig": "1971'de atom saatleri yolcu uçaklarıyla dünyanın çevresinde iki kez uçtu. Yer saatlerinden göreliliğin öngördüğü kadar farklıydılar."
       },
       {
         "alt": "Çerçeveli bir sahne: farklı taralı dilimlerle yan yana iki saat kadranı ve üstlerinde büyük bir onay işareti.",
-        "text_site": "Peki bu neden Çözüldü? Özel görelilik net bir yanıt veriyor ve saatler onu doğruladı. Yolcu, iki yolculuk farklı olduğu için eve daha genç dönüyor. İnsanlar en iyi açıklamayı hâlâ tartışıyor, ama sonuçtan kuşku yok.",
+        "text_site": "Peki bu neden Çözüldü? Özel görelilik net bir yanıt veriyor ve saatler onu doğruladı. Yolcu, iki yolculuk farklı olduğu için eve daha genç dönüyor. İnsanlar en iyi açıklamayı hâlâ tartışıyor, ama sonuçtan kuşku yok. Yani fiziksel sonuç belli ve ölçümlerle doğrulanmış durumda.",
         "text_ig": "Çözüldü: iki yolculuk farklı ve saatler görelilikle uyuşuyor. İnsanlar en iyi açıklamayı tartışıyor, sonucu değil."
       }
     ],

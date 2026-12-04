@@ -101,22 +101,22 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: daha büyük kömür yığınlı eski bir makine ve daha küçük yığınlı verimli bir makine.",
-        "text_site": "Bir fabrika makinesini her iş için daha az kömür yakan bir makineyle değiştiriyor. Aynı iş artık daha az yakıt istiyor. Fabrikanın toplamda daha az kömür yakacağı kesin. Bu bariz görünüyor ve birçok enerji tasarrufu planının arkasındaki fikir.",
+        "text_site": "Bir fabrika makinesini her iş için daha az kömür yakan bir makineyle değiştiriyor. Aynı iş artık daha az yakıt istiyor. Fabrikanın toplamda daha az kömür yakacağı kesin. Bu bariz görünüyor ve birçok enerji tasarrufu planının arkasındaki fikir. Peki gerçekten öyle mi?",
         "text_ig": "Bir fabrika, iş başına daha az kömür yakan bir makine takıyor. Toplamda daha az kömür yakar, değil mi? Bariz görünüyor."
       },
       {
         "alt": "Çerçeveli bir sahne: 1865 işaretli, Kömür Sorunu başlıklı ve William Stanley Jevons adlı bir sayfa.",
-        "text_site": "1865'te İngiliz iktisatçı William Stanley Jevons Kömür Sorunu'nu yayımladı. İngiltere'nin kömürünün tükeneceğinden endişeliydi ve bariz planın karşısında durdu. Yakıtı verimli kullanmak üzerine yazarken, tam tersinin doğru olduğunda ısrar etti.",
+        "text_site": "1865'te İngiliz iktisatçı William Stanley Jevons Kömür Sorunu'nu yayımladı. İngiltere'nin kömürünün tükeneceğinden endişeliydi ve bariz planın karşısında durdu. Yakıtı verimli kullanmak üzerine yazarken, tam tersinin doğru olduğunda ısrar etti. Argümanı kısaydı: daha verimli makine, daha az değil, daha çok kömür demek olabilirdi.",
         "text_ig": "1865'te William Stanley Jevons Kömür Sorunu'nu yazdı. Kömürü daha verimli kullanmanın tüketimi azaltmadığını savundu."
       },
       {
         "alt": "Çerçeveli bir sahne: küçük kömür yığınlı tek bir makineden çok sayıda küçük makineye uzanan bir sahne.",
-        "text_site": "Akıl yürütmesi şöyleydi. Bir makine iş başına daha az kömür kullanırsa onu çalıştırmak ucuzlar. Ucuz iş daha çok kullanıcı ve yeni kullanımlar çekiyor. İş başına kömür düşüyor, ama iş sayısı daha fazla artabilir, bu yüzden yakılan toplam kömür yükseliyor.",
+        "text_site": "Akıl yürütmesi şöyleydi. Bir makine iş başına daha az kömür kullanırsa onu çalıştırmak ucuzlar. Ucuz iş daha çok kullanıcı ve yeni kullanımlar çekiyor. İş başına kömür düşüyor, ama iş sayısı daha fazla artabilir, bu yüzden yakılan toplam kömür yükseliyor. Mantık basit.",
         "text_ig": "Daha ucuz bir makine daha çok kullanıcı ve yeni kullanımlar çeker. İş başına kömür düşer, ama iş sayısı daha da artabilir."
       },
       {
         "alt": "Çerçeveli bir sahne: yüzde yüzün altı ve yüzde yüzün üstü etiketleri ve geri tepme etkisi sözleri.",
-        "text_site": "Bugün buna geri tepme etkisi deniyor. Verimlilik kazançları fazladan kullanımla kısmen yeniyorsa geri tepme yüzde yüzün altında ve bir miktar tasarruf kalıyor. Fazladan kullanım tasarrufu aşıyorsa yüzde yüzün üstünde. Bu duruma backfire ya da Jevons paradoksu deniyor.",
+        "text_site": "Bugün buna geri tepme etkisi deniyor. Verimlilik kazançları fazladan kullanımla kısmen yeniyorsa geri tepme yüzde yüzün altında ve bir miktar tasarruf kalıyor. Fazladan kullanım tasarrufu aşıyorsa yüzde yüzün üstünde. Bu duruma backfire ya da Jevons paradoksu deniyor. Mesele hangisinin gerçekte olduğu.",
         "text_ig": "Yüzde yüzün altındaki geri tepme bir miktar tasarrufu korur. Yüzde yüzün üstü backfire, yani Jevons paradoksu."
       },
       {
@@ -131,7 +131,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: bir ok ve soru işaretiyle eski bir makine ve verimli bir makine.",
-        "text_site": "Yani paradoks bir fikir olarak gerçek, ama bir kural olarak tartışmalı. Talep tasarruf kadar hızlı artmadığı sürece verimlilik yine de yardımcı olabilir. Dürüst soru etkinin var olup olmadığı değil, her durumda ne kadar büyük olduğu.",
+        "text_site": "Yani paradoks bir fikir olarak gerçek, ama bir kural olarak tartışmalı. Talep tasarruf kadar hızlı artmadığı sürece verimlilik yine de yardımcı olabilir. Dürüst soru etkinin var olup olmadığı değil, her durumda ne kadar büyük olduğu. Her durumda cevap, ölçülen verilere bağlı.",
         "text_ig": "Talep tasarruf kadar hızlı artmadığında verimlilik yine de yardımcı olabilir. Asıl soru etkinin ne kadar büyük olduğu."
       }
     ],

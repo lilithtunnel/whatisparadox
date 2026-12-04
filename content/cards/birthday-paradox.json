@@ -107,27 +107,27 @@
       },
       {
         "alt": "Çerçeveli bir sahne: bir çember üzerinde sekiz nokta, her nokta ötekilerin her birine düz çizgiyle bağlı, altında 253 çift yazıyor.",
-        "text_site": "Şimdi her çifti say. İlk kişi 22 kişiyle, sonraki 21 yeni kişiyle eşleşebiliyor ve böyle son çifte kadar sürüyor. Toplamda 23 kişi 253 farklı çift yapıyor. Her çift, iki doğum gününün tutması için bir şans daha.",
+        "text_site": "Şimdi her çifti say. İlk kişi 22 kişiyle, sonraki 21 yeni kişiyle eşleşebiliyor ve böyle son çifte kadar sürüyor. Toplamda 23 kişi 253 farklı çift yapıyor. Her çift, iki doğum gününün tutması için bir şans daha. Bu sayı sanıldığından çok daha büyük.",
         "text_ig": "Her çifti say. İlk kişi 22 kişiyle, sonraki 21 yeni kişiyle eşleşiyor, böyle sürüyor. Toplamda 253 çift."
       },
       {
         "alt": "Çerçeveli bir sahne: yirmi üç noktalık kısa bir sıranın altında iki yüz elli üç noktadan oluşan büyük bir üçgen.",
-        "text_site": "Çiftler insanlardan çok daha hızlı artıyor. Birkaç kişi daha ekle, çift sayısı fırlıyor. Her çift küçük bir şans olduğu için hızla birikiyor. Eşleşme şansının çoğumuzun beklediğinden hızlı artmasının nedeni bu.",
+        "text_site": "Çiftler insanlardan çok daha hızlı artıyor. Birkaç kişi daha ekle, çift sayısı fırlıyor. Her çift küçük bir şans olduğu için hızla birikiyor. Eşleşme şansının çoğumuzun beklediğinden hızlı artmasının nedeni bu. Bu yüzden küçük bir grup bile şaşırtıcı derecede çok çifte ulaşıyor.",
         "text_ig": "23 kişi, 253 çift. Çiftler insanlardan çok daha hızlı artıyor, bu yüzden eşleşme şansı beklediğimizden hızlı yükseliyor."
       },
       {
         "alt": "Çerçeveli bir sahne: günleri temsil eden on iki daireden üç sıra, sırasıyla bir, iki, üç daire dolu, yani alınmış günler.",
-        "text_site": "Matematikçiler tersinden sayıyor: hiçbir iki kişinin eşleşmeme şansı nedir? İkinci kişi birinci kişinin doğum gününden kaçınmalı, üçüncü kişi ikisinden de, böyle sürüyor. 23 kişi için bu şansları çarparsan yarının biraz altında çıkıyor.",
+        "text_site": "Matematikçiler tersinden sayıyor: hiçbir iki kişinin eşleşmeme şansı nedir? İkinci kişi birinci kişinin doğum gününden kaçınmalı, üçüncü kişi ikisinden de, böyle sürüyor. 23 kişi için bu şansları çarparsan yarının biraz altında çıkıyor. Eşleşmeyi doğrudan saymaktan çok daha kolay bir yol bu.",
         "text_ig": "Tersinden say: hiçbir iki kişinin eşleşmeme şansı. Her yeni kişi önceki doğum günlerinden kaçınmalı. 23 kişi için bu yarının biraz altında."
       },
       {
         "alt": "Çerçeveli bir sahne: iki yatay çubuk; ilki yaklaşık yarısı dolu ve yirmi üç kişi yazıyor, ikincisi neredeyse tamamen dolu ve yetmiş kişi yazıyor.",
-        "text_site": "23 kişiyle, en az ikisinin doğum gününü paylaşma şansı yaklaşık yüzde 50,7, yarının biraz üstünde. 70 kişiyle yaklaşık yüzde 99,9. Matematik kesin ve basit varsayımlar altında geçerli: eşit olasılıklı 365 gün, artık yıllar yok sayılıyor.",
+        "text_site": "23 kişiyle, en az ikisinin doğum gününü paylaşma şansı yaklaşık yüzde 50,7, yarının biraz üstünde. 70 kişiyle yaklaşık yüzde 99,9. Matematik kesin ve basit varsayımlar altında geçerli: eşit olasılıklı 365 gün, artık yıllar yok sayılıyor. Matematik bu varsayımlarla tam olarak kontrol edilebiliyor.",
         "text_ig": "23 kişiyle ortak doğum günü şansı yaklaşık yüzde 50,7. 70 kişiyle yaklaşık yüzde 99,9. Bu, eşit olasılıklı 365 gün varsayar."
       },
       {
         "alt": "Çerçeveli bir sahne: üstünde güneş olan, içinde büyük bir onay işareti bulunan kemerli bir kapı.",
-        "text_site": "Peki neden Çözülmüş deniyor? Çünkü hesap kesin ve herkes kontrol edebilir. Gerçek doğum günleri tam eşit dağılmıyor, ama dengesiz doğum günleri eşleşmeyi yalnızca daha olası kılıyor, yani 23 yine yeter. Geriye kalan tek şaşkınlık, sezgimizin yanlış şeyi saymış olması.",
+        "text_site": "Peki neden Çözülmüş deniyor? Çünkü hesap kesin ve herkes kontrol edebilir. Gerçek doğum günleri tam eşit dağılmıyor, ama dengesiz doğum günleri eşleşmeyi yalnızca daha olası kılıyor, yani 23 yine yeter. Geriye kalan tek şaşkınlık, sezgimizin yanlış şeyi saymış olması. Yani çözüm bu.",
         "text_ig": "Neden Çözülmüş? Hesap kesin ve herkes kontrol edebilir. Gerçekteki dengesiz doğum günleri eşleşmeyi yalnızca daha olası kılıyor. Sezgimiz yanlış şeyi saydı."
       }
     ],

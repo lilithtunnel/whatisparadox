@@ -97,22 +97,22 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: her şeye gücü yeten bir varlığı temsil eden ışınlı sade bir daire, yerde duran büyük yuvarlak bir taşın üstünde.",
-        "text_site": "Her şeye gücü yeten bir varlık düşün. Hiçbir sınır olmadan her şeyi yapabilir. Bu, sözcüklerin kendisi kadar açık bir fikir gibi geliyor. Ama içinde bir bulmaca saklanıyor ve çok büyük bir taş hakkındaki basit bir soruyla başlıyor.",
+        "text_site": "Her şeye gücü yeten bir varlık düşün. Hiçbir sınır olmadan her şeyi yapabilir. Bu, sözcüklerin kendisi kadar açık bir fikir gibi geliyor. Ama içinde bir bulmaca saklanıyor ve çok büyük bir taş hakkındaki basit bir soruyla başlıyor. Bu soru ilk bakışta çocukça görünüyor.",
         "text_ig": "Her şeye gücü yeten, her şeyi yapabilen bir varlık düşün. Açık görünüyor. Ama bir taş hakkındaki bir soru belaya yol açmak üzere."
       },
       {
         "alt": "Çerçeveli bir sahne: solda ışınlı sade bir daire, sağa bakan noktalı bir ok, çok büyük bir taş ve taşın üstünde bir soru işareti.",
-        "text_site": "Soru şu. Bu varlık, kendisinin kaldıramayacağı kadar ağır bir taş yaratabilir mi? Yalnızca iki olası cevap var, evet ya da hayır. Sorun, her cevabın başladığımız varlıktan bir şey eksiltiyor gibi görünmesi.",
+        "text_site": "Soru şu. Bu varlık, kendisinin kaldıramayacağı kadar ağır bir taş yaratabilir mi? Yalnızca iki olası cevap var, evet ya da hayır. Sorun, her cevabın başladığımız varlıktan bir şey eksiltiyor gibi görünmesi. İki cevap da aynı sonuca, yani bir sınıra çıkıyor gibi görünüyor.",
         "text_ig": "Kendisinin kaldıramayacağı kadar ağır bir taş yaratabilir mi? Evet ya da hayır. Her cevap bir şey eksiltiyor gibi."
       },
       {
         "alt": "Çerçeveli bir sahne: solda ışınlı sade bir daire, sağda çok büyük bir taş ve üstünde yasak işaretiyle üstü çizili noktalı yukarı bir ok.",
-        "text_site": "Cevabın evet olduğunu varsay. Varlık taşı yaratıyor ve taş kaldıramayacağı kadar ağır. Şimdi yapamayacağı bir şey var: o taşı kaldırmak. Bir şeyi yapamayan bir varlık, her şeyi yapabilen bir varlığa benzemiyor.",
+        "text_site": "Cevabın evet olduğunu varsay. Varlık taşı yaratıyor ve taş kaldıramayacağı kadar ağır. Şimdi yapamayacağı bir şey var: o taşı kaldırmak. Bir şeyi yapamayan bir varlık, her şeyi yapabilen bir varlığa benzemiyor. Böylece evet cevabı bile varlığın gücünü sınırlıyor gibi görünüyor.",
         "text_ig": "Evet olsun. Taşı yaratıyor ve kaldıramıyor. Yani yapamadığı bir şey var. Her şeye gücü yetmiyor."
       },
       {
         "alt": "Çerçeveli bir sahne: solda ışınlı sade bir daire, sağda yalnızca noktalarla çizilmiş çok büyük bir taş ve üstünde yasak işareti.",
-        "text_site": "Cevabın hayır olduğunu varsay. O zaman yaratamayacağı bir taş var, çünkü kaldırmak için fazla ağır olurdu. Yine varlığın yapamayacağı bir şey var. Taşı yaratabilsin ya da yaratamasın, bir sınırı var gibi görünüyor. Bulmaca bu.",
+        "text_site": "Cevabın hayır olduğunu varsay. O zaman yaratamayacağı bir taş var, çünkü kaldırmak için fazla ağır olurdu. Yine varlığın yapamayacağı bir şey var. Taşı yaratabilsin ya da yaratamasın, bir sınırı var gibi görünüyor. Bulmaca bu. Böylece hayır cevabı da aynı sonuca çıkıyor.",
         "text_ig": "Hayır olsun. O zaman yaratamayacağı bir taş var. Yine yapamadığı bir şey. Hangisi olursa olsun, bir sınırı var gibi."
       },
       {
@@ -122,7 +122,7 @@
       },
       {
         "alt": "Çerçeveli bir sahne: üç kemerli kapı; birinde parantez içinde halkalı küçük bir daire, birinde bir duvarı geçen bir ok, birinde onay işaretli bir daire.",
-        "text_site": "Diğer cevaplar başka yönlere gidiyor. Bazıları varlığın isterse kendi gücünü sınırlayabileceğini söylüyor. Descartes'ı izleyen diğerleri gerçek gücün mantığın yasakladığı şeylere bile uzanacağını söylüyor. Üçüncü bir grup, her şeye gücü yeten sözcüklerinin en başta ne anlama gelmesi gerektiğini soruyor.",
+        "text_site": "Diğer cevaplar başka yönlere gidiyor. Bazıları varlığın isterse kendi gücünü sınırlayabileceğini söylüyor. Descartes'ı izleyen diğerleri gerçek gücün mantığın yasakladığı şeylere bile uzanacağını söylüyor. Üçüncü bir grup, her şeye gücü yeten sözcüklerinin en başta ne anlama gelmesi gerektiğini soruyor. Hiçbiri henüz herkesi ikna etmedi.",
         "text_ig": "Bazıları kendi gücünü sınırlayabileceğini söylüyor. Descartes'ı izleyen diğerleri gerçek gücün mantığın yasakladığına bile uzandığını söylüyor. Bir diğeri sözcüğü yeniden tanımlıyor."
       },
       {

@@ -101,27 +101,27 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: boğumlu burunlu basit bir tahta kukla ve burnun altında dışarı bakan küçük bir ok.",
-        "text_site": "Eski bir hikâyede Pinokyo adlı tahta çocuğun tuhaf bir kuralı var: yalan söylediğinde burnu uzuyor. Bulmacamız için tam o anda uzadığını söylüyoruz. Yanlış bir şey söylersen uzar. Doğru bir şey söylersen aynı kalır. Bu kuralı aklında tut.",
+        "text_site": "Eski bir hikâyede Pinokyo adlı tahta çocuğun tuhaf bir kuralı var: yalan söylediğinde burnu uzuyor. Bulmacamız için tam o anda uzadığını söylüyoruz. Yanlış bir şey söylersen uzar. Doğru bir şey söylersen aynı kalır. Bu kuralı aklında tut. Şimdi bu kuralı sınayalım.",
         "text_ig": "Tahta bir çocuğun tek kuralı var: yanlış bir şey söylediği anda burnu uzuyor. Doğru söylerse aynı kalıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: üstünde kısa bir çizgi dizisi olan konuşma balonu taşıyan bir tahta kukla.",
-        "text_site": "Şimdi Pinokyo yüksek sesle şunu söylüyor: “Burnum şimdi uzuyor.” Kendi burnu hakkında kısa, sade bir cümle. 2001'de on bir yaşındaki Veronique Eldridge-Smith, bir mantıkçı olan babasına bunun bir sürümünü önerdi. Soru basit: burnu tam şimdi uzuyor mu?",
+        "text_site": "Şimdi Pinokyo yüksek sesle şunu söylüyor: “Burnum şimdi uzuyor.” Kendi burnu hakkında kısa, sade bir cümle. 2001'de on bir yaşındaki Veronique Eldridge-Smith, bir mantıkçı olan babasına bunun bir sürümünü önerdi. Soru basit: burnu tam şimdi uzuyor mu? Cümle tuhaf derecede basit.",
         "text_ig": "Şimdi Pinokyo diyor ki: “Burnum şimdi uzuyor.” Burnu tam şimdi uzuyor mu, uzamıyor mu? İki cevabı da izleyelim."
       },
       {
         "alt": "Çerçeveli bir sahne: uzun, boğumlu burnu uzamış bir kukla büstünün üstünde, doğru dairesinden yanlış dairesine giden bir ok.",
-        "text_site": "Cümlenin doğru olduğunu varsay. O zaman burnu tam söylediği gibi gerçekten şimdi uzuyor. Ama kurala göre burnu yalnızca yanlış bir şey söylediğinde uzuyor. Yani cümle aslında yanlış olmalıydı. Doğruysa yanlış.",
+        "text_site": "Cümlenin doğru olduğunu varsay. O zaman burnu tam söylediği gibi gerçekten şimdi uzuyor. Ama kurala göre burnu yalnızca yanlış bir şey söylediğinde uzuyor. Yani cümle aslında yanlış olmalıydı. Doğruysa yanlış. Yani cümleyi doğru kabul etmek, onu yanlış olmaya zorluyor, bu da kuralın sonucu.",
         "text_ig": "Doğruysa burnu şimdi uzuyor. Ama burun yalnızca yanlış cümlelerde uzar. Yani yanlış."
       },
       {
         "alt": "Çerçeveli bir sahne: uzamamış kısa burunlu bir kukla büstünün üstünde, yanlış dairesinden doğru dairesine giden bir ok.",
-        "text_site": "Şimdi cümlenin yanlış olduğunu varsay. O zaman burnu tam şimdi uzamıyor. Ama kurala göre yanlış bir cümle burnunu uzatıyor. Yani aslında uzuyor ve bu da cümleyi doğru yapıyor. Yanlışsa doğru.",
+        "text_site": "Şimdi cümlenin yanlış olduğunu varsay. O zaman burnu tam şimdi uzamıyor. Ama kurala göre yanlış bir cümle burnunu uzatıyor. Yani aslında uzuyor ve bu da cümleyi doğru yapıyor. Yanlışsa doğru. Yani cümleyi yanlış kabul etmek de onu doğru olmaya zorluyor, kuralın sonucu olarak.",
         "text_ig": "Yanlışsa burnu şimdi uzamıyor. Ama yanlış bir cümle onu uzatır. Yani doğru."
       },
       {
         "alt": "Çerçeveli bir sahne: biri uzun, biri kısa burunlu iki kukla büstü, kapalı bir döngü oluşturan iki kıvrık okla çevrelenmiş.",
-        "text_site": "İki cevabı birleştir. Doğru yanlışa, yanlış doğruya çıkıyor. Burnu aynı anda hem uzayıp hem uzamayamaz, bu yüzden hikâye bir döngüde dönüyor. Kural durulacak yer bırakmıyor ve bulmaca bu.",
+        "text_site": "İki cevabı birleştir. Doğru yanlışa, yanlış doğruya çıkıyor. Burnu aynı anda hem uzayıp hem uzamayamaz, bu yüzden hikâye bir döngüde dönüyor. Kural durulacak yer bırakmıyor ve bulmaca bu. Hikâye ne doğru ne yanlış bir yanıt vermeye yanaşmıyor ve aynı noktaya sürekli geri dönüyor.",
         "text_ig": "Doğru yanlışa çıkıyor. Yanlış doğruya çıkıyor. Bir burun aynı anda hem uzayıp hem uzamayamaz. Döngünün çıkışı yok."
       },
       {

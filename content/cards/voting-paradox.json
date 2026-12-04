@@ -97,37 +97,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: üç kişi ve altlarında A, B ve C harfli üç daire.",
-        "text_site": "Üç arkadaş bir restoran seçmek zorunda: A, B ya da C. Her biri üçünü sıraya diziyor. Her sıralama kendi başına gayet makul. Ama grup seçenekleri ikişer ikişer karşılaştırınca çoğunluk kendi kuyruğunu kovalayabiliyor.",
+        "text_site": "Üç arkadaş bir restoran seçmek zorunda: A, B ya da C. Her biri üçünü sıraya diziyor. Her sıralama kendi başına gayet makul. Ama grup seçenekleri ikişer ikişer karşılaştırınca çoğunluk kendi kuyruğunu kovalayabiliyor. Yani sorun kişilerde değil, birleştirmede çıkıyor ve bu çok şaşırtıcı.",
         "text_ig": "Üç arkadaş üç restoranı sıralıyor. Her sıralama makul. Ama grubun çoğunluk seçimleri kendi kuyruğunu kovalayabiliyor."
       },
       {
         "alt": "Çerçeveli bir sahne: her biri farklı sırayla A, B ve C harflerinden oluşan bir yığının üstünde üç kişi.",
-        "text_site": "Birinci arkadaş A, sonra B, sonra C diyor. İkinci arkadaş C, sonra A, sonra B. Üçüncü arkadaş B, sonra C, sonra A. Burada kimse kendiyle çelişmiyor. Her liste tutarlı; net bir favori ve net bir son sıra var.",
+        "text_site": "Birinci arkadaş A, sonra B, sonra C diyor. İkinci arkadaş C, sonra A, sonra B. Üçüncü arkadaş B, sonra C, sonra A. Burada kimse kendiyle çelişmiyor. Her liste tutarlı; net bir favori ve net bir son sıra var. Yani üç liste de gayet düzenli.",
         "text_ig": "Birinci arkadaş: A, B, C. İkinci arkadaş: C, A, B. Üçüncü arkadaş: B, C, A. Her liste tutarlı."
       },
       {
         "alt": "Çerçeveli bir sahne: A ve B harfleri daha kalın çizilmiş üç seçmen sütunu.",
-        "text_site": "Şimdi A'ya karşı B'yi oyla. Birinci ve ikinci arkadaşlar A'yı B'nin üstüne koyuyor, bu yüzden A ikiye bir kazanıyor. Çoğunluk A'yı B'ye tercih ediyor. Gayet adil görünüyor, o yüzden sıradaki eşleşmeye geçip puanı tutuyoruz.",
+        "text_site": "Şimdi A'ya karşı B'yi oyla. Birinci ve ikinci arkadaşlar A'yı B'nin üstüne koyuyor, bu yüzden A ikiye bir kazanıyor. Çoğunluk A'yı B'ye tercih ediyor. Gayet adil görünüyor, o yüzden sıradaki eşleşmeye geçip puanı tutuyoruz. Yani ilk karşılaştırmada hiçbir şey ters görünmüyor.",
         "text_ig": "A'ya karşı B: birinci ve ikinci arkadaşlar A'yı seviyor. A ikiye bir kazanıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: B ve C harfleri daha kalın çizilmiş üç seçmen sütunu.",
-        "text_site": "Sıra B'ye karşı C'de. Birinci ve üçüncü arkadaşlar B'yi C'nin üstüne koyuyor, bu yüzden B ikiye bir kazanıyor. Çoğunluk B'yi C'ye tercih ediyor. Tercihler sayılar gibi davransaydı, A'nın B'yi, B'nin C'yi yenmesi A'yı şampiyon yapardı.",
+        "text_site": "Sıra B'ye karşı C'de. Birinci ve üçüncü arkadaşlar B'yi C'nin üstüne koyuyor, bu yüzden B ikiye bir kazanıyor. Çoğunluk B'yi C'ye tercih ediyor. Tercihler sayılar gibi davransaydı, A'nın B'yi, B'nin C'yi yenmesi A'yı şampiyon yapardı. Yani her şey olması gerektiği gibi gidiyor gibi.",
         "text_ig": "B'ye karşı C: birinci ve üçüncü arkadaşlar B'yi seviyor. B ikiye bir kazanıyor. O zaman A, C'yi yenmeli, değil mi?"
       },
       {
         "alt": "Çerçeveli bir sahne: C ve A harfleri daha kalın çizilmiş üç seçmen sütunu.",
-        "text_site": "Ama şimdi C'yi A'yla karşılaştır. İkinci ve üçüncü arkadaşlar C'yi A'nın üstüne koyuyor, bu yüzden C ikiye bir kazanıyor. A, B'yi yeniyor, B, C'yi yeniyor ve C, A'yı yeniyor. Grup hangisini seçerse seçsin, bir çoğunluk başkasını tercih eder.",
+        "text_site": "Ama şimdi C'yi A'yla karşılaştır. İkinci ve üçüncü arkadaşlar C'yi A'nın üstüne koyuyor, bu yüzden C ikiye bir kazanıyor. A, B'yi yeniyor, B, C'yi yeniyor ve C, A'yı yeniyor. Grup hangisini seçerse seçsin, bir çoğunluk başkasını tercih eder. Yani döngü tamamlandı.",
         "text_ig": "C'ye karşı A: ikinci ve üçüncü arkadaşlar C'yi seviyor. A, B'yi, B, C'yi, C, A'yı yeniyor. Bir çoğunluk hep başka bir seçeneği tercih ediyor."
       },
       {
         "alt": "Çerçeveli bir sahne: bir döngüde oklarla bağlı, yener etiketli üç harfli daire.",
-        "text_site": "Marquis de Condorcet on sekizinci yüzyılda bu tür döngüleri inceledi ve bugün adı onda kalıyor. Şaşırtıcı olan, döngünün hiçbir kişide değil, grubun kendisinde yaşaması. Tek tek tutarlı seçmenler, daireler çizen bir grup tercihi üretebiliyor.",
+        "text_site": "Marquis de Condorcet on sekizinci yüzyılda bu tür döngüleri inceledi ve bugün adı onda kalıyor. Şaşırtıcı olan, döngünün hiçbir kişide değil, grubun kendisinde yaşaması. Tek tek tutarlı seçmenler, daireler çizen bir grup tercihi üretebiliyor. Yani bu sorun, seçmenlerden değil kuraldan geliyor ve bu yüzden önemli.",
         "text_ig": "Marquis de Condorcet on sekizinci yüzyılda bu tür döngüleri inceledi. Döngü tek bir seçmende değil, grubun kendisinde yaşıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: bir soru işaretinin etrafında döngü oluşturan oklarla bağlı üç harfli daire.",
-        "text_site": "Matematik belli: çoğunluk kuralı döngü yapabilir ve hiçbir oylama numarası bunu her olası durum için ortadan kaldırmıyor. Gerçek seçimlerde ne sıklıkla olduğu tartışmalı, çünkü veriler çoğu zaman tam ikili karşılaştırmaları içermiyor. Döngü mümkün, ama kesin değil.",
+        "text_site": "Matematik belli: çoğunluk kuralı döngü yapabilir ve hiçbir oylama numarası bunu her olası durum için ortadan kaldırmıyor. Gerçek seçimlerde ne sıklıkla olduğu tartışmalı, çünkü veriler çoğu zaman tam ikili karşılaştırmaları içermiyor. Döngü mümkün, ama kesin değil. Yani risk gerçek, sıklığı ise belirsiz.",
         "text_ig": "Matematik belli: çoğunluk kuralı döngü yapabilir. Gerçek seçimlerde ne sıklıkla olduğu tartışmalı."
       }
     ],

@@ -109,37 +109,37 @@
     "frames": [
       {
         "alt": "Çerçeveli, tarot kartı havasında bir sahne: küçük bir güneşin altında demirli tek yelkenli gemi; gövdesinde kesikli çizgiyle tek bir tahta ve bağlama direğine yaslanmış yeni, dolu bir tahta.",
-        "text_site": "Eski bir hikâyeye göre ünlü bir gemi yıllarca limanda tutuluyor. Bir tahta çürüdüğünde yerine yenisi konuyor. Sonra bir tahta daha çürüyor, sonra bir tane daha. Gemi tek tek onarılıyor. Hâlâ aynı gemi mi?",
+        "text_site": "Eski bir hikâyeye göre ünlü bir gemi yıllarca limanda tutuluyor. Bir tahta çürüdüğünde yerine yenisi konuyor. Sonra bir tahta daha çürüyor, sonra bir tane daha. Gemi tek tek onarılıyor. Hâlâ aynı gemi mi? Hikâye basit ama soru, yüzyıllardır ilgi çekiyor.",
         "text_ig": "Gemide bir tahta çürüyor, yenisi konuyor. Sonra bir tane daha. Sonra bir tane daha. Gemi azar azar onarılıyor. Hâlâ aynı gemi mi?"
       },
       {
         "alt": "Çerçeveli bir sahne: gövdesinde çizgili eski ve dolu yeni tahtalar karışık bir gemi; bir tahta eksik, yeni tahta boşluğun üstünde duruyor, kesikli çizgili eski tahta kıyıda yatıyor.",
-        "text_site": "Değiştirme hiç durmuyor. Bir tahta çürüyor, yenisi giriyor ve gemi eskisi gibi görünüyor. Tek bir günde kimse bir fark görmüyor. Her onarım küçük, gemi hâlâ yelken açıyor, hâlâ aynı limanda duruyor.",
+        "text_site": "Değiştirme hiç durmuyor. Bir tahta çürüyor, yenisi giriyor ve gemi eskisi gibi görünüyor. Tek bir günde kimse bir fark görmüyor. Her onarım küçük, gemi hâlâ yelken açıyor, hâlâ aynı limanda duruyor. Yani değişim o kadar yavaş ki hiçbir an dikkat çekmiyor.",
         "text_ig": "Her seferinde bir tahta: eski odun çıkıyor, yenisi giriyor. Tek bir günde kimse fark görmüyor. Gemi hâlâ yelken açıyor."
       },
       {
         "alt": "Çerçeveli bir sahne: aynı gemi bağlama direğinin yanında aynı yerde, gövdesinin her tahtası artık dolu.",
-        "text_site": "Yıllar geçiyor. Sonra bir gün sürpriz: tek bir özgün tahta bile kalmamış. Her parça yeni. Yine de gemi aynı yerde duruyor, aynı biçimde ve aynı adla, sanki hiçbir şey olmamış gibi.",
+        "text_site": "Yıllar geçiyor. Sonra bir gün sürpriz: tek bir özgün tahta bile kalmamış. Her parça yeni. Yine de gemi aynı yerde duruyor, aynı biçimde ve aynı adla, sanki hiçbir şey olmamış gibi. Gemi aynı görünüyor ama içindeki her parça değişmiş. Bu da durumu garipleştiriyor.",
         "text_ig": "Bir gün özgün tahtalardan hiçbiri kalmıyor. Her parça yeni. Gemi aynı limanda, aynı biçimde, aynı adla duruyor."
       },
       {
         "alt": "Çerçeveli bir sahne: tamamı dolu gemi, bağlama yerinde, büyük bir soru işaretinin altında.",
-        "text_site": "Peki aynı gemi mi? Bir cevap evet diyor: o yalnızca onarıldı, her seferinde küçük bir adımla. Bir diğeri hayır diyor: yapıldığı şeylerden hiçbiri kalmadı. İki cevap da doğal geliyor ve her biri kendi içinde anlamlı.",
+        "text_site": "Peki aynı gemi mi? Bir cevap evet diyor: o yalnızca onarıldı, her seferinde küçük bir adımla. Bir diğeri hayır diyor: yapıldığı şeylerden hiçbiri kalmadı. İki cevap da doğal geliyor ve her biri kendi içinde anlamlı. Yani her iki cevap da bir bedel ödetiyor.",
         "text_ig": "Aynı gemi mi? Bir cevap: evet, yalnızca onarıldı. Bir diğeri: hayır, yapıldığı şeylerden hiçbiri kalmadı. İkisi de doğal geliyor."
       },
       {
         "alt": "Çerçeveli bir sahne: solda dolu gövdeli onarılmış gemi, sağda çizgili eski tahtalardan toplanan bir gemi; üst tahtaları hâlâ gövdenin üstünde asılı.",
-        "text_site": "İşte bir dönüş noktası. Eski tahtalar hiç atılmadı. Birinin hepsini toplayıp tahta tahta yeniden birleştirdiğini düşün. Şimdi iki gemi var: onarılan ve yeniden kurulan. Bu ek bulmacayı Hobbes (1655) getirdi.",
+        "text_site": "İşte bir dönüş noktası. Eski tahtalar hiç atılmadı. Birinin hepsini toplayıp tahta tahta yeniden birleştirdiğini düşün. Şimdi iki gemi var: onarılan ve yeniden kurulan. Bu ek bulmacayı Hobbes (1655) getirdi. Yani aynı geminin iki rakip adayı ortaya çıkıyor. Her iki gemi de hak iddia ediyor.",
         "text_ig": "Ama eski tahtalar saklandı. Biri onlardan bir gemi kuruyor. Şimdi iki gemi var: onarılan ve yeniden kurulan. (Bu dönüşü Hobbes ekledi, 1655.)"
       },
       {
         "alt": "Çerçeveli bir sahne: yan yana iki eş gemi, onarılmış olanın gövdesi dolu, yeniden kurulanınki çizgili; her biri eşit bir yuvarlak amblemin altında, biri dolambaçlı bir yolu, diğeri bir tahta yığınını gösteriyor.",
-        "text_site": "Hangisi Theseus'un gemisi? Bu, senin için “aynı”nın ne demek olduğuna bağlı. Aynı yolculuk ve biçim demekse, bu onarılan gemiyi gösterir. Aynı parçalar demekse, yeniden kurulanı. Her sayma biçimi makul.",
+        "text_site": "Hangisi Theseus'un gemisi? Bu, senin için “aynı”nın ne demek olduğuna bağlı. Aynı yolculuk ve biçim demekse, bu onarılan gemiyi gösterir. Aynı parçalar demekse, yeniden kurulanı. Her sayma biçimi makul. Yani cevap, \"aynı\" kelimesini nasıl tarif ettiğimize bağlı. Bu yüzden iki cevap da savunulabilir.",
         "text_ig": "Aynı yolculuk ve biçim mi? Bu onarılan gemiyi gösterir. Aynı parçalar mı? Yeniden kurulanı. Her sayma biçimi makul ve birbirleriyle uyuşmuyorlar."
       },
       {
         "alt": "Çerçeveli bir sahne: ışıklı bir amblemde dengede duran bir terazi, altında biri dolu biri çizgili gövdeli iki gemi; hiçbiri işaretli değil.",
-        "text_site": "Filozoflar bir şeyi zaman içinde “aynı” yapan şey konusunda hâlâ ayrışıyor. Farklı kuramlar farklı cevaplar veriyor ve her cevabın bir bedeli var. Sorun bir mantık çelişkisi değil, “aynı” hakkında birkaç makul fikir. Bu paradoksun Tartışmalı olmasının nedeni de bu.",
+        "text_site": "Filozoflar bir şeyi zaman içinde “aynı” yapan şey konusunda hâlâ ayrışıyor. Farklı kuramlar farklı cevaplar veriyor ve her cevabın bir bedeli var. Sorun bir mantık çelişkisi değil, “aynı” hakkında birkaç makul fikir. Bu paradoksun Tartışmalı olmasının nedeni de bu. Yani mesele, bir şeyin zamanla kimliğini nasıl koruduğu.",
         "text_ig": "Filozoflar bir şeyi zaman içinde “aynı” yapan şey konusunda hâlâ ayrışıyor. Farklı kuramlar farklı cevaplar veriyor, her birinin bir bedeli var. Bu onu Tartışmalı yapıyor."
       }
     ],

@@ -101,37 +101,37 @@
     "frames": [
       {
         "alt": "Çerçeveli bir sahne: resmin içinden geçen girintili çıkıntılı bir kıyı çizgisi, altında küçük dalgalar, üstünde büyük bir soru işareti.",
-        "text_site": "Bir kıyı şeridi ne kadar uzun? Kolay bir soru gibi geliyor. Kıyı boyunca bir cetvelle yürüyebilir, ucu ucuna dizebilir ve adımları toplayabilirsin. Cevap tek bir sayı olmalı. Ama denediğinde tuhaf bir şey oluyor.",
+        "text_site": "Bir kıyı şeridi ne kadar uzun? Kolay bir soru gibi geliyor. Kıyı boyunca bir cetvelle yürüyebilir, ucu ucuna dizebilir ve adımları toplayabilirsin. Cevap tek bir sayı olmalı. Ama denediğinde tuhaf bir şey oluyor. Basit görünen soru ölçmeye başlar başlamaz çok karmaşıklaşıyor.",
         "text_ig": "Bir kıyı şeridi ne kadar uzun? Boyunca bir cetvelle yürü, ucu ucuna diz, adımları topla. Basit mi?"
       },
       {
         "alt": "Çerçeveli bir sahne: noktadan noktaya uzanan birkaç uzun düz adımın kestiği girintili çıkıntılı bir kıyı, altında uzun bir cetvel simgesi ve en altta kısa ölçülmüş bir çubuk.",
-        "text_site": "Büyük bir cetvelle başla. Kıyı boyunca bir uçtan öbür uca, noktadan noktaya adım adım ilerle. Büyük bir cetvel her küçük koyu ve kayalık burnu düz atlıyor. Adımları say, kıyının uzunluğu için ilk cevabı alırsın.",
+        "text_site": "Büyük bir cetvelle başla. Kıyı boyunca bir uçtan öbür uca, noktadan noktaya adım adım ilerle. Büyük bir cetvel her küçük koyu ve kayalık burnu düz atlıyor. Adımları say, kıyının uzunluğu için ilk cevabı alırsın. Ama bu ilk cevap, sonraki cevaplardan daha kısa kalacak.",
         "text_ig": "Büyük bir cetvelle başla. Noktadan noktaya adım atıyor ve her küçük koyun üstünden atlıyor. İlk cevap için adımları say."
       },
       {
         "alt": "Çerçeveli bir sahne: aynı girintili çıkıntılı kıyı, daha çok ve daha kısa adımlarla kesilmiş, altında daha kısa bir cetvel simgesi ve yeni dolu çubuğun eskisi olan noktalı çubuktan uzun olduğu iki çubuk.",
-        "text_site": "Şimdi aynı kıyıda daha küçük bir cetvel dene. Kıyıyı daha yakından izleyebiliyor, büyük cetvelin atladığı koylara ve burunların çevresine giriyor. Adımları yine say. Kıyı hiç değişmedi, yine de yeni cevap daha uzun.",
+        "text_site": "Şimdi aynı kıyıda daha küçük bir cetvel dene. Kıyıyı daha yakından izleyebiliyor, büyük cetvelin atladığı koylara ve burunların çevresine giriyor. Adımları yine say. Kıyı hiç değişmedi, yine de yeni cevap daha uzun. Yani cetvel küçüldükçe ölçülen uzunluk büyüyor ve bu bir hata değil.",
         "text_ig": "Şimdi aynı kıyıda daha küçük bir cetvel kullan. Kıyıyı daha yakından izliyor. Kıyı değişmedi ama cevap daha uzun."
       },
       {
         "alt": "Çerçeveli bir sahne: küçük adımlarla yakından izlenen girintili çıkıntılı kıyı ve altında üst üste üç çubuk, her biri üsttekinden uzun, her biri daha küçük bir cetvel simgesiyle eşleşmiş.",
-        "text_site": "Daha da küçük bir cetvel dene, cevap yine büyür. Her seferinde cetvel daha küçük koylara ve çıkıntılara giriyor ve kıyı uzuyor. Ölçülen uzunluk kıyı hakkında sabit bir gerçek değil. Seçtiğin cetvelin boyuna bağlı.",
+        "text_site": "Daha da küçük bir cetvel dene, cevap yine büyür. Her seferinde cetvel daha küçük koylara ve çıkıntılara giriyor ve kıyı uzuyor. Ölçülen uzunluk kıyı hakkında sabit bir gerçek değil. Seçtiğin cetvelin boyuna bağlı. Kıyının tek bir doğru uzunluğu yokmuş gibi görünüyor.",
         "text_ig": "Daha da küçük bir cetvel ve cevap yine büyüyor. Uzunluk sabit bir gerçek değil. Cetvelin boyuna bağlı."
       },
       {
         "alt": "Çerçeveli bir sahne: minik adımlarla çok yakından izlenen girintili çıkıntılı kıyı ve en uzunun ardından üç nokta gelen, uzayan dört çubuk.",
-        "text_site": "Cevapların bir noktada oturmasını umabilirsin, tıpkı daire gibi pürüzsüz bir eğride olduğu gibi. Kıyıda ise cetvel küçüldükçe uzun süre yükselmeye devam ediyorlar. Her daha yakından baktığında ölçülecek daha çok kıvrım buluyorsun.",
+        "text_site": "Cevapların bir noktada oturmasını umabilirsin, tıpkı daire gibi pürüzsüz bir eğride olduğu gibi. Kıyıda ise cetvel küçüldükçe uzun süre yükselmeye devam ediyorlar. Her daha yakından baktığında ölçülecek daha çok kıvrım buluyorsun. Bu da kıyıyı pürüzsüz bir eğriden gerçekten çok farklı kılıyor.",
         "text_ig": "Daire gibi pürüzsüz bir eğride cevaplar oturur. Kıyıda ise cetvel küçüldükçe yükselmeye devam ediyorlar."
       },
       {
         "alt": "Çerçeveli bir sahne: ikiye bölünmüş; solda iki adımlı ölçümü neredeyse aynı olan pürüzsüz bir yay, sağda üç adımlı ölçümü büyüyen, üstünde sonsuz işareti olan sonsuz girintili çıkıntılı bir eğri.",
-        "text_site": "Matematikçiler nedenini açıklıyor. Pürüzsüz bir eğri, cetvel küçüldükçe tek bir uzunluk veriyor. Ama Benoit Mandelbrot'un 1967'de incelediği gibi, sonsuz girintili çıkıntılı, ideal bir eğri hiç oturmuyor: uzunluğu sınırsız büyüyor. Gerçek kıyılar birçok cetvel boyunda benzer bir örüntü izliyor.",
+        "text_site": "Matematikçiler nedenini açıklıyor. Pürüzsüz bir eğri, cetvel küçüldükçe tek bir uzunluk veriyor. Ama Benoit Mandelbrot'un 1967'de incelediği gibi, sonsuz girintili çıkıntılı, ideal bir eğri hiç oturmuyor: uzunluğu sınırsız büyüyor. Gerçek kıyılar birçok cetvel boyunda benzer bir örüntü izliyor. Bulmaca aslında buradan doğuyor.",
         "text_ig": "Pürüzsüz bir eğri tek bir uzunlukta oturur. Sonsuz girintili çıkıntılı bir eğri oturmaz: uzunluğu sınırsız büyür. Gerçek kıyılar biraz öyle davranır."
       },
       {
         "alt": "Çerçeveli bir sahne: içinde küçük girintili çıkıntılı bir kıyı, üstünde dalgalanan noktalı bir su çizgisi, altında çentikli bir cetvel olan, üstünde güneş bulunan kemerli bir kapı.",
-        "text_site": "Gerçek bir kıyı sonsuz girintili çıkıntılı değil. Küçük bir ölçekte girinti çıkıntı duruyor, kıyı çizgisi de her gelgitle değişiyor, yani tek bir gerçek uzunluk yok. Yalnızca seçilen bir cetvel için bir uzunluk var. Hangi cetveli kullandığını söyle, bulmaca çözülür.",
+        "text_site": "Gerçek bir kıyı sonsuz girintili çıkıntılı değil. Küçük bir ölçekte girinti çıkıntı duruyor, kıyı çizgisi de her gelgitle değişiyor, yani tek bir gerçek uzunluk yok. Yalnızca seçilen bir cetvel için bir uzunluk var. Hangi cetveli kullandığını söyle, bulmaca çözülür. Çözüm bu kadar basit.",
         "text_ig": "Gerçek bir kıyının girinti çıkıntısı küçük bir ölçekte biter ve gelgitler onu kıpırdatıp durur. Yani tek bir gerçek uzunluk yok, seçilen cetvelin uzunluğu var."
       }
     ],

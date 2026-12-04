@@ -27,7 +27,8 @@ const CATEGORIES = [
   ['logic-language', 'Logic & Language', 'What happens when sentences turn back on themselves.'],
   ['identity-meaning', 'Identity & Meaning', 'What do "same", "real" and "possible" mean?'],
   ['choice-strategy', 'Choice & Strategy', 'Why choosing wisely is hard.'],
-  ['cosmos-time', 'Cosmos & Time', 'Why the universe and time seem to contradict themselves.']
+  ['cosmos-time', 'Cosmos & Time', 'Why the universe and time seem to contradict themselves.'],
+  ['life-nature', 'Life & Nature', 'Where living things refuse to follow the textbook.']
 ];
 const catSlug = (name) => CATEGORIES.find((c) => c[1] === name)?.[0];
 

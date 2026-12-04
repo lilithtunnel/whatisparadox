@@ -46,3 +46,10 @@ A card marked `yayında` must have: 7 frames, each with `svg` (viewBox 0 0 1080 
 2. Build command: leave empty or `npm run build`; deploy command: `npx wrangler deploy`. `wrangler.jsonc` runs the build itself before every deploy, because `dist/` is not committed (without it Wrangler stops with "assets.directory does not exist").
 3. The custom domain in `wrangler.jsonc` attaches on first deploy (domain and DNS are already in this Cloudflare account). If the dashboard shows a conflict, remove the empty placeholder DNS record it names, then redeploy.
 4. `www.whatisparadox.com` is not routed yet; decide on a redirect later.
+
+### Adding a new card (checklist)
+
+1. Add `content/cards/<slug>.json` and run `npm run check` (add `-- --strict` to check drafts too).
+2. Set `status` to `yayında` when it should go live.
+3. Run `npm run cards:status` — it reports live cards missing from `content/published.json` or `content/related.json`, and unknown or self-referencing slugs. `node scripts/card-status.mjs --fix` stamps the missing publish time (Istanbul time, now) and proposes three related cards from the same category; review the proposal and edit `related.json` by hand if you want better picks.
+4. Commit and push to `main`; Cloudflare builds and deploys.

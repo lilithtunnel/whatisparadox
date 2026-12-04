@@ -87,6 +87,14 @@
     {
       "title": "Measurement in Quantum Theory (Stanford Encyclopedia of Philosophy)",
       "url": "https://plato.stanford.edu/archives/spr2001/entries/qt-measurement/"
+    },
+    {
+      "title": "Collapse Theories (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    },
+    {
+      "title": "Philosophical Issues in Quantum Theory (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/qt-issues/"
     }
   ],
   "risk_notes_ref": "claude/kart/schrodinger-mpemba.rapor.md §Schrödinger (internal, never rendered)"

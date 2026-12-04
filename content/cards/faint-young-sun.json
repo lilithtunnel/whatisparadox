@@ -91,6 +91,18 @@
     {
       "title": "No climate paradox under the faint early Sun (Nature, 2010)",
       "url": "https://www.nature.com/articles/nature08955"
+    },
+    {
+      "title": "What a cake pan and hairspray taught us about Earth’s ancient atmosphere (PBS NewsHour)",
+      "url": "https://www.pbs.org/newshour/science/what-a-cake-pan-hairspray-taught-us-about-earths-ancient-atmosphere"
+    },
+    {
+      "title": "Habitability of the early Earth: Liquid water under a faint young Sun facilitated by strong tidal heating due to a closer Moon (arXiv)",
+      "url": "https://arxiv.org/abs/2007.03423"
+    },
+    {
+      "title": "Archean (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Archean"
     }
   ],
   "risk_notes_ref": "claude/kart/open-alti.rapor.md §Faint young Sun (internal, never rendered)"

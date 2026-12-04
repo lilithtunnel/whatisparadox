@@ -36,6 +36,13 @@ const TR_LIMITS = { site: [40, 50], ig: 30 };
 
 const SITE_EN = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
 const TR = SITE_EN.tr ?? null;
+// slug -> ISO datetime the card went live. Used for "New" labels, newest-first home grid, RSS, sitemap lastmod and JSON-LD.
+// A card missing here still builds; it is treated as the newest and a warning is printed.
+const publishedFile = join(ROOT, 'content/published.json');
+const PUBLISHED = existsSync(publishedFile) ? JSON.parse(readFileSync(publishedFile, 'utf8')) : {};
+const FILTER_MIN = 8; // the home page gets a search box once it lists at least this many paradoxes
+const NEW_HOURS = 36; // a card is "New" if it is among the newest NEW_MAX and within NEW_HOURS of the latest one
+const NEW_MAX = 6;
 const cardsDir = join(ROOT, 'content/cards');
 const cards = readdirSync(cardsDir)
   .filter((f) => f.endsWith('.json'))
@@ -47,6 +54,17 @@ const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const words = (s) => (String(s ?? '').match(/[\p{L}\p{N}][\p{L}\p{N}'’/.-]*/gu) ?? []).length;
 const isUrl = (u) => typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/.test(u);
+// Shorten text for meta descriptions: end at a sentence if one fits, else at a word, never mid-word.
+const clip = (s, max = 155) => {
+  s = String(s ?? '').replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  let end = -1;
+  for (const m of s.slice(0, max + 1).matchAll(/[.?!](?=\s|$)/g)) end = m.index + 1;
+  if (end >= 60) return s.slice(0, end);
+  const sp = s.lastIndexOf(' ', max - 1);
+  return s.slice(0, sp > 0 ? sp : max).replace(/[\s,;:—–-]+$/, '') + '…';
+};
+const ldJson = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 
 // ---------- schema validation (sema.md v0.2 §6) ----------
 // Visible text of an SVG, normalised, so we can check the baked-in text matches the source field.
@@ -212,7 +230,8 @@ const UI_EN = {
   randomBody: 'Picking one for you… {link} if nothing happens.', randomLink: 'Open the first paradox',
   all: 'All', categories: 'Categories', why: 'Why this badge?', whyWaiting: 'Waiting for the badge note.',
   sources: 'Sources', nextParadox: 'Next paradox', empty: 'Nothing here yet.', soon: 'The first paradox lands soon.',
-  badgeTitle: '{label} paradoxes', cardDesc: '{title}, explained simply.',
+  badgeTitle: '{label} paradoxes', cardDesc: '{title}, explained simply.', cardTitle: '{title}, explained simply',
+  search: 'Search paradoxes', noMatch: 'No paradox matches that.', newLabel: 'New',
   prev: '← Back', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
   prevAria: 'Previous frame', nextAria: 'Next frame'
 };
@@ -244,7 +263,7 @@ function useLang(lang) {
       works: TR.works ?? null,
       calendar: TR.calendar ?? null
     };
-    ui = { ...UI_EN, ...(TR.ui ?? {}) };
+    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', ...(TR.ui ?? {}) };
     CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: TR.categories?.[slug]?.name ?? key, blurb: TR.categories?.[slug]?.blurb ?? blurb }));
     visible = visibleTr;
   }
@@ -270,12 +289,13 @@ const ogUrl = (name) => existsSync(join(ROOT, 'public', 'og', `${name}.png`)) ? 
 const footer = () => {
   const links = [
     pageVisible(site.about) ? `<a href="${u('/about/')}">${esc(site.about.title)}</a>` : '',
-    SITE_EN.instagram ? `<a href="${esc(SITE_EN.instagram.url)}" rel="noopener">Instagram</a>` : ''
+    SITE_EN.instagram ? `<a href="${esc(SITE_EN.instagram.url)}" rel="noopener">Instagram</a>` : '',
+    !PREVIEW && LANG === 'en' ? '<a href="/feed.xml" type="application/rss+xml">RSS</a>' : ''
   ].filter(Boolean).join('');
   return `<footer class="foot"><span>WHAT IS PARADOX? · whatisparadox.com</span>${links ? `<span class="foot-links">${links}</span>` : ''}</footer>`;
 };
 
-const layout = ({ title, description, path, body, image }) => `<!doctype html>
+const layout = ({ title, description, path, body, image, jsonld }) => `<!doctype html>
 <html lang="${LANG}">
 <head>
 <meta charset="utf-8">
@@ -297,7 +317,8 @@ ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="can
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css">${!PREVIEW && LANG === 'en' ? `
+<link rel="alternate" type="application/rss+xml" title="WHAT IS PARADOX?" href="/feed.xml">` : ''}${jsonld && !PREVIEW ? `\n${ldJson(jsonld)}` : ''}
 </head>
 <body>
 ${PREVIEW ? '<div class="preview">PREVIEW BUILD · drafts visible · not for deploy</div>' : ''}
@@ -308,6 +329,7 @@ ${body}
 ${footer()}
 <script src="/deck.js" defer></script>
 <script src="/random.js" defer></script>
+<script src="/filter.js" defer></script>
 </body>
 </html>
 `;
@@ -330,6 +352,20 @@ const slotKey = (c) => {
   return m ? Number(m[1]) * 10 + (DAY[m[2]] ?? 0) : 999;
 };
 const bySlot = (list) => [...list].sort((a, b) => slotKey(a) - slotKey(b));
+// Publication order. A card without a recorded date counts as the newest.
+const UNKNOWN_TIME = 8.64e15;
+const pubTime = (c) => { const t = Date.parse(PUBLISHED[c.slug] ?? ''); return Number.isNaN(t) ? UNKNOWN_TIME : t; };
+const byNewest = (list) => [...list].sort((a, b) => pubTime(b) - pubTime(a) || slotKey(b) - slotKey(a));
+const newSlugs = (() => {
+  const known = byNewest(visibleEn.filter((c) => PUBLISHED[c.slug])).slice(0, NEW_MAX);
+  if (!known.length) return new Set();
+  return new Set(known.filter((c) => pubTime(known[0]) - pubTime(c) <= NEW_HOURS * 3600e3).map((c) => c.slug));
+})();
+if (!PREVIEW) {
+  const undated = visibleEn.filter((c) => !PUBLISHED[c.slug]).map((c) => c.slug);
+  if (undated.length) console.warn(`warning: no date in content/published.json for: ${undated.join(', ')} (treated as newest)`);
+}
+const newTag = (c) => (newSlugs.has(c.slug) ? `<span class="new">${esc(ui.newLabel)}</span>` : '');
 const thumb = (c) => (c.frames[0]?.svg ?? '')
   .replace(/ id="(art|text)"/g, '')
   .replace(/<g class="meta">[\s\S]*?<\/g>\s*/g, '')
@@ -337,9 +373,14 @@ const thumb = (c) => (c.frames[0]?.svg ?? '')
   .replace(/<path d="M\d+,112 L\d+,112"[^>]*\/>/g, '')
   .replace('viewBox="0 0 1080 1080"', 'viewBox="70 100 940 940"');
 const cardTile = (c) =>
-  `<li><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span>${badgePill(c.badge)}${
-    PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</a></li>`;
-const grid = (list) => `<ul class="grid">${bySlot(list).map(cardTile).join('')}</ul>`;
+  `<li data-q="${esc(`${c.title} ${catLabel(c.category)} ${site.badges[c.badge].label}`.toLowerCase())}" data-badge="${c.badge}"><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span><span class="tile-tags">${badgePill(c.badge)}${newTag(c)}${
+    PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</span></a></li>`;
+// Labels for filter.js (the search box is added by script, so pages without JavaScript simply show the full grid).
+const filterAttrs = () =>
+  ` data-filter data-l-search="${esc(ui.search)}" data-l-none="${esc(ui.noMatch)}" data-l-all="${esc(ui.all)}"${
+    BADGES.map((b) => ` data-l-${b}="${esc(site.badges[b].label)}"`).join('')}`;
+const grid = (list, { newest = false, filter = false } = {}) =>
+  `<ul class="grid"${filter ? filterAttrs() : ''}>${(newest ? byNewest(list) : bySlot(list)).map(cardTile).join('')}</ul>`;
 const slugList = () => visible.map((c) => c.slug).join(',');
 const randomButton = () =>
   visible.length ? `<p class="rand"><a class="btn" href="${u('/random/')}" data-random data-slugs="${slugList()}">${esc(ui.random)}</a></p>` : '';
@@ -376,12 +417,38 @@ function cardPage(c) {
 <details class="sources"><summary>${esc(ui.sources)} (${c.sources.length})</summary><ul>${sources}</ul></details>
 ${moreBlock(c)}
 </article>`;
+  // Search-friendly title and a description that ends on a sentence or word, never mid-word.
+  const lead = LANG === 'en' || TR?.ui?.cardDesc ? ui.cardDesc.replace('{title}', c.title) : '';
+  const description = clip(`${lead} ${c.frames[0]?.text_site ?? ''}`) || ui.cardDesc.replace('{title}', c.title);
+  const url = `${SITE_URL}${PFX}/p/${c.slug}/`;
+  const image = ogUrl(c.slug);
+  const published = PUBLISHED[c.slug];
+  const org = { '@type': 'Organization', name: 'WHAT IS PARADOX?', url: `${SITE_URL}/` };
   return layout({
-    title: `${c.title} · WHAT IS PARADOX?`,
-    description: c.frames[0]?.text_site ? c.frames[0].text_site.slice(0, 155) : ui.cardDesc.replace('{title}', c.title),
+    title: `${ui.cardTitle.replace('{title}', c.title)} · WHAT IS PARADOX?`,
+    description,
     path: `/p/${c.slug}/`,
     body,
-    image: ogUrl(c.slug)
+    image,
+    jsonld: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article', headline: c.title, description, inLanguage: LANG, url, mainEntityOfPage: url,
+          articleSection: catLabel(c.category), author: org, publisher: org,
+          ...(image ? { image: [image] } : {}),
+          ...(published ? { datePublished: published, dateModified: published } : {})
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'WHAT IS PARADOX?', item: `${SITE_URL}${PFX}/` },
+            { '@type': 'ListItem', position: 2, name: catLabel(c.category), item: `${SITE_URL}${PFX}/c/${catSlug(c.category)}/` },
+            { '@type': 'ListItem', position: 3, name: c.title, item: url }
+          ]
+        }
+      ]
+    }
   });
 }
 
@@ -423,8 +490,11 @@ function homePage() {
 ${visible.length ? '' : `<p class="soon">${esc(ui.soon)}</p>`}
 ${tabs('all')}
 ${randomButton()}
-${visible.length ? grid(visible) : ''}`;
-  return layout({ title: 'WHAT IS PARADOX?', description: site.tagline, path: '/', body });
+${visible.length ? grid(visible, { newest: true, filter: visible.length >= FILTER_MIN }) : ''}`;
+  return layout({
+    title: 'WHAT IS PARADOX?', description: site.tagline, path: '/', body,
+    jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'WHAT IS PARADOX?', url: `${SITE_URL}${PFX}/`, description: site.tagline, inLanguage: LANG }
+  });
 }
 
 function randomPage() {
@@ -471,7 +541,8 @@ const notFoundPage = () => layout({
   body: '<h1>Not found</h1><p>This page does not exist. <a href="/">Back to the start.</a></p>'
 });
 
-const css = `:root{--bg:#F6F3EC;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;--accent:#2F6F73;--accent2:#A8502F;color-scheme:light dark}
+const css = `html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{--bg:#F6F3EC;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;--accent:#2F6F73;--accent2:#A8502F;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#1b1a17;--fg:#e8e3d6;--mute:#9a9588;--line:#34322c;--accent:#7FB5B5;--accent2:#D9936F}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -521,6 +592,16 @@ figcaption{margin-top:.75rem}
 .tile .thumb{width:100%;max-width:none;margin:0;border:0;transition:opacity .15s}
 .tile:hover .thumb,.tile:focus-visible .thumb{opacity:.75}
 .tile-title{font:700 1.05rem/1.25 Georgia,"Times New Roman",serif;flex:1 1 auto}
+.tile-tags{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+.new{display:inline-block;font:700 .65rem/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 .35rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem .75rem;align-items:center;margin:1.25rem 0 0}
+.filter-q{flex:1 1 12rem;min-width:0;font:inherit;font-size:1rem;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.4rem .95rem}
+.filter-q:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{font:inherit;font-size:.85rem;color:var(--mute);background:transparent;border:1px solid var(--line);border-radius:999px;padding:.15rem .75rem;cursor:pointer}
+.chip:hover{color:var(--accent);border-color:var(--accent)}
+.chip[aria-pressed="true"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
+.filter-none{color:var(--mute);margin:1rem 0 0}
 .rand{margin:1.25rem 0 0}
 .btn{display:inline-block;text-decoration:none;color:var(--bg);background:var(--accent);border-radius:999px;padding:.4rem 1.1rem;font-size:.95rem}
 .btn:hover{filter:brightness(1.1)}
@@ -575,6 +656,7 @@ function renderSite() {
   if (pageVisible(site.calendar)) emit('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
   if (PREVIEW && LANG === 'en') for (const c of visible) emit(`ig/${c.slug}/index.html`, igPage(c));
   sitemapPaths[LANG] = ['/', ...BADGES.map((b) => `/${b}/`),
+    ...CATS.filter((c) => visible.some((v) => v.category === c.key)).map((c) => `/c/${c.slug}/`),
     ...(pageVisible(site.meaning) ? ['/meaning/'] : []), ...(pageVisible(site.versus) ? ['/versus/'] : []), ...(pageVisible(site.works) ? ['/works/'] : []), ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
     ...visible.map((c) => `/p/${c.slug}/`)].map(u);
 }
@@ -607,8 +689,24 @@ if (PREVIEW) {
 } else {
   const urls = [...sitemapPaths.en, ...sitemapPaths.tr];
   out('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+  const lastmod = (p) => {
+    const slug = /\/p\/([^/]+)\/$/.exec(p)?.[1];
+    return slug && PUBLISHED[slug] ? `<lastmod>${PUBLISHED[slug].slice(0, 10)}</lastmod>` : '';
+  };
   out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${
-    urls.map((p) => `  <url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
+    urls.map((p) => `  <url><loc>${SITE_URL}${p}</loc>${lastmod(p)}</url>`).join('\n')}\n</urlset>\n`);
+
+  // RSS feed (English): newest 50 cards, newest first.
+  const items = byNewest(visibleEn).slice(0, 50).map((c) => {
+    const t = PUBLISHED[c.slug];
+    const when = t ? new Date(t).toUTCString() : null;
+    const desc = clip(`${UI_EN.cardDesc.replace('{title}', c.title)} ${c.frames[0]?.text_site ?? ''}`, 300);
+    return `    <item>\n      <title>${esc(c.title)}</title>\n      <link>${SITE_URL}/p/${c.slug}/</link>\n      <guid isPermaLink="true">${SITE_URL}/p/${c.slug}/</guid>${
+      when ? `\n      <pubDate>${when}</pubDate>` : ''}\n      <category>${esc(c.category)}</category>\n      <description>${esc(desc)}</description>\n    </item>`;
+  }).join('\n');
+  const newest = visibleEn.map(pubTime).filter((t) => t < UNKNOWN_TIME);
+  out('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n    <title>WHAT IS PARADOX?</title>\n    <link>${SITE_URL}/</link>\n    <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>\n    <description>${esc(SITE_EN.tagline)}</description>\n    <language>en</language>${
+    newest.length ? `\n    <lastBuildDate>${new Date(Math.max(...newest)).toUTCString()}</lastBuildDate>` : ''}\n${items}\n  </channel>\n</rss>\n`);
 }
 const pub = join(ROOT, 'public');
 if (existsSync(pub)) cpSync(pub, DIST, { recursive: true });

@@ -326,6 +326,9 @@ ${PREVIEW ? '<meta name="robots" content="noindex, nofollow">' : `<link rel="can
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="application-name" content="What is Paradox?">
+<meta name="apple-mobile-web-app-title" content="What is Paradox?">
 <link rel="stylesheet" href="/style.css">${!PREVIEW && LANG === 'en' ? `
 <link rel="alternate" type="application/rss+xml" title="WHAT IS PARADOX?" href="/feed.xml">` : ''}${jsonld && !PREVIEW ? `\n${ldJson(jsonld)}` : ''}
 </head>

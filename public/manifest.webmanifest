@@ -1,0 +1,8 @@
+{
+  "name": "What is Paradox?",
+  "short_name": "What is Paradox?",
+  "description": "Every paradox, explained simply.",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [{ "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }]
+}

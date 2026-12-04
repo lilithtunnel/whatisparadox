@@ -288,7 +288,6 @@ const nav = () => {
     ...(pageVisible(site.meaning) ? [[u('/meaning/'), site.meaning.nav ?? site.meaning.title]] : []),
     ...(pageVisible(site.versus) ? [[u('/versus/'), site.versus.nav ?? site.versus.title]] : []),
     ...(pageVisible(site.works) ? [[u('/works/'), site.works.nav ?? site.works.title]] : []),
-    ...BADGES.map((b) => [u(`/${b}/`), site.badges[b].label]),
     ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : []),
   ];
   return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('') + '<!--LANGSWITCH-->';

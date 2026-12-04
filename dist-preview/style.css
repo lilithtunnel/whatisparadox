@@ -11,6 +11,7 @@ main{max-width:42rem;margin:0 auto;padding:.75rem 1.25rem 4rem}
 .top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:baseline;justify-content:space-between;max-width:42rem;margin:0 auto;padding:.75rem 1.25rem}
 .top nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.9rem}
 .top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--accent)}
+.langmenu{position:relative;display:inline-block}.langmenu summary{cursor:pointer;color:var(--mute);list-style:none}.langmenu summary::-webkit-details-marker{display:none}.langmenu summary:hover,.langmenu[open] summary{color:var(--accent)}.langmenu>div{position:absolute;right:0;top:1.6rem;z-index:5;display:flex;flex-direction:column;gap:.15rem;min-width:8rem;padding:.4rem .6rem;background:var(--bg);border:1px solid var(--line);border-radius:.5rem}.lang-item{color:var(--fg);text-decoration:none;padding:.15rem 0}.lang-item[aria-current]{color:var(--accent);font-weight:600}.lang-item.off{color:var(--mute)}.lang-item.off small{font-size:.75em}
 .brand{font:700 1.7rem Georgia,"Times New Roman",serif;text-decoration:none;letter-spacing:.08em}
 h1{font:700 2rem/1.2 Georgia,"Times New Roman",serif;margin:.3rem 0 .6rem}
 h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}

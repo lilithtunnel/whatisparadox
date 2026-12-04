@@ -546,7 +546,7 @@
         },
         {
           "title": "Bir bükülme daha",
-          "text": "Etimoloji bize bir sözcüğün nereden geldiğini söyler, bugün ne anlama geldiğini değil; Saturday Evening Post bunu hatırlatıyor. Yunanca sözcük görüşle ilgiliydi. Bugün bulmacalar mantıkla ilgili. Paradoksun komşularından nasıl ayrıldığını görmek istersen Karşılaştırma sayfasına bak.",
+          "text": "Etimoloji bize bir sözcüğün nereden geldiğini söyler, bugün ne anlama geldiğini değil; Saturday Evening Post bunu hatırlatıyor. Yunanca sözcük görüşle ilgiliydi. Bugün bulmacalar mantıkla ilgili. Paradoksun komşularından nasıl ayrıldığını görmek istersen Kıyas sayfasına bak.",
           "link": {
             "label": "Paradoks ve benzerleri",
             "url": "/tr/versus/"
@@ -589,7 +589,7 @@
       ]
     },
     "versus": {
-      "nav": "Karşılaştırma",
+      "nav": "Kıyas",
       "title": "Paradoks ve benzerleri",
       "paragraphs": [
         "Paradoks, yakınındaki bir avuç sözcükle karıştırılıyor. Burada paradoks, dikkatli akıl yürütmenin yanlış hissettiren, hatta kendiyle çelişen bir yere vardığı bulmaca demek. Bunlar insanların en çok sorduğu benzerler ve her birinin nasıl ayrıldığı.",

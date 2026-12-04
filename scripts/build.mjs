@@ -290,7 +290,6 @@ const nav = () => {
     ...(pageVisible(site.works) ? [[u('/works/'), site.works.nav ?? site.works.title]] : []),
     ...BADGES.map((b) => [u(`/${b}/`), site.badges[b].label]),
     ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : []),
-    ...(visible.length ? [[u('/random/'), ui.randomNav]] : [])
   ];
   return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('') + '<!--LANGSWITCH-->';
 };
@@ -586,6 +585,7 @@ main{max-width:42rem;margin:0 auto;padding:.75rem 1.25rem 4rem}
 .top{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:baseline;justify-content:space-between;max-width:42rem;margin:0 auto;padding:.75rem 1.25rem}
 .top nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.9rem}
 .top nav a{color:var(--mute);text-decoration:none}.top nav a:hover{color:var(--accent)}
+.langmenu{position:relative;display:inline-block}.langmenu summary{cursor:pointer;color:var(--mute);list-style:none}.langmenu summary::-webkit-details-marker{display:none}.langmenu summary:hover,.langmenu[open] summary{color:var(--accent)}.langmenu>div{position:absolute;right:0;top:1.6rem;z-index:5;display:flex;flex-direction:column;gap:.15rem;min-width:8rem;padding:.4rem .6rem;background:var(--bg);border:1px solid var(--line);border-radius:.5rem}.lang-item{color:var(--fg);text-decoration:none;padding:.15rem 0}.lang-item[aria-current]{color:var(--accent);font-weight:600}.lang-item.off{color:var(--mute)}.lang-item.off small{font-size:.75em}
 .brand{font:700 1.7rem Georgia,"Times New Roman",serif;text-decoration:none;letter-spacing:.08em}
 h1{font:700 2rem/1.2 Georgia,"Times New Roman",serif;margin:.3rem 0 .6rem}
 h2{font:700 1.1rem Georgia,"Times New Roman",serif;margin:2.5rem 0 .75rem}
@@ -717,15 +717,20 @@ for (const lang of langs) {
   for (const [rel, html] of pages[lang]) {
     const paired = rel.endsWith('index.html') && pages[other].has(rel);
     const path = '/' + rel.replace(/index\.html$/, '');
-    let switchLink = '';
     let hreflang = '';
-    if (paired) {
-      switchLink = `<a class="lang" href="${PREFIX[other]}${path}" hreflang="${other}" lang="${other}">${LANG_NAME[other]}</a>`;
-      if (!PREVIEW) {
-        hreflang = ['en', 'tr'].map((l) => `\n<link rel="alternate" hreflang="${l}" href="${SITE_URL}${PREFIX[l]}${path}">`).join('') +
-          `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}${path}">`;
-      }
+    if (paired && !PREVIEW) {
+      hreflang = ['en', 'tr'].map((l) => `\n<link rel="alternate" hreflang="${l}" href="${SITE_URL}${PREFIX[l]}${path}">`).join('') +
+        `\n<link rel="alternate" hreflang="x-default" href="${SITE_URL}${path}">`;
     }
+    // Language menu: current language marked, the other one linked to its counterpart page (or its home),
+    // or shown as "soon" while that language is not published.
+    const entry = (l) => {
+      if (l === lang) return `<span class="lang-item" aria-current="true">${LANG_NAME[l]}</span>`;
+      if (pages[l].size === 0) return `<span class="lang-item off" aria-disabled="true">${LANG_NAME[l]} <small>${lang === 'en' ? 'soon' : 'yakında'}</small></span>`;
+      const target = paired ? `${PREFIX[l]}${path}` : `${PREFIX[l]}/`;
+      return `<a class="lang-item" href="${target}" hreflang="${l}" lang="${l}">${LANG_NAME[l]}</a>`;
+    };
+    const switchLink = `<details class="langmenu"><summary>${lang === 'en' ? 'Language' : 'Dil'}</summary><div>${entry('en')}${entry('tr')}</div></details>`;
     out(`${lang === 'en' ? '' : 'tr/'}${rel}`, html.replace('<!--LANGSWITCH-->', () => switchLink).replace('<!--HREFLANG-->', () => hreflang));
   }
 }

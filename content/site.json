@@ -438,6 +438,10 @@
       "cosmos-time": {
         "name": "Evren ve Zaman",
         "blurb": "Evren ve zaman neden kendiyle çelişiyor gibi görünür."
+      },
+      "life-nature": {
+        "name": "Yaşam ve Doğa",
+        "blurb": "Canlılar ders kitabına uymadığında."
       }
     },
     "ui": {

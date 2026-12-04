@@ -40,6 +40,9 @@ const TR = SITE_EN.tr ?? null;
 // A card missing here still builds; it is treated as the newest and a warning is printed.
 const publishedFile = join(ROOT, 'content/published.json');
 const PUBLISHED = existsSync(publishedFile) ? JSON.parse(readFileSync(publishedFile, 'utf8')) : {};
+// slug -> up to 3 hand-picked related slugs. A card missing here gets neighbours from its own category instead.
+const relatedFile = join(ROOT, 'content/related.json');
+const RELATED = existsSync(relatedFile) ? JSON.parse(readFileSync(relatedFile, 'utf8')) : {};
 const FILTER_MIN = 8; // the home page gets a search box once it lists at least this many paradoxes
 const NEW_HOURS = 36; // a card is "New" if it is among the newest NEW_MAX and within NEW_HOURS of the latest one
 const NEW_MAX = 6;
@@ -231,9 +234,9 @@ const UI_EN = {
   all: 'All', categories: 'Categories', why: 'Why this badge?', whyWaiting: 'Waiting for the badge note.',
   sources: 'Sources', nextParadox: 'Next paradox', empty: 'Nothing here yet.', soon: 'The first paradox lands soon.',
   badgeTitle: '{label} paradoxes', cardDesc: '{title}, explained simply.', cardTitle: '{title}, explained simply',
-  search: 'Search paradoxes', noMatch: 'No paradox matches that.', newLabel: 'New',
+  search: 'Search paradoxes', noMatch: 'No paradox matches that.', newLabel: 'New', related: 'Related paradoxes', shareFrame: 'Share this frame', linkCopied: 'Link copied',
   prev: '← Back', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
-  prevAria: 'Previous frame', nextAria: 'Next frame'
+  prevAria: 'Back to previous frame', nextAria: 'Next frame'
 };
 const LANG_NAME = { en: 'English', tr: 'Türkçe' };
 let LANG = 'en';
@@ -263,7 +266,7 @@ function useLang(lang) {
       works: TR.works ?? null,
       calendar: TR.calendar ?? null
     };
-    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', ...(TR.ui ?? {}) };
+    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', related: 'İlgili paradokslar', shareFrame: 'Bu kareyi paylaş', linkCopied: 'Bağlantı kopyalandı', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', ...(TR.ui ?? {}) };
     CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: TR.categories?.[slug]?.name ?? key, blurb: TR.categories?.[slug]?.blurb ?? blurb }));
     visible = visibleTr;
   }
@@ -373,11 +376,11 @@ const thumb = (c) => (c.frames[0]?.svg ?? '')
   .replace(/<path d="M\d+,112 L\d+,112"[^>]*\/>/g, '')
   .replace('viewBox="0 0 1080 1080"', 'viewBox="70 100 940 940"');
 const cardTile = (c) =>
-  `<li data-q="${esc(`${c.title} ${catLabel(c.category)} ${site.badges[c.badge].label}`.toLowerCase())}" data-badge="${c.badge}"><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span><span class="tile-tags">${badgePill(c.badge)}${newTag(c)}${
+  `<li data-slug="${c.slug}" data-q="${esc(`${c.title} ${catLabel(c.category)} ${site.badges[c.badge].label}`.toLowerCase())}" data-badge="${c.badge}"><a class="tile" href="${u(`/p/${c.slug}/`)}"><span class="art thumb" aria-hidden="true">${thumb(c)}</span><span class="tile-title">${esc(c.title)}</span><span class="tile-tags">${badgePill(c.badge)}${newTag(c)}${
     PREVIEW && c.status !== 'yayında' ? ` <span class="draft">${esc(c.status)}</span>` : ''}</span></a></li>`;
 // Labels for filter.js (the search box is added by script, so pages without JavaScript simply show the full grid).
 const filterAttrs = () =>
-  ` data-filter data-l-search="${esc(ui.search)}" data-l-none="${esc(ui.noMatch)}" data-l-all="${esc(ui.all)}"${
+  ` data-filter data-index="${u('/search.json')}" data-l-search="${esc(ui.search)}" data-l-none="${esc(ui.noMatch)}" data-l-all="${esc(ui.all)}"${
     BADGES.map((b) => ` data-l-${b}="${esc(site.badges[b].label)}"`).join('')}`;
 const grid = (list, { newest = false, filter = false } = {}) =>
   `<ul class="grid"${filter ? filterAttrs() : ''}>${(newest ? byNewest(list) : bySlot(list)).map(cardTile).join('')}</ul>`;
@@ -388,15 +391,29 @@ const randomButton = () =>
 function frameHtml(f) {
   const n = f.n;
   if (!f.svg) {
-    return `<figure class="frame pending"><div class="art"><span>Frame ${n}<br>waiting for Athena</span></div><figcaption>${
+    return `<figure class="frame pending" id="frame-${n}"><div class="art"><span>Frame ${n}<br>waiting for Athena</span></div><figcaption>${
       f.text_site ? esc(f.text_site) : '<em>Text waiting for Hermes.</em>'}</figcaption></figure>`;
   }
-  return `<figure class="frame"><div class="art" role="img" aria-label="${esc(f.alt)}">${f.svg}</div><figcaption>${esc(f.text_site)}</figcaption></figure>`;
+  return `<figure class="frame" id="frame-${n}"><div class="art" role="img" aria-label="${esc(f.alt)}">${f.svg}</div><figcaption>${esc(f.text_site)}</figcaption></figure>`;
 }
 
 // Button labels for deck.js; English is built into the script, so English pages carry no extra attributes.
 const deckAttrs = () => LANG === 'en' ? '' :
-  ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-swipe="${esc(ui.swipe)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
+  ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-swipe="${esc(ui.swipe)}" data-l-share="${esc(ui.shareFrame)}" data-l-copied="${esc(ui.linkCopied)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
+
+// Related cards: the hand-picked ones that are live (2-3); if fewer than 2 are live, topped up with neighbours from the same category.
+function relatedCards(c) {
+  const pool = bySlot(visible).filter((v) => v.slug !== c.slug);
+  const picked = (RELATED[c.slug] ?? []).map((s) => pool.find((v) => v.slug === s)).filter(Boolean);
+  if (picked.length >= 2) return picked.slice(0, 3);
+  const same = pool.filter((v) => v.category === c.category && !picked.includes(v));
+  const after = same.filter((v) => slotKey(v) > slotKey(c));
+  return [...picked, ...after, ...same.filter((v) => !after.includes(v))].slice(0, 3);
+}
+const relatedBlock = (c) => {
+  const list = relatedCards(c);
+  return list.length ? `<section class="related"><h2>${esc(ui.related)}</h2><ul class="list">${list.map(cardRow).join('')}</ul></section>` : '';
+};
 
 function moreBlock(c) {
   const order = bySlot(visible);
@@ -415,6 +432,7 @@ function cardPage(c) {
 <div class="deck" data-deck${deckAttrs()}><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
 <aside class="why"><h2>${esc(ui.why)}</h2><p>${c.badge_reason ? esc(c.badge_reason) : `<em>${esc(ui.whyWaiting)}</em>`}</p></aside>
 <details class="sources"><summary>${esc(ui.sources)} (${c.sources.length})</summary><ul>${sources}</ul></details>
+${relatedBlock(c)}
 ${moreBlock(c)}
 </article>`;
   // Search-friendly title and a description that ends on a sentence or word, never mid-word.
@@ -534,12 +552,16 @@ const calendarExtra = () => {
   return rows ? `<ul class="list">${rows}</ul>` : '';
 };
 
-const notFoundPage = () => layout({
-  title: 'Not found · WHAT IS PARADOX?',
-  description: 'This page does not exist.',
-  path: '/404.html',
-  body: '<h1>Not found</h1><p>This page does not exist. <a href="/">Back to the start.</a></p>'
-});
+const notFoundPage = () => {
+  const latest = byNewest(visible).slice(0, 6);
+  const body = `<h1>Page not found</h1>
+<p class="blurb">That page does not exist, but there are plenty of paradoxes. Search for one, try a random one, or start with the newest.</p>
+<div data-find data-l-search="${esc(ui.search)}"></div>
+${randomButton()}
+${latest.length ? `<h2>Newest</h2><ul class="list">${latest.map(cardRow).join('')}</ul>` : ''}
+<p><a href="/">Back to the start</a></p>`;
+  return layout({ title: 'Not found · WHAT IS PARADOX?', description: 'This page does not exist.', path: '/404.html', body });
+};
 
 const css = `html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 :root{--bg:#F6F3EC;--fg:#1E1E1E;--mute:#6a665d;--line:#d8d3c6;--accent:#2F6F73;--accent2:#A8502F;color-scheme:light dark}
@@ -580,6 +602,10 @@ figcaption{margin-top:.75rem}
 .deck-bar button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--fg);border-radius:999px;padding:.3rem .7rem;cursor:pointer}
 .deck-bar button[disabled]{opacity:.35;cursor:default}.deck-bar button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .deck-bar [data-prev]{justify-self:start}.deck-bar [data-next]{justify-self:end}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.deck-share{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;margin:.25rem 0 0;max-width:min(100%,max(20rem,calc(100svh - 20rem)));font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.deck-share button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
+.deck-share button:hover{color:var(--accent);border-color:var(--accent)}
+.deck-status{color:var(--mute);overflow-wrap:anywhere}
 .deck.is-swipe .frames{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:.75rem 0}
 .deck.is-swipe .frames::-webkit-scrollbar{display:none}
 .deck.is-swipe .frame{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
@@ -603,6 +629,7 @@ figcaption{margin-top:.75rem}
 .chip[aria-pressed="true"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
 .filter-none{color:var(--mute);margin:1rem 0 0}
 .rand{margin:1.25rem 0 0}
+button.btn{border:0;cursor:pointer;font:inherit;font-size:.95rem}
 .btn{display:inline-block;text-decoration:none;color:var(--bg);background:var(--accent);border-radius:999px;padding:.4rem 1.1rem;font-size:.95rem}
 .btn:hover{filter:brightness(1.1)}
 .cols{display:grid;gap:2rem;margin-top:2rem}
@@ -641,6 +668,7 @@ const out = (rel, data) => {
 // Render every language into memory first, so each page can link to its counterpart (language switch + hreflang).
 const pages = { en: new Map(), tr: new Map() };
 const sitemapPaths = { en: [], tr: [] };
+const searchIndex = { en: {}, tr: {} }; // slug -> lower-cased card text, loaded by filter.js on first search
 function renderSite() {
   const emit = (rel, html) => pages[LANG].set(rel, html);
   emit('index.html', homePage());
@@ -649,6 +677,7 @@ function renderSite() {
   for (const b of BADGES) emit(`${b}/index.html`, badgePage(b));
   for (const c of CATS) if (visible.some((v) => v.category === c.key)) emit(`c/${c.slug}/index.html`, categoryPage(c));
   for (const c of visible) emit(`p/${c.slug}/index.html`, cardPage(c));
+  for (const c of visible) searchIndex[LANG][c.slug] = [...c.frames.map((f) => f.text_site), c.badge_reason].filter(Boolean).join(' ').replace(/\s+/g, ' ').toLowerCase();
   if (pageVisible(site.meaning)) emit('meaning/index.html', textPage('meaning', '/meaning/'));
   if (pageVisible(site.versus)) emit('versus/index.html', textPage('versus', '/versus/'));
   if (pageVisible(site.works)) emit('works/index.html', textPage('works', '/works/'));
@@ -683,6 +712,7 @@ for (const lang of langs) {
   }
 }
 out('style.css', css);
+for (const lang of langs) out(`${lang === 'en' ? '' : 'tr/'}search.json`, JSON.stringify(searchIndex[lang]));
 
 if (PREVIEW) {
   out('robots.txt', 'User-agent: *\nDisallow: /\n');

@@ -1,0 +1,131 @@
+{
+  "achilles-tortoise": [
+    "hilberts-hotel",
+    "galileos-paradox"
+  ],
+  "barber-paradox": [
+    "liar",
+    "pinocchio"
+  ],
+  "birthday-paradox": [
+    "friendship",
+    "monty-hall"
+  ],
+  "black-hole-information-paradox": [
+    "loschmidts-paradox",
+    "schrodingers-cat"
+  ],
+  "braess-paradox": [
+    "prisoners-dilemma",
+    "newcombs-paradox"
+  ],
+  "coastline-paradox": [
+    "galileos-paradox",
+    "hilberts-hotel"
+  ],
+  "coin-rotation-paradox": [
+    "twin-paradox",
+    "coastline-paradox"
+  ],
+  "faint-young-sun": [
+    "fermi-paradox",
+    "mpemba-effect"
+  ],
+  "fermi-paradox": [
+    "faint-young-sun",
+    "twin-paradox"
+  ],
+  "friendship": [
+    "birthday-paradox",
+    "simpsons-paradox"
+  ],
+  "galileos-paradox": [
+    "hilberts-hotel",
+    "achilles-tortoise"
+  ],
+  "grandfather-paradox": [
+    "twin-paradox",
+    "liar"
+  ],
+  "hilberts-hotel": [
+    "galileos-paradox",
+    "achilles-tortoise"
+  ],
+  "intentionally-blank-page": [
+    "liar",
+    "barber-paradox"
+  ],
+  "liar": [
+    "pinocchio",
+    "barber-paradox",
+    "intentionally-blank-page"
+  ],
+  "loschmidts-paradox": [
+    "black-hole-information-paradox",
+    "mpemba-effect"
+  ],
+  "monty-hall": [
+    "birthday-paradox",
+    "simpsons-paradox"
+  ],
+  "mpemba-effect": [
+    "loschmidts-paradox",
+    "faint-young-sun"
+  ],
+  "newcombs-paradox": [
+    "prisoners-dilemma",
+    "st-petersburg-paradox"
+  ],
+  "omnipotence-paradox": [
+    "liar",
+    "paradox-of-fiction"
+  ],
+  "paradox-of-fiction": [
+    "ship-of-theseus",
+    "omnipotence-paradox"
+  ],
+  "petos-paradox": [
+    "simpsons-paradox",
+    "friendship"
+  ],
+  "pinocchio": [
+    "liar",
+    "barber-paradox"
+  ],
+  "potato-paradox": [
+    "simpsons-paradox",
+    "birthday-paradox"
+  ],
+  "prisoners-dilemma": [
+    "newcombs-paradox",
+    "braess-paradox"
+  ],
+  "schrodingers-cat": [
+    "black-hole-information-paradox",
+    "twin-paradox"
+  ],
+  "ship-of-theseus": [
+    "sorites",
+    "paradox-of-fiction"
+  ],
+  "simpsons-paradox": [
+    "friendship",
+    "potato-paradox"
+  ],
+  "sorites": [
+    "ship-of-theseus",
+    "intentionally-blank-page"
+  ],
+  "st-petersburg-paradox": [
+    "newcombs-paradox",
+    "monty-hall"
+  ],
+  "twin-paradox": [
+    "grandfather-paradox",
+    "fermi-paradox"
+  ],
+  "unexpected-hanging": [
+    "liar",
+    "newcombs-paradox"
+  ]
+}

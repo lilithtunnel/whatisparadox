@@ -15,7 +15,8 @@
   var T = {
     prev: L.lPrev || '\u2190 Back', next: L.lNext || 'Next \u2192',
     scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view',
-    prevAria: L.lPrevAria || 'Previous frame', nextAria: L.lNextAria || 'Next frame'
+    prevAria: L.lPrevAria || 'Back to previous frame', nextAria: L.lNextAria || 'Next frame',
+    share: L.lShare || 'Share this frame', copied: L.lCopied || 'Link copied'
   };
   bar.innerHTML =
     '<button type="button" data-prev></button>' +
@@ -34,13 +35,25 @@
   var count = bar.querySelector('.deck-count');
   var modeBtn = bar.querySelector('[data-mode]');
 
+  // Each frame has an address: /p/<card>/#frame-4 opens the card on frame 4. The address bar follows the swipe,
+  // so copying the URL always points at the frame you are looking at.
+  function fromHash() {
+    var m = /^#frame-(\d+)$/.exec(location.hash);
+    return m ? Math.min(n, Math.max(1, parseInt(m[1], 10))) - 1 : 0;
+  }
+  var shown = 0;
   function idx() { return Math.max(0, Math.min(n - 1, Math.round(frames.scrollLeft / frames.clientWidth))); }
   function update() {
     var i = idx();
     count.textContent = (i + 1) + ' / ' + n;
     prev.disabled = i === 0;
     next.disabled = i === n - 1;
+    if (i !== shown && deck.classList.contains('is-swipe') && window.history && history.replaceState) {
+      shown = i;
+      try { history.replaceState(null, '', i === 0 ? location.pathname + location.search : '#frame-' + (i + 1)); } catch (e) {}
+    }
   }
+  function jump(i) { frames.scrollTo({ left: i * frames.clientWidth, behavior: 'auto' }); update(); }
   function go(i) {
     i = Math.max(0, Math.min(n - 1, i));
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -51,7 +64,7 @@
     prev.style.visibility = next.style.visibility = on ? 'visible' : 'hidden';
     modeBtn.textContent = on ? T.scroll : T.swipe;
     modeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
-    if (on) { frames.scrollLeft = 0; update(); }
+    if (on) { frames.scrollLeft = 0; shown = 0; update(); }
   }
 
   prev.addEventListener('click', function () { go(idx() - 1); });
@@ -68,6 +81,43 @@
   });
   modeBtn.addEventListener('click', function () { setSwipe(!deck.classList.contains('is-swipe')); });
 
+  // Share: a share sheet on touch devices, copy-link elsewhere. Only offered when the browser can do either.
+  var canShare = !!navigator.share && !!window.matchMedia && matchMedia('(pointer: coarse)').matches;
+  var canCopy = !!(navigator.clipboard && navigator.clipboard.writeText);
+  if (canShare || canCopy) {
+    var row = document.createElement('p');
+    row.className = 'deck-share';
+    var shareBtn = document.createElement('button');
+    shareBtn.type = 'button';
+    shareBtn.setAttribute('data-share', '');
+    shareBtn.textContent = T.share;
+    var status = document.createElement('span');
+    status.className = 'deck-status';
+    status.setAttribute('role', 'status');
+    row.appendChild(shareBtn);
+    row.appendChild(status);
+    deck.appendChild(row);
+    shareBtn.addEventListener('click', function () {
+      var i = deck.classList.contains('is-swipe') ? idx() : 0;
+      var url = location.origin + location.pathname + (i > 0 ? '#frame-' + (i + 1) : '');
+      var cap = items[i] && items[i].querySelector('figcaption');
+      var h1 = document.querySelector('h1');
+      if (canShare) {
+        navigator.share({ title: h1 ? h1.textContent : document.title, text: cap ? cap.textContent : '', url: url }).catch(function () {});
+      } else {
+        navigator.clipboard.writeText(url).then(
+          function () { status.textContent = T.copied; setTimeout(function () { status.textContent = ''; }, 2500); },
+          function () { status.textContent = url; }
+        );
+      }
+    });
+  }
+
   frames.setAttribute('tabindex', '0');
   setSwipe(true);
+  var start = fromHash();
+  if (start > 0) { shown = start; jump(start); }
+  window.addEventListener('hashchange', function () {
+    if (deck.classList.contains('is-swipe')) { shown = fromHash(); jump(shown); }
+  });
 })();

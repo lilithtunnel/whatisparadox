@@ -91,7 +91,7 @@
   ],
   "risk_notes_ref": "claude/kart/parti1.rapor.md §Voting (internal, never rendered)",
   "tr": {
-    "status": "taslak",
+    "status": "yayında",
     "title": "Oylama paradoksu",
     "badge_reason": "Döngü kanıtlanmış bir matematiksel gerçek: üç seçmen ve üç seçenekle çoğunluk tercihleri döngü oluşturabilir. Gerçek seçimlerde ne sıklıkla görüldüğü ise ayrı, ampirik bir soru.",
     "frames": [

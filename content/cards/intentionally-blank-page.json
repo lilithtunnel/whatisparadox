@@ -91,7 +91,7 @@
   ],
   "risk_notes_ref": "claude/kart/open-alti.rapor.md §Intentionally blank page (internal, never rendered)",
   "tr": {
-    "status": "taslak",
+    "status": "yayında",
     "title": "Bilerek boş bırakılmış sayfa",
     "badge_reason": "Uyarı, ancak “boş”un hiçbir şeyin basılmamış olması anlamına geldiği durumda kendiyle çelişir. Onu böyle okumak ya da “belge için içerik yok” diye okumak anlamla ilgili bir seçim, bu yüzden onu kesin olarak çözebilecek bir olgu yok.",
     "frames": [

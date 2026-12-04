@@ -95,7 +95,7 @@
   ],
   "risk_notes_ref": "claude/kart/liar.kaynak.md §8 (internal, never rendered)",
   "tr": {
-    "status": "taslak",
+    "status": "yayında",
     "title": "Yalancı paradoksu",
     "badge_reason": "Uzmanlar çeşitli çözümler önerdi, ama hiçbiri herkesçe kabul görmedi ve her biri bulmacanın daha güçlü bir sürümüyle karşılaşıyor.",
     "frames": [

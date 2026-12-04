@@ -95,7 +95,7 @@
   ],
   "risk_notes_ref": "claude/kart/parti1.rapor.md §Missing square (internal, never rendered)",
   "tr": {
-    "status": "taslak",
+    "status": "yayında",
     "title": "Kayıp kare bulmacası",
     "badge_reason": "Açıklama kesin: iki küçük üçgenin eğimleri farklı, bu yüzden uzun kenar bükülüyor ve alanlar bir kare kadar ayrışıyor. Tamamen anlaşılmış, yanıltıcı bir paradoks.",
     "frames": [

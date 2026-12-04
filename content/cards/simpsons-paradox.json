@@ -95,7 +95,7 @@
   ],
   "risk_notes_ref": "internal: /home/claude/out/simpson.rapor.md (never rendered)",
   "tr": {
-    "status": "taslak",
+    "status": "yayında",
     "title": "Simpson paradoksu",
     "badge_reason": "Sayıların neden tersine döndüğü tamamen anlaşılmış: genel oran, grup oranlarının ağırlıklı ortalamasıdır ve ağırlıklar farklıdır. Hangi tabloya güvenileceği yalnızca sayılara değil, verinin nasıl oluştuğuna bağlı; filozoflar bunun neden paradoks gibi geldiğini en iyi nasıl açıklayacaklarını hâlâ tartışıyor.",
     "frames": [

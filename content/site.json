@@ -396,7 +396,7 @@
     "privacy": "We only use your address to send these notes."
   },
   "tr": {
-    "enabled": false,
+    "enabled": true,
     "_note": "TASLAK, yalnızca önizleme. Yunus Emre onaylamadan enabled true yapılmaz. Metinler pilot (Monty Hall) için ton denemesidir.",
     "tagline": "Her paradoks, basitçe anlatıldı.",
     "intro": "Her paradoks için bir seferde tek fikir. Yedi küçük resim ve birkaç sade cümle.",

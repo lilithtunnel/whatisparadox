@@ -95,7 +95,7 @@
   ],
   "risk_notes_ref": "claude/kart/parti2.rapor.md §Ladder (internal, never rendered)",
   "tr": {
-    "status": "taslak",
+    "status": "yayında",
     "title": "Merdiven paradoksu",
     "badge_reason": "Çözüm standart özel görelilik: merdivenin sığıp sığmadığı çerçeveye bağlı, çünkü eşzamanlılık göreli. İki gözlemci de kendi ölçümleri konusunda haklı.",
     "frames": [

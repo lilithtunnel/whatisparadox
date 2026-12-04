@@ -23,6 +23,7 @@ h1{font-size:68px;line-height:1.1;margin:0;text-wrap:balance}
 
 def thumb(svg):
     svg = re.sub(r' id="(art|text)"', '', svg)
+    svg = re.sub(r'<g class="meta">[\s\S]*?</g>\s*', '', svg)
     svg = re.sub(r'<text[^>]*>(?:\d+ / \d+|\+)</text>', '', svg)
     svg = re.sub(r'<path d="M\d+,112 L\d+,112"[^>]*/>', '', svg)
     return svg.replace('viewBox="0 0 1080 1080"', 'viewBox="70 100 940 940"')

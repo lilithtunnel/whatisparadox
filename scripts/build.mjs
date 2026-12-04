@@ -332,6 +332,7 @@ const slotKey = (c) => {
 const bySlot = (list) => [...list].sort((a, b) => slotKey(a) - slotKey(b));
 const thumb = (c) => (c.frames[0]?.svg ?? '')
   .replace(/ id="(art|text)"/g, '')
+  .replace(/<g class="meta">[\s\S]*?<\/g>\s*/g, '')
   .replace(/<text[^>]*>(?:\d+ \/ \d+|\+)<\/text>/g, '')
   .replace(/<path d="M\d+,112 L\d+,112"[^>]*\/>/g, '')
   .replace('viewBox="0 0 1080 1080"', 'viewBox="70 100 940 940"');

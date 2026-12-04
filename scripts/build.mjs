@@ -46,6 +46,12 @@ const RELATED = existsSync(relatedFile) ? JSON.parse(readFileSync(relatedFile, '
 const FILTER_MIN = 8; // the home page gets a search box once it lists at least this many paradoxes
 const NEW_HOURS = 36; // a card is "New" if it is among the newest NEW_MAX and within NEW_HOURS of the latest one
 const NEW_MAX = 6;
+// Email list form. Dormant unless site.json "newsletter" has enabled:true and an https action URL.
+// When active, the form's origins are the only external hosts added to the CSP form-action directive.
+const NL = SITE_EN.newsletter ?? null;
+const NL_ON = !!(NL && NL.enabled && /^https:\/\//.test(NL.action ?? ''));
+if (NL && NL.enabled && !NL_ON) console.warn('WARNING: newsletter.enabled is true but newsletter.action is not an https URL; form left off');
+const nlOrigins = () => NL_ON ? [...new Set([new URL(NL.action).origin, ...(NL.form_origins ?? []).filter((o) => /^https:\/\/[^/\s]+$/.test(o))])] : [];
 const cardsDir = join(ROOT, 'content/cards');
 const cards = readdirSync(cardsDir)
   .filter((f) => f.endsWith('.json'))
@@ -503,12 +509,15 @@ function categoryPage(cat) {
   return layout({ title: `${cat.name} · WHAT IS PARADOX?`, description: cat.blurb, path: `/c/${cat.slug}/`, body });
 }
 
+const newsletterBlock = () => NL_ON && LANG === 'en' && !PREVIEW ? `<section class="nl" aria-labelledby="nl-h"><h2 id="nl-h">${esc(NL.title)}</h2><p>${esc(NL.text)}</p><form action="${esc(NL.action)}" method="post" target="_blank" rel="noopener"><label class="sr" for="nl-email">${esc(NL.label ?? 'Email address')}</label><input id="nl-email" type="email" name="email" required autocomplete="email" placeholder="${esc(NL.placeholder)}"><button class="btn" type="submit">${esc(NL.button)}</button></form>${NL.privacy ? `<p class="nl-note">${esc(NL.privacy)}</p>` : ''}</section>` : '';
+
 function homePage() {
   const body = `<section class="hero"><h1>${esc(site.tagline).replace(/, /, ',<br>')}</h1><p>${esc(site.intro).replace(/\. /, '.<br>')}</p></section>
 ${visible.length ? '' : `<p class="soon">${esc(ui.soon)}</p>`}
 ${tabs('all')}
 ${randomButton()}
-${visible.length ? grid(visible, { newest: true, filter: visible.length >= FILTER_MIN }) : ''}`;
+${visible.length ? grid(visible, { newest: true, filter: visible.length >= FILTER_MIN }) : ''}
+${newsletterBlock()}`;
   return layout({
     title: 'WHAT IS PARADOX?', description: site.tagline, path: '/', body,
     jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'WHAT IS PARADOX?', url: `${SITE_URL}${PFX}/`, description: site.tagline, inLanguage: LANG }
@@ -602,6 +611,14 @@ figcaption{margin-top:.75rem}
 .deck-bar button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--fg);border-radius:999px;padding:.3rem .7rem;cursor:pointer}
 .deck-bar button[disabled]{opacity:.35;cursor:default}.deck-bar button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
 .deck-bar [data-prev]{justify-self:start}.deck-bar [data-next]{justify-self:end}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nl{margin:3rem 0 1rem;padding-top:1.5rem;border-top:1px solid var(--line);max-width:34rem}
+.nl h2{margin:0 0 .4rem;font-size:1.25rem}
+.nl p{margin:.25rem 0 .75rem}
+.nl form{display:flex;flex-wrap:wrap;gap:.5rem}
+.nl input[type=email]{flex:1 1 14rem;min-width:0;font:inherit;font-size:1rem;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem}
+.nl input[type=email]:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+.nl-note{font:400 .8rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--mute)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .deck-share{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .75rem;margin:.25rem 0 0;max-width:min(100%,max(20rem,calc(100svh - 20rem)));font:400 .85rem system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .deck-share button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
 .deck-share button:hover{color:var(--accent);border-color:var(--accent)}
@@ -740,4 +757,11 @@ if (PREVIEW) {
 }
 const pub = join(ROOT, 'public');
 if (existsSync(pub)) cpSync(pub, DIST, { recursive: true });
+if (nlOrigins().length) {
+  const hf = join(DIST, '_headers');
+  const cur = readFileSync(hf, 'utf8');
+  if (!cur.includes("form-action 'none'")) throw new Error("newsletter enabled but _headers has no form-action 'none' to extend");
+  writeFileSync(hf, cur.replace("form-action 'none'", `form-action ${nlOrigins().join(' ')}`));
+  console.log(`newsletter form on; CSP form-action: ${nlOrigins().join(' ')}`);
+}
 console.log(`${DIST.split('/').pop()}/ written`);

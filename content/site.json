@@ -382,5 +382,17 @@
         "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
       }
     ]
+  },
+  "newsletter": {
+    "enabled": false,
+    "_note": "Dormant. To switch on: set enabled to true and fill in action (the subscribe URL from your email provider, https only). If the provider redirects through other hosts after submit, list them in form_origins. Copy below is a DRAFT for Yunus Emre to approve.",
+    "action": "",
+    "form_origins": [],
+    "title": "One paradox, in your inbox",
+    "text": "A short note when new paradoxes go up. No spam. Leave any time.",
+    "placeholder": "Your email",
+    "button": "Subscribe",
+    "label": "Email address",
+    "privacy": "We only use your address to send these notes."
   }
 }

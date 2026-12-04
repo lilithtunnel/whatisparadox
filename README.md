@@ -53,3 +53,8 @@ A card marked `yayında` must have: 7 frames, each with `svg` (viewBox 0 0 1080 
 2. Set `status` to `yayında` when it should go live.
 3. Run `npm run cards:status` — it reports live cards missing from `content/published.json` or `content/related.json`, and unknown or self-referencing slugs. `node scripts/card-status.mjs --fix` stamps the missing publish time (Istanbul time, now) and proposes three related cards from the same category; review the proposal and edit `related.json` by hand if you want better picks.
 4. Commit and push to `main`; Cloudflare builds and deploys.
+
+### Email list (dormant)
+
+`content/site.json` has a `newsletter` block with `enabled: false`. While it is off, nothing appears on the site and the CSP stays `form-action 'none'`. To switch it on: create the list at an email provider (for example Buttondown), put the provider's subscribe URL (https only) in `action`, set `enabled` to `true`, review the draft copy, and push. The build then adds a signup form under the home grid and widens the CSP `form-action` to that URL's origin only (plus anything listed in `form_origins`, if the provider redirects elsewhere after submit). English home page only.
+

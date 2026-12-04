@@ -284,13 +284,13 @@ const catLabel = (key) => CATS.find((c) => c.key === key)?.name ?? key;
 const pageVisible = (p) => !!p && (PREVIEW || !p.draft);
 const nav = () => {
   const items = [
-    ...BADGES.map((b) => [u(`/${b}/`), site.badges[b].label]),
-    ...(visible.length ? [[u('/random/'), ui.randomNav]] : []),
+    ...(pageVisible(site.about) ? [[u('/about/'), site.about.title]] : []),
     ...(pageVisible(site.meaning) ? [[u('/meaning/'), site.meaning.nav ?? site.meaning.title]] : []),
     ...(pageVisible(site.versus) ? [[u('/versus/'), site.versus.nav ?? site.versus.title]] : []),
     ...(pageVisible(site.works) ? [[u('/works/'), site.works.nav ?? site.works.title]] : []),
-    ...(pageVisible(site.about) ? [[u('/about/'), site.about.title]] : []),
-    ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : [])
+    ...BADGES.map((b) => [u(`/${b}/`), site.badges[b].label]),
+    ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : []),
+    ...(visible.length ? [[u('/random/'), ui.randomNav]] : [])
   ];
   return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('') + '<!--LANGSWITCH-->';
 };

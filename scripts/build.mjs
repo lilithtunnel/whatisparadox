@@ -239,6 +239,7 @@ function useLang(lang) {
       intro: TR.intro,
       badges: Object.fromEntries(BADGES.map((b) => [b, { ...SITE_EN.badges[b], ...TR.badges[b] }])),
       about: TR.about ?? null,
+      versus: TR.versus ?? null,
       calendar: TR.calendar ?? null
     };
     ui = { ...UI_EN, ...(TR.ui ?? {}) };
@@ -254,6 +255,7 @@ const nav = () => {
   const items = [
     ...BADGES.map((b) => [u(`/${b}/`), site.badges[b].label]),
     ...(visible.length ? [[u('/random/'), ui.randomNav]] : []),
+    ...(pageVisible(site.versus) ? [[u('/versus/'), site.versus.nav ?? site.versus.title]] : []),
     ...(pageVisible(site.about) ? [[u('/about/'), site.about.title]] : []),
     ...(pageVisible(site.calendar) ? [[u('/calendar/'), site.calendar.title]] : [])
   ];
@@ -432,11 +434,19 @@ function badgePage(b) {
   return layout({ title: `${ui.badgeTitle.replace('{label}', site.badges[b].label)} · WHAT IS PARADOX?`, description: site.badges[b].blurb, path: `/${b}/`, body });
 }
 
+const seeLink = (s) => {
+  const c = s.see && visible.find((v) => v.slug === s.see);
+  return c ? `<p class="see"><a href="${u(`/p/${c.slug}/`)}">${esc(c.title)}</a> ${badgePill(c.badge)}</p>` : '';
+};
+const textSources = (p) => p.sources?.length
+  ? `<details class="sources"><summary>${esc(ui.sources)} (${p.sources.length})</summary><ul>${p.sources.map((s) => `<li><a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.title)}</a></li>`).join('')}</ul></details>`
+  : '';
+
 function textPage(key, path, extra = '') {
   const p = site[key];
   const body = `<h1>${esc(p.title)}</h1>${PREVIEW && p.draft ? `<p class="draft-note">${esc(p.note)}</p>` : ''}${
     p.paragraphs.map((t) => `<p>${esc(t)}</p>`).join('')}${
-    (p.sections || []).map((s) => `<h2>${esc(s.title)}</h2><p>${esc(s.text)}${s.link ? `<a href="${esc(s.link.url)}" rel="noopener">${esc(s.link.label)}</a>` : ''}</p>`).join('')}${extra}`;
+    (p.sections || []).map((s) => `<h2>${esc(s.title)}</h2><p>${esc(s.text)}${s.link ? `<a href="${esc(s.link.url)}" rel="noopener">${esc(s.link.label)}</a>` : ''}</p>${seeLink(s)}`).join('')}${extra}${textSources(p)}`;
   return layout({ title: `${p.title} · WHAT IS PARADOX?`, description: p.paragraphs[0], path, body });
 }
 
@@ -480,6 +490,7 @@ figcaption{margin-top:.75rem}
 .why{border-left:3px solid var(--accent);padding:.25rem 0 .25rem 1rem;margin-top:2rem}.why h2{margin-top:0}
 .pill svg{width:.72em;height:.72em;vertical-align:-.06em}
 .sources{margin-top:2.5rem}.sources summary{font:700 1.1rem Georgia,"Times New Roman",serif;cursor:pointer}
+.see{margin:-.4rem 0 0;font-size:.9rem;color:var(--mute)}.see a{color:var(--accent)}
 .more{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid var(--line)}
 .more-label{margin:0 0 .4rem;color:var(--mute);font-size:.85rem}
 .more-next{display:flex;gap:.75rem;align-items:baseline;flex-wrap:wrap;text-decoration:none;font-size:1.15rem}.more-next:hover .row-title{color:var(--accent)}
@@ -548,11 +559,12 @@ function renderSite() {
   for (const b of BADGES) emit(`${b}/index.html`, badgePage(b));
   for (const c of CATS) if (visible.some((v) => v.category === c.key)) emit(`c/${c.slug}/index.html`, categoryPage(c));
   for (const c of visible) emit(`p/${c.slug}/index.html`, cardPage(c));
+  if (pageVisible(site.versus)) emit('versus/index.html', textPage('versus', '/versus/'));
   if (pageVisible(site.about)) emit('about/index.html', textPage('about', '/about/'));
   if (pageVisible(site.calendar)) emit('calendar/index.html', textPage('calendar', '/calendar/', calendarExtra()));
   if (PREVIEW && LANG === 'en') for (const c of visible) emit(`ig/${c.slug}/index.html`, igPage(c));
   sitemapPaths[LANG] = ['/', ...BADGES.map((b) => `/${b}/`),
-    ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
+    ...(pageVisible(site.versus) ? ['/versus/'] : []), ...(pageVisible(site.about) ? ['/about/'] : []), ...(pageVisible(site.calendar) ? ['/calendar/'] : []),
     ...visible.map((c) => `/p/${c.slug}/`)].map(u);
 }
 const langs = trActive ? ['en', 'tr'] : ['en'];

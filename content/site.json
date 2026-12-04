@@ -70,5 +70,99 @@
   "instagram": {
     "handle": "whatisparadox",
     "url": "https://www.instagram.com/whatisparadox/"
+  },
+  "versus": {
+    "nav": "Versus",
+    "title": "Paradox versus its look-alikes",
+    "paragraphs": [
+      "Paradox gets mixed up with a handful of nearby words. Here, a paradox is a puzzle where careful reasoning ends up somewhere that feels wrong, or even self-contradictory. These are the look-alikes people ask about most, and how each one differs.",
+      "One more thing: writers also use \"paradox\" for a striking phrase like \"less is more\". This site mostly covers the puzzle kind."
+    ],
+    "sections": [
+      {
+        "title": "Paradox vs. contradiction",
+        "text": "A contradiction cannot be true: a square circle, or a statement that is true and false at once. A paradox only seems to contradict itself. Look closer and it may turn out to be true, or the reasoning may hide a mistake, or experts may still be arguing about it.",
+        "see": "liar"
+      },
+      {
+        "title": "Paradox vs. oxymoron",
+        "text": "An oxymoron squeezes two opposite words together, like \"deafening silence\" or \"jumbo shrimp\". The clash is between words, and the phrase is usually just a figure of speech. A paradox clashes at the level of ideas: a whole statement or argument that seems impossible, and that you have to work out."
+      },
+      {
+        "title": "Paradox vs. dilemma",
+        "text": "A dilemma is a hard choice between two options, and neither is clearly good. Nothing in it breaks logic; it is just painful to choose. A paradox is about logic itself: the reasoning looks sound, and the answer still looks impossible.",
+        "see": "prisoners-dilemma"
+      },
+      {
+        "title": "Paradox vs. irony",
+        "text": "Irony is a gap between what you expect and what happens, or between what is said and what is meant. A fire station burning down is ironic, but nothing about it is illogical. A paradox is about ideas that seem to clash, not about events that surprise you."
+      },
+      {
+        "title": "Paradox vs. antithesis",
+        "text": "Antithesis sets two opposite ideas side by side in a balanced phrase, like \"to err is human, to forgive divine\". The contrast is on purpose, and nothing in it breaks logic. In a paradox the opposites seem to cancel each other out, and that is the puzzle."
+      },
+      {
+        "title": "Paradox vs. juxtaposition",
+        "text": "Juxtaposition simply places two things next to each other so you compare them, like a palace beside a slum. The two things do not have to be opposites, and nothing has to contradict. A paradox needs a clash that looks impossible; juxtaposition is one way writers set that up."
+      },
+      {
+        "title": "Paradox vs. dichotomy",
+        "text": "A dichotomy splits something into two strongly contrasted parts that do not overlap, such as red and not red. It is a way of sorting, and it contradicts nothing. People also use the word for any puzzling split, and some dictionaries list paradox as a similar word, which is why the two get mixed up."
+      },
+      {
+        "title": "Paradox vs. paradigm",
+        "text": "Paradigm only sounds like paradox. It comes from a Greek word for pattern, and in science it means the set of theories and methods a field works within. Paradox comes from Greek for contrary to opinion. One is a framework; the other is a puzzle."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Paradox (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Paradox"
+      },
+      {
+        "title": "Paradox (literature) (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Paradox_(literature)"
+      },
+      {
+        "title": "Dilemma (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Dilemma"
+      },
+      {
+        "title": "Paradigm (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Paradigm"
+      },
+      {
+        "title": "Oxymoron (Grammarly)",
+        "url": "https://www.grammarly.com/blog/oxymoron/"
+      },
+      {
+        "title": "Paradox vs Contradiction (ProWritingAid)",
+        "url": "https://prowritingaid.com/paradox-vs-contradiction"
+      },
+      {
+        "title": "Contradiction and Paradox (Ligonier)",
+        "url": "https://learn.ligonier.org/podcasts/simply-put/contradiction-and-paradox"
+      },
+      {
+        "title": "Paradox (StudySmarter)",
+        "url": "https://www.studysmarter.co.uk/explanations/english/lexis-and-semantics/paradox"
+      },
+      {
+        "title": "Juxtaposition, paradox, and irony (Fiveable)",
+        "url": "https://fiveable.me/ap-lit/unit-8/juxtaposition-paradox-irony-poetry/study-guide/phq47azle7xu4ut5ukpr"
+      },
+      {
+        "title": "Dichotomy (World Wide Words)",
+        "url": "https://www.worldwidewords.org/qa/qa-dic1.htm"
+      },
+      {
+        "title": "Dichotomy (Merriam-Webster Thesaurus)",
+        "url": "https://www.merriam-webster.com/thesaurus/dichotomy"
+      },
+      {
+        "title": "Paradox in physics, the consistency of inconsistency (arXiv)",
+        "url": "https://arxiv.org/pdf/0812.2541"
+      }
+    ]
   }
 }

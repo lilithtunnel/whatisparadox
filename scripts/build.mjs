@@ -32,8 +32,9 @@ const CATEGORIES = [
 ];
 const catSlug = (name) => CATEGORIES.find((c) => c[1] === name)?.[0];
 
-// Word limits per language (Yunus Emre kept the Turkish site text at 40-50 words, 4 Dec 2026).
-const TR_LIMITS = { site: [40, 50], ig: 30 };
+// Word limits per language. Turkish site text is 20-50 words (Yunus Emre, 7 Dec 2026): Turkish needs fewer words than
+// English for the same content, and the earlier 40-word floor was being met with filler sentences.
+const TR_LIMITS = { site: [20, 50], ig: 30 };
 
 const SITE_EN = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
 const TR = SITE_EN.tr ?? null;

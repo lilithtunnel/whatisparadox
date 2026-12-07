@@ -35,7 +35,7 @@ English is the only live language. The build already supports an optional Turkis
 - Card: optional `tr` block in `content/cards/<slug>.json`: `status`, `title`, `badge_reason`, `frames[7]` (`alt`, `text_site`, `text_ig`, optional `svg_ig`), `engagement` (`question`, `alt`, optional `svg_ig`), `ig_caption`, optional `hashtags`. Art (`svg`), sources, badge, category and slot are shared with the English record.
 - Site: optional `tr` block in `content/site.json`: `enabled`, `tagline`, `intro`, `badges` (label, blurb), `categories` (name, blurb per slug), optional `ui` strings, optional `about` / `calendar`.
 - Production shows `/tr/...` only when `site.tr.enabled` is true and the card and its `tr.status` are both `yayında`. Preview shows every card that has a `tr` block.
-- Turkish word limits are in `TR_LIMITS` in `scripts/build.mjs` (proposal: same as English, 40-50 site / 30 Instagram); to be confirmed.
+- Turkish word limits are in `TR_LIMITS` in `scripts/build.mjs`: 20-50 words for site text, at most 30 for Instagram. The 40-50 rule below is for English.
 - English and Turkish pages link to each other (language switch, `hreflang`) only where both exist.
 
 ## Publish gate

@@ -23,6 +23,10 @@ Schema and rules: `claude/sema.md` in the "What is Paradox?" Project (the Projec
 ## Instagram export
 `npm install --no-save @resvg/resvg-js` once, then `npm run export:ig` (all published cards) or `npm run export:ig -- monty-hall liar`. Writes 1080×1350 PNGs and `caption.txt` per card to `ig-export/` (git-ignored). The renderer is deliberately not a project dependency, so the Cloudflare build is unaffected. Fonts: Georgia, then Gelasio.
 
+## Stop-motion
+- Site: the build writes `/p/<slug>/motion.svg` (and `/tr/p/<slug>/motion.svg`) for every card whose frames all have art. It is one self-playing SVG, CSS animation only, no script: each frame is held 3.5 s, then cut hard to the next, and while it is held the drawing "boils" between three tiny poses at 6 per second, like hand-made stop-motion. `deck.js` adds a "▶ Play as stop-motion" button under the deck that swaps the swipe frames for it; "■ Stop" brings the deck back. Timing and poses live in `scripts/motion.mjs`.
+- Video: `npm install --no-save @resvg/resvg-js` once and have `ffmpeg` on PATH, then `npm run export:video` (all published cards), `npm run export:video -- monty-hall liar`, or `-- --lang=tr` for the Turkish frames. Writes a 1080×1350, 30 fps, silent H.264 `<slug>.mp4` per card to `ig-export/<slug>/` from the Instagram frames (`svg_ig`, 7 frames + the engagement frame, which stays 1.5 s longer). Same timing and poses as the site.
+
 ## Commands
 - `npm run check` — validate only
 - `npm run build` — production build: only `status: "yayında"` cards, fails if any is incomplete

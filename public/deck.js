@@ -16,7 +16,8 @@
     prev: L.lPrev || '\u2190 Back', next: L.lNext || 'Next \u2192',
     scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view', random: L.lRandom || 'Random \u2933',
     prevAria: L.lPrevAria || 'Back to previous frame', nextAria: L.lNextAria || 'Next frame',
-    share: L.lShare || 'Share this frame', copied: L.lCopied || 'Link copied'
+    share: L.lShare || 'Share this frame', copied: L.lCopied || 'Link copied',
+    play: L.lPlay || '▶ Play as stop-motion', stop: L.lStop || '■ Stop'
   };
   bar.innerHTML =
     '<button type="button" data-prev></button>' +
@@ -80,7 +81,7 @@
   frames.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
   document.addEventListener('keydown', function (e) {
-    if (!deck.classList.contains('is-swipe')) return;
+    if (!deck.classList.contains('is-swipe') || deck.classList.contains('is-playing')) return;
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
     var t = e.target;
     if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
@@ -99,9 +100,42 @@
   // Share: a share sheet on touch devices, copy-link elsewhere. Only offered when the browser can do either.
   var canShare = !!navigator.share && !!window.matchMedia && matchMedia('(pointer: coarse)').matches;
   var canCopy = !!(navigator.clipboard && navigator.clipboard.writeText);
+  var row = document.createElement('p');
+  row.className = 'deck-share';
+
+  // Stop-motion: the build writes /p/<card>/motion.svg (all frames, self-playing). Play swaps the deck for it.
+  if (deck.dataset.motion) {
+    var playBtn = document.createElement('button');
+    playBtn.type = 'button';
+    playBtn.setAttribute('data-play', '');
+    playBtn.setAttribute('aria-pressed', 'false');
+    playBtn.textContent = T.play;
+    row.appendChild(playBtn);
+    var stage = null;
+    playBtn.addEventListener('click', function () {
+      var on = !deck.classList.contains('is-playing');
+      if (on) {
+        stage = document.createElement('div');
+        stage.className = 'art motion';
+        var img = document.createElement('img');
+        // A fresh fragment makes the browser start a new SVG document (frame 1) without refetching the file.
+        img.src = deck.dataset.motion + '#t' + Date.now();
+        img.alt = L.lMotion || '';
+        img.width = 1080;
+        img.height = 1080;
+        stage.appendChild(img);
+        deck.insertBefore(stage, frames);
+      } else if (stage) {
+        stage.remove();
+        stage = null;
+      }
+      deck.classList.toggle('is-playing', on);
+      playBtn.textContent = on ? T.stop : T.play;
+      playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
   if (canShare || canCopy) {
-    var row = document.createElement('p');
-    row.className = 'deck-share';
     var shareBtn = document.createElement('button');
     shareBtn.type = 'button';
     shareBtn.setAttribute('data-share', '');
@@ -111,9 +145,8 @@
     status.setAttribute('role', 'status');
     row.appendChild(shareBtn);
     row.appendChild(status);
-    deck.appendChild(row);
     shareBtn.addEventListener('click', function () {
-      var i = deck.classList.contains('is-swipe') ? idx() : 0;
+      var i = deck.classList.contains('is-swipe') && !deck.classList.contains('is-playing') ? idx() : 0;
       var url = location.origin + location.pathname + (i > 0 ? '#frame-' + (i + 1) : '');
       var cap = items[i] && items[i].querySelector('figcaption');
       var h1 = document.querySelector('h1');
@@ -127,6 +160,8 @@
       }
     });
   }
+
+  if (row.firstChild) deck.appendChild(row);
 
   frames.setAttribute('tabindex', '0');
   setSwipe(true);

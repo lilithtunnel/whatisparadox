@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { motionSvg } from './motion.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1' || process.argv.includes('--preview');
@@ -244,7 +245,8 @@ const UI_EN = {
   badgeTitle: '{label} paradoxes', cardDesc: '{title}, explained simply.', cardTitle: '{title}, explained simply',
   search: 'Search paradoxes', noMatch: 'No paradox matches that.', newLabel: 'New', related: 'Related paradoxes', shareFrame: 'Share this frame', linkCopied: 'Link copied',
   prev: '← Back', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
-  prevAria: 'Back to previous frame', nextAria: 'Next frame'
+  prevAria: 'Back to previous frame', nextAria: 'Next frame',
+  play: '▶ Play as stop-motion', stop: '■ Stop', motionLabel: '{title}: all seven frames played as a stop-motion loop.'
 };
 const LANG_NAME = { en: 'English', tr: 'Türkçe' };
 let LANG = 'en';
@@ -274,7 +276,7 @@ function useLang(lang) {
       works: TR.works ?? null,
       calendar: TR.calendar ?? null
     };
-    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', related: 'İlgili paradokslar', shareFrame: 'Bu kareyi paylaş', linkCopied: 'Bağlantı kopyalandı', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', ...(TR.ui ?? {}) };
+    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', related: 'İlgili paradokslar', shareFrame: 'Bu kareyi paylaş', linkCopied: 'Bağlantı kopyalandı', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', play: '▶ Stop-motion olarak oynat', stop: '■ Durdur', motionLabel: '{title}: yedi kare stop-motion döngüsü olarak oynuyor.', ...(TR.ui ?? {}) };
     CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: TR.categories?.[slug]?.name ?? key, blurb: TR.categories?.[slug]?.blurb ?? blurb }));
     visible = visibleTr;
   }
@@ -407,6 +409,12 @@ function frameHtml(f) {
 }
 
 // Button labels for deck.js; English is built into the script, so English pages carry no extra attributes.
+// Stop-motion file exists only when every frame has art; deck.js offers Play only when data-motion is set.
+const hasMotion = (c) => c.frames.length > 1 && c.frames.every((f) => f.svg);
+const motionAttrs = (c) => hasMotion(c)
+  ? ` data-motion="${u(`/p/${c.slug}/motion.svg`)}" data-l-motion="${esc(ui.motionLabel.replace('{title}', c.title))}"${
+    LANG === 'en' ? '' : ` data-l-play="${esc(ui.play)}" data-l-stop="${esc(ui.stop)}"`}`
+  : '';
 const deckAttrs = () => LANG === 'en' ? '' :
   ` data-l-prev="${esc(ui.prev)}" data-l-next="${esc(ui.next)}" data-l-scroll="${esc(ui.scroll)}" data-l-random="${esc(ui.randomNav)} ⤳" data-l-swipe="${esc(ui.swipe)}" data-l-share="${esc(ui.shareFrame)}" data-l-copied="${esc(ui.linkCopied)}" data-l-prev-aria="${esc(ui.prevAria)}" data-l-next-aria="${esc(ui.nextAria)}"`;
 
@@ -438,7 +446,7 @@ function cardPage(c) {
   const body = `<article>
 <p class="meta">${badgePill(c.badge)} <a class="cat" href="${u(`/c/${catSlug(c.category)}/`)}">${esc(catLabel(c.category))}</a>${PREVIEW && LANG === 'en' ? ` <span class="draft">${esc(c.status)}</span> <a class="cat" href="/ig/${c.slug}/">Instagram preview</a>` : (PREVIEW ? ` <span class="draft">${esc(c.tr?.status ?? c.status)}</span>` : '')}</p>
 <h1>${esc(c.title)}</h1>
-<div class="deck" data-deck${deckAttrs()}><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
+<div class="deck" data-deck${deckAttrs()}${motionAttrs(c)}><div class="frames">${c.frames.map(frameHtml).join('')}</div></div>
 <aside class="why"><h2>${esc(ui.why)}</h2><p>${c.badge_reason ? esc(c.badge_reason) : `<em>${esc(ui.whyWaiting)}</em>`}</p></aside>
 <details class="sources"><summary>${esc(ui.sources)} (${c.sources.length})</summary><ul>${sources}</ul></details>
 ${relatedBlock(c)}
@@ -628,9 +636,13 @@ figcaption{margin-top:.75rem}
 .deck-share button{white-space:nowrap;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
 .deck-share button:hover{color:var(--accent);border-color:var(--accent)}
 .deck-status{color:var(--mute);overflow-wrap:anywhere}
+.deck-share button[aria-pressed="true"]{color:var(--bg);background:var(--fg);border-color:var(--fg)}
+.motion{margin:.75rem 0}.motion img{width:100%;height:100%;display:block}
+@media (prefers-color-scheme:dark){.motion img{filter:brightness(.82)}}
 .deck.is-swipe .frames{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:.75rem 0}
 .deck.is-swipe .frames::-webkit-scrollbar{display:none}
 .deck.is-swipe .frame{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always}
+.deck.is-playing .frames,.deck.is-playing .deck-bar{display:none}
 .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 0;font-size:.85rem}
 .tabs a{text-decoration:none;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:.15rem .75rem}
 .tabs a:hover{color:var(--accent);border-color:var(--accent)}
@@ -699,6 +711,7 @@ function renderSite() {
   for (const b of BADGES) emit(`${b}/index.html`, badgePage(b));
   for (const c of CATS) if (visible.some((v) => v.category === c.key)) emit(`c/${c.slug}/index.html`, categoryPage(c));
   for (const c of visible) emit(`p/${c.slug}/index.html`, cardPage(c));
+  for (const c of visible) if (hasMotion(c)) emit(`p/${c.slug}/motion.svg`, motionSvg({ title: c.title, frames: c.frames.map((f) => f.svg), label: ui.motionLabel.replace('{title}', c.title) }));
   for (const c of visible) searchIndex[LANG][c.slug] = [...c.frames.map((f) => f.text_site), c.badge_reason].filter(Boolean).join(' ').replace(/\s+/g, ' ').toLowerCase();
   if (pageVisible(site.meaning)) emit('meaning/index.html', textPage('meaning', '/meaning/'));
   if (pageVisible(site.versus)) emit('versus/index.html', textPage('versus', '/versus/'));

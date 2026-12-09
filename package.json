@@ -11,6 +11,7 @@
     "build:preview": "PREVIEW=1 node scripts/build.mjs",
     "preview": "PREVIEW=1 node scripts/build.mjs && wrangler dev",
     "export:ig": "node scripts/export-ig.mjs",
+    "export:video": "node scripts/export-video.mjs",
     "deploy": "node scripts/build.mjs && wrangler deploy",
     "cards:status": "node scripts/card-status.mjs"
   },

@@ -103,36 +103,51 @@
   var row = document.createElement('p');
   row.className = 'deck-share';
 
-  // Stop-motion: the build writes /p/<card>/motion.svg (all frames, self-playing). Play swaps the deck for it.
+  // Stop-motion: the build writes /p/<card>/motion.svg (all frames, self-playing, looping). It starts on its own
+  // when the page opens, like a video; the button swaps back to the swipe frames and again to the animation.
+  // The frame's text runs underneath as a subtitle, kept in step with the animation's clock.
+  var setPlaying = null;
   if (deck.dataset.motion) {
+    var hold = (parseFloat(deck.dataset.hold) || 3.5) * 1000;
+    var caps = [].map.call(items, function (f) { var c = f.querySelector('figcaption'); return c ? c.textContent : ''; });
     var playBtn = document.createElement('button');
     playBtn.type = 'button';
     playBtn.setAttribute('data-play', '');
-    playBtn.setAttribute('aria-pressed', 'false');
-    playBtn.textContent = T.play;
     row.appendChild(playBtn);
-    var stage = null;
-    playBtn.addEventListener('click', function () {
-      var on = !deck.classList.contains('is-playing');
+    var stage = null, timer = 0;
+    setPlaying = function (on) {
+      clearInterval(timer);
+      if (stage) { stage.remove(); stage = null; }
       if (on) {
         stage = document.createElement('div');
-        stage.className = 'art motion';
+        stage.className = 'motion-stage';
+        var art = document.createElement('div');
+        art.className = 'art motion';
         var img = document.createElement('img');
-        // A fresh fragment makes the browser start a new SVG document (frame 1) without refetching the file.
-        img.src = deck.dataset.motion + '#t' + Date.now();
         img.alt = L.lMotion || '';
         img.width = 1080;
         img.height = 1080;
-        stage.appendChild(img);
+        var cap = document.createElement('p');
+        cap.className = 'motion-cap';
+        cap.textContent = caps[0];
+        var t0 = Date.now(), last = 0;
+        img.addEventListener('load', function () { t0 = Date.now(); });
+        timer = setInterval(function () {
+          var i = Math.floor((Date.now() - t0) / hold) % n;
+          if (i !== last) { last = i; cap.textContent = caps[i]; }
+        }, 100);
+        // A fresh fragment makes the browser start a new SVG document (frame 1) without refetching the file.
+        img.src = deck.dataset.motion + '#t' + Date.now();
+        art.appendChild(img);
+        stage.appendChild(art);
+        stage.appendChild(cap);
         deck.insertBefore(stage, frames);
-      } else if (stage) {
-        stage.remove();
-        stage = null;
       }
       deck.classList.toggle('is-playing', on);
       playBtn.textContent = on ? T.stop : T.play;
       playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
+    };
+    playBtn.addEventListener('click', function () { setPlaying(!deck.classList.contains('is-playing')); });
   }
 
   if (canShare || canCopy) {
@@ -167,7 +182,11 @@
   setSwipe(true);
   var start = fromHash();
   if (start > 0) { shown = start; jump(start); }
+  // Autoplay like a video, except for a link to a specific frame (/p/x/#frame-4) or when the reader asked for less motion.
+  var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (setPlaying) setPlaying(start === 0 && !calm);
   window.addEventListener('hashchange', function () {
+    if (setPlaying && fromHash() > 0 && deck.classList.contains('is-playing')) setPlaying(false);
     if (deck.classList.contains('is-swipe')) { shown = fromHash(); jump(shown); }
   });
 })();

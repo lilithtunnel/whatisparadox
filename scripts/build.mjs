@@ -13,7 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { motionSvg } from './motion.mjs';
+import { motionSvg, HOLD } from './motion.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1' || process.argv.includes('--preview');
@@ -412,7 +412,7 @@ function frameHtml(f) {
 // Stop-motion file exists only when every frame has art; deck.js offers Play only when data-motion is set.
 const hasMotion = (c) => c.frames.length > 1 && c.frames.every((f) => f.svg);
 const motionAttrs = (c) => hasMotion(c)
-  ? ` data-motion="${u(`/p/${c.slug}/motion.svg`)}" data-l-motion="${esc(ui.motionLabel.replace('{title}', c.title))}"${
+  ? ` data-motion="${u(`/p/${c.slug}/motion.svg`)}" data-hold="${HOLD}" data-l-motion="${esc(ui.motionLabel.replace('{title}', c.title))}"${
     LANG === 'en' ? '' : ` data-l-play="${esc(ui.play)}" data-l-stop="${esc(ui.stop)}"`}`
   : '';
 const deckAttrs = () => LANG === 'en' ? '' :
@@ -637,7 +637,8 @@ figcaption{margin-top:.75rem}
 .deck-share button:hover{color:var(--accent);border-color:var(--accent)}
 .deck-status{color:var(--mute);overflow-wrap:anywhere}
 .deck-share button[aria-pressed="true"]{color:var(--bg);background:var(--fg);border-color:var(--fg)}
-.motion{margin:.75rem 0}.motion img{width:100%;height:100%;display:block}
+.motion-stage{margin:.75rem 0}.motion img{width:100%;height:100%;display:block}
+.motion-cap{margin:.75rem 0 0;min-height:6.2em;max-width:min(100%,max(20rem,calc(100svh - 20rem)))}
 @media (prefers-color-scheme:dark){.motion img{filter:brightness(.82)}}
 .deck.is-swipe .frames{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:.75rem 0}
 .deck.is-swipe .frames::-webkit-scrollbar{display:none}

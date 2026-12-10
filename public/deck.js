@@ -17,7 +17,7 @@
     scroll: L.lScroll || 'Scroll view', swipe: L.lSwipe || 'Swipe view', random: L.lRandom || 'Random \u2933',
     prevAria: L.lPrevAria || 'Back to previous frame', nextAria: L.lNextAria || 'Next frame',
     share: L.lShare || 'Share this frame', copied: L.lCopied || 'Link copied',
-    play: L.lPlay || '▶ Play as stop-motion', stop: L.lStop || '■ Stop'
+    play: L.lPlay || '▶ Play the silent film', stop: L.lStop || '■ Stop'
   };
   bar.innerHTML =
     '<button type="button" data-prev></button>' +
@@ -105,20 +105,16 @@
   var row = document.createElement('p');
   row.className = 'deck-share';
 
-  // Stop-motion: the build writes /p/<card>/motion.svg (all frames, self-playing, looping). It starts on its own
-  // when the page opens, like a video; the button swaps back to the swipe frames and again to the animation.
-  // The frame's text runs underneath as a subtitle, kept in step with the animation's clock.
+  // Silent film: the build writes /p/<card>/motion.svg (title card, scenes and intertitles, self-playing, looping).
+  // It starts on its own when the page opens, like a video; the button swaps back to the swipe frames and again to the film.
   var setPlaying = null;
   if (deck.dataset.motion) {
-    var hold = (parseFloat(deck.dataset.hold) || 3.5) * 1000;
-    var caps = [].map.call(items, function (f) { var c = f.querySelector('figcaption'); return c ? c.textContent : ''; });
     var playBtn = document.createElement('button');
     playBtn.type = 'button';
     playBtn.setAttribute('data-play', '');
     row.appendChild(playBtn);
-    var stage = null, timer = 0;
+    var stage = null;
     setPlaying = function (on, keep) {
-      clearInterval(timer);
       if (stage) { stage.remove(); stage = null; }
       if (on) {
         stage = document.createElement('div');
@@ -129,20 +125,10 @@
         img.alt = L.lMotion || '';
         img.width = 1080;
         img.height = 1080;
-        var cap = document.createElement('p');
-        cap.className = 'motion-cap';
-        cap.textContent = caps[0];
-        var t0 = Date.now(), last = 0;
-        img.addEventListener('load', function () { t0 = Date.now(); });
-        timer = setInterval(function () {
-          var i = Math.floor((Date.now() - t0) / hold) % n;
-          if (i !== last) { last = i; cap.textContent = caps[i]; }
-        }, 100);
         // A fresh fragment makes the browser start a new SVG document (frame 1) without refetching the file.
         img.src = deck.dataset.motion + '#t' + Date.now();
         art.appendChild(img);
         stage.appendChild(art);
-        stage.appendChild(cap);
         deck.insertBefore(stage, frames);
       }
       deck.classList.toggle('is-playing', on);

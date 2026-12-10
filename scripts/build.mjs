@@ -13,7 +13,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { motionSvg, HOLD } from './motion.mjs';
+import { filmSvg, segments as filmSegments } from './motion.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1' || process.argv.includes('--preview');
@@ -246,7 +246,8 @@ const UI_EN = {
   search: 'Search paradoxes', noMatch: 'No paradox matches that.', newLabel: 'New', related: 'Related paradoxes', shareFrame: 'Share this frame', linkCopied: 'Link copied',
   prev: '← Back', next: 'Next →', scroll: 'Scroll view', swipe: 'Swipe view',
   prevAria: 'Back to previous frame', nextAria: 'Next frame',
-  play: '▶ Play as stop-motion', stop: '■ Stop', motionLabel: '{title}: all seven frames played as a stop-motion loop.'
+  play: '▶ Play the silent film', stop: '■ Stop', motionLabel: '{title} as a short silent film: seven scenes, each followed by an intertitle, on a loop.',
+  filmSub: 'a paradox in seven scenes'
 };
 const LANG_NAME = { en: 'English', tr: 'Türkçe' };
 let LANG = 'en';
@@ -276,7 +277,7 @@ function useLang(lang) {
       works: TR.works ?? null,
       calendar: TR.calendar ?? null
     };
-    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', related: 'İlgili paradokslar', shareFrame: 'Bu kareyi paylaş', linkCopied: 'Bağlantı kopyalandı', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', play: '▶ Stop-motion olarak oynat', stop: '■ Durdur', motionLabel: '{title}: yedi kare stop-motion döngüsü olarak oynuyor.', ...(TR.ui ?? {}) };
+    ui = { ...UI_EN, cardTitle: '{title}', newLabel: 'Yeni', related: 'İlgili paradokslar', shareFrame: 'Bu kareyi paylaş', linkCopied: 'Bağlantı kopyalandı', search: 'Paradokslarda ara', noMatch: 'Eşleşen paradoks yok.', play: '▶ Sessiz filmi oynat', stop: '■ Durdur', motionLabel: '{title}, kısa bir sessiz film olarak: yedi sahne, her birinin ardından bir ara yazı, döngüde.', filmSub: 'yedi sahnede bir paradoks', ...(TR.ui ?? {}) };
     CATS = CATEGORIES.map(([slug, key, blurb]) => ({ slug, key, name: TR.categories?.[slug]?.name ?? key, blurb: TR.categories?.[slug]?.blurb ?? blurb }));
     visible = visibleTr;
   }
@@ -412,7 +413,7 @@ function frameHtml(f) {
 // Stop-motion file exists only when every frame has art; deck.js offers Play only when data-motion is set.
 const hasMotion = (c) => c.frames.length > 1 && c.frames.every((f) => f.svg);
 const motionAttrs = (c) => hasMotion(c)
-  ? ` data-motion="${u(`/p/${c.slug}/motion.svg`)}" data-hold="${HOLD}" data-l-motion="${esc(ui.motionLabel.replace('{title}', c.title))}"${
+  ? ` data-motion="${u(`/p/${c.slug}/motion.svg`)}" data-l-motion="${esc(ui.motionLabel.replace('{title}', c.title))}"${
     LANG === 'en' ? '' : ` data-l-play="${esc(ui.play)}" data-l-stop="${esc(ui.stop)}"`}`
   : '';
 const deckAttrs = () => LANG === 'en' ? '' :
@@ -638,7 +639,6 @@ figcaption{margin-top:.75rem}
 .deck-status{color:var(--mute);overflow-wrap:anywhere}
 .deck-share button[aria-pressed="true"]{color:var(--bg);background:var(--fg);border-color:var(--fg)}
 .motion-stage{margin:.75rem 0}.motion img{width:100%;height:100%;display:block}
-.motion-cap{margin:.75rem 0 0;min-height:6.2em;max-width:min(100%,max(20rem,calc(100svh - 20rem)))}
 @media (prefers-color-scheme:dark){.motion img{filter:brightness(.82)}}
 .deck.is-swipe .frames{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;margin:.75rem 0}
 .deck.is-swipe .frames::-webkit-scrollbar{display:none}
@@ -712,7 +712,11 @@ function renderSite() {
   for (const b of BADGES) emit(`${b}/index.html`, badgePage(b));
   for (const c of CATS) if (visible.some((v) => v.category === c.key)) emit(`c/${c.slug}/index.html`, categoryPage(c));
   for (const c of visible) emit(`p/${c.slug}/index.html`, cardPage(c));
-  for (const c of visible) if (hasMotion(c)) emit(`p/${c.slug}/motion.svg`, motionSvg({ title: c.title, frames: c.frames.map((f) => f.svg), label: ui.motionLabel.replace('{title}', c.title) }));
+  for (const c of visible) if (hasMotion(c)) emit(`p/${c.slug}/motion.svg`, filmSvg({
+    title: c.title,
+    label: ui.motionLabel.replace('{title}', c.title),
+    segs: filmSegments({ title: c.title, sub: ui.filmSub, frames: c.frames.map((f) => ({ svg: f.svg, text: f.text_ig })) })
+  }));
   for (const c of visible) searchIndex[LANG][c.slug] = [...c.frames.map((f) => f.text_site), c.badge_reason].filter(Boolean).join(' ').replace(/\s+/g, ' ').toLowerCase();
   if (pageVisible(site.meaning)) emit('meaning/index.html', textPage('meaning', '/meaning/'));
   if (pageVisible(site.versus)) emit('versus/index.html', textPage('versus', '/versus/'));

@@ -1,10 +1,10 @@
-// Stop-motion video export: each card's Instagram frames (7 story frames + the engagement frame) as one MP4.
+// Silent-film video export: each card as the same short silent film the site plays (scripts/motion.mjs), as an MP4.
 //   node scripts/export-video.mjs                 every published card ("yayında")
 //   node scripts/export-video.mjs monty-hall liar only these slugs (any status)
-//   node scripts/export-video.mjs --lang=tr       Turkish frames where the card has them
+//   node scripts/export-video.mjs --lang=tr       Turkish intertitles and art where the card has them
 //   node scripts/export-video.mjs --out=some/dir  output folder (default ig-export/, git-ignored)
-// Output: <out>/<slug>/<slug>.mp4 (1080x1350, 30 fps, H.264, silent). Same timing and "boil" poses as the site's
-// motion.svg (scripts/motion.mjs): every frame held HOLD seconds, the drawing jumping between three poses on twos.
+// Output: <out>/<slug>/<slug>.mp4 (1080x1080, 24 fps, H.264, silent): title card, seven scenes each followed by an
+// intertitle (text_ig), and the engagement question as a closing intertitle. Effects step at 8 per second, as on the site.
 //
 // Needs, outside the project dependencies (so the Cloudflare build never installs them):
 //   npm install --no-save @resvg/resvg-js      and ffmpeg on PATH (or FFMPEG=<path to ffmpeg>)
@@ -14,7 +14,7 @@ import { join, dirname, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { HOLD, BOIL_FPS, POSES, innerSvg } from './motion.mjs';
+import { FPS, N, segments, filmBase, filmOverlay, composite } from './motion.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -23,8 +23,7 @@ const OUT = resolve(ROOT, opt('out') ?? 'ig-export');
 const LANG = opt('lang') ?? 'en';
 const wanted = args.filter((a) => !a.startsWith('--'));
 const FFMPEG = process.env.FFMPEG || 'ffmpeg';
-const W = 1080, H = 1350, BG = '#F6F3EC';
-const END_HOLD = HOLD + 1.5; // the engagement question stays a little longer
+const SUB = { en: 'a paradox in seven scenes', tr: 'yedi sahnede bir paradoks' };
 
 let Resvg;
 try {
@@ -51,45 +50,56 @@ if (unknown.length) {
 }
 
 const font = { loadSystemFonts: true, defaultFontFamily: process.env.IG_FONT || (process.platform === 'linux' ? 'Gelasio' : 'Georgia') };
-const posed = (svg, [dx, dy, r], i) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="${BG}"/>` +
-  `<g transform="translate(${dx} ${dy}) rotate(${r} ${W / 2} ${H / 2})">${innerSvg(svg, i)}</g></svg>`;
+
+const render = (svg) => new Resvg(svg, { fitTo: { mode: 'width', value: 1080 }, font }).render().asPng();
+const png = (svg) => `data:image/png;base64,${render(svg).toString('base64')}`;
+const OVERLAY = Array.from({ length: N }, (_, k) => png(filmOverlay(k)));
 
 let done = 0;
 const problems = [];
 for (const c of cards) {
   const tr = LANG === 'tr' ? c.tr : null;
-  const frames = [
-    ...c.frames.map((f, i) => tr?.frames?.[i]?.svg_ig ?? f.svg_ig),
-    tr?.engagement?.svg_ig ?? c.engagement?.svg_ig
-  ];
-  const missing = frames.map((s, i) => (s ? 0 : i + 1)).filter(Boolean);
-  if (missing.length) { problems.push(`${c.slug}: no svg_ig for frame ${missing.join(', ')}`); continue; }
+  const frames = c.frames.map((f, i) => ({ svg: tr?.frames?.[i]?.svg ?? f.svg, text: tr?.frames?.[i]?.text_ig ?? f.text_ig }));
+  if (frames.some((f) => !f.svg)) { problems.push(`${c.slug}: a frame has no art`); continue; }
+  const segs = segments({
+    title: tr?.title ?? c.title,
+    sub: SUB[LANG] ?? SUB.en,
+    frames,
+    closing: tr?.engagement?.question ?? c.engagement?.question
+  });
 
   const tmp = mkdtempSync(join(tmpdir(), `wip-${c.slug}-`));
   try {
+    // Layers: each segment's sepia picture once, each effect overlay once (shared by all cards), then one quick
+    // composite per (segment, effect step) actually used; the timeline points at those, 1/FPS each.
+    const base = segs.map((_, j) => png(filmBase(segs, j)));
+    const made = new Map();
+    const still = (j, k) => {
+      const key = `${j}-${k}`;
+      if (!made.has(key)) {
+        const file = join(tmp, `${key}.png`);
+        // No text in a composite: skip loading system fonts, which costs more than the render itself.
+        writeFileSync(file, new Resvg(composite(base[j], OVERLAY[k], k), { font: { loadSystemFonts: false } }).render().asPng());
+        made.set(key, file.replace(/\\/g, '/'));
+      }
+      return made.get(key);
+    };
     const list = [];
-    const step = 1 / BOIL_FPS;
-    frames.forEach((svg, i) => {
-      const pngs = POSES.map((p, k) => {
-        const file = join(tmp, `${i + 1}-${k}.png`);
-        writeFileSync(file, new Resvg(posed(svg, p, i), { fitTo: { mode: 'width', value: W }, background: BG, font }).render().asPng());
-        return file.replace(/\\/g, '/');
-      });
-      const ticks = Math.round((i === frames.length - 1 ? END_HOLD : HOLD) * BOIL_FPS);
-      for (let t = 0; t < ticks; t++) list.push(`file '${pngs[t % POSES.length]}'\nduration ${step}`);
-      if (i === frames.length - 1) list.push(`file '${pngs[(ticks - 1) % POSES.length]}'`); // concat needs the last file twice
+    let g = 0, last = '';
+    segs.forEach((s, j) => {
+      for (let t = 0; t < s.steps; t++, g++) { last = still(j, g % N); list.push(`file '${last}'\nduration ${1 / FPS}`); }
     });
+    list.push(`file '${last}'`); // concat needs the last file twice
     const listFile = join(tmp, 'list.txt');
     writeFileSync(listFile, list.join('\n') + '\n');
     const folder = join(OUT, c.slug);
     mkdirSync(folder, { recursive: true });
     const mp4 = join(folder, `${c.slug}${LANG === 'en' ? '' : `-${LANG}`}.mp4`);
     const r = spawnSync(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', listFile,
-      '-vf', 'fps=30,format=yuv420p', '-c:v', 'libx264', '-preset', 'slow', '-crf', '20', '-tune', 'animation',
+      '-vf', 'fps=24,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21',
       '-movflags', '+faststart', '-an', mp4], { encoding: 'utf8' });
     if (r.status !== 0) problems.push(`${c.slug}: ffmpeg failed\n${r.stderr}`);
-    else { done++; console.log(`${c.slug} -> ${mp4}`); }
+    else { done++; console.log(`${c.slug} -> ${mp4} (${(g / FPS).toFixed(1)} s)`); }
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }

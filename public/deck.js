@@ -51,6 +51,8 @@
   var shown = 0;
   function idx() { return Math.max(0, Math.min(n - 1, Math.round(frames.scrollLeft / frames.clientWidth))); }
   function update() {
+    // While the stop-motion plays the frames are hidden (width 0): nothing to count, and the address stays as it is.
+    if (!frames.clientWidth) return;
     var i = idx();
     count.textContent = (i + 1) + ' / ' + n;
     prev.disabled = i === 0;
@@ -115,7 +117,7 @@
     playBtn.setAttribute('data-play', '');
     row.appendChild(playBtn);
     var stage = null, timer = 0;
-    setPlaying = function (on) {
+    setPlaying = function (on, keep) {
       clearInterval(timer);
       if (stage) { stage.remove(); stage = null; }
       if (on) {
@@ -144,6 +146,8 @@
         deck.insertBefore(stage, frames);
       }
       deck.classList.toggle('is-playing', on);
+      // Back from the animation: the deck shows again from frame 1 (its old scroll position is stale after being hidden).
+      if (!on && !keep) jump(0);
       playBtn.textContent = on ? T.stop : T.play;
       playBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
     };
@@ -184,9 +188,9 @@
   if (start > 0) { shown = start; jump(start); }
   // Autoplay like a video, except for a link to a specific frame (/p/x/#frame-4) or when the reader asked for less motion.
   var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (setPlaying) setPlaying(start === 0 && !calm);
+  if (setPlaying) setPlaying(start === 0 && !calm, true);
   window.addEventListener('hashchange', function () {
-    if (setPlaying && fromHash() > 0 && deck.classList.contains('is-playing')) setPlaying(false);
+    if (setPlaying && fromHash() > 0 && deck.classList.contains('is-playing')) setPlaying(false, true);
     if (deck.classList.contains('is-swipe')) { shown = fromHash(); jump(shown); }
   });
 })();

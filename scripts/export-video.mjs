@@ -2,8 +2,9 @@
 //   node scripts/export-video.mjs                 every published card ("yayında")
 //   node scripts/export-video.mjs monty-hall liar only these slugs (any status)
 //   node scripts/export-video.mjs --lang=tr       Turkish intertitles and art where the card has them
+//   node scripts/export-video.mjs --format=square 1080x1080 instead of the vertical 1080x1920 (Reels/Stories/Shorts)
 //   node scripts/export-video.mjs --out=some/dir  output folder (default ig-export/, git-ignored)
-// Output: <out>/<slug>/<slug>.mp4 (1080x1080, 24 fps, H.264, silent): title card, seven scenes each followed by an
+// Output: <out>/<slug>/<slug>.mp4 (1080x1920 by default, 24 fps, H.264, silent): title card, seven scenes each followed by an
 // intertitle (text_ig), and the engagement question as a closing intertitle. Effects step at 8 per second, as on the site.
 //
 // Needs, outside the project dependencies (so the Cloudflare build never installs them):
@@ -14,7 +15,7 @@ import { join, dirname, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { FPS, N, segments, filmBase, filmOverlay, composite } from './motion.mjs';
+import { FPS, N, SQUARE, VERTICAL, segments, filmBase, filmOverlay, composite } from './motion.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -23,6 +24,7 @@ const OUT = resolve(ROOT, opt('out') ?? 'ig-export');
 const LANG = opt('lang') ?? 'en';
 const wanted = args.filter((a) => !a.startsWith('--'));
 const FFMPEG = process.env.FFMPEG || 'ffmpeg';
+const LAYOUT = opt('format') === 'square' ? SQUARE : VERTICAL;
 const SUB = { en: 'a paradox in seven scenes', tr: 'yedi sahnede bir paradoks' };
 
 let Resvg;
@@ -51,9 +53,9 @@ if (unknown.length) {
 
 const font = { loadSystemFonts: true, defaultFontFamily: process.env.IG_FONT || (process.platform === 'linux' ? 'Gelasio' : 'Georgia') };
 
-const render = (svg) => new Resvg(svg, { fitTo: { mode: 'width', value: 1080 }, font }).render().asPng();
+const render = (svg) => new Resvg(svg, { fitTo: { mode: 'width', value: LAYOUT.w }, font }).render().asPng();
 const png = (svg) => `data:image/png;base64,${render(svg).toString('base64')}`;
-const OVERLAY = Array.from({ length: N }, (_, k) => png(filmOverlay(k)));
+const OVERLAY = Array.from({ length: N }, (_, k) => png(filmOverlay(k, LAYOUT)));
 
 let done = 0;
 const problems = [];
@@ -65,21 +67,22 @@ for (const c of cards) {
     title: tr?.title ?? c.title,
     sub: SUB[LANG] ?? SUB.en,
     frames,
-    closing: tr?.engagement?.question ?? c.engagement?.question
+    closing: tr?.engagement?.question ?? c.engagement?.question,
+    layout: LAYOUT
   });
 
   const tmp = mkdtempSync(join(tmpdir(), `wip-${c.slug}-`));
   try {
     // Layers: each segment's sepia picture once, each effect overlay once (shared by all cards), then one quick
     // composite per (segment, effect step) actually used; the timeline points at those, 1/FPS each.
-    const base = segs.map((_, j) => png(filmBase(segs, j)));
+    const base = segs.map((_, j) => png(filmBase(segs, j, LAYOUT)));
     const made = new Map();
     const still = (j, k) => {
       const key = `${j}-${k}`;
       if (!made.has(key)) {
         const file = join(tmp, `${key}.png`);
         // No text in a composite: skip loading system fonts, which costs more than the render itself.
-        writeFileSync(file, new Resvg(composite(base[j], OVERLAY[k], k), { font: { loadSystemFonts: false } }).render().asPng());
+        writeFileSync(file, new Resvg(composite(base[j], OVERLAY[k], k, LAYOUT), { font: { loadSystemFonts: false } }).render().asPng());
         made.set(key, file.replace(/\\/g, '/'));
       }
       return made.get(key);
@@ -94,7 +97,7 @@ for (const c of cards) {
     writeFileSync(listFile, list.join('\n') + '\n');
     const folder = join(OUT, c.slug);
     mkdirSync(folder, { recursive: true });
-    const mp4 = join(folder, `${c.slug}${LANG === 'en' ? '' : `-${LANG}`}.mp4`);
+    const mp4 = join(folder, `${c.slug}${LANG === 'en' ? '' : `-${LANG}`}${LAYOUT === SQUARE ? '-square' : ''}.mp4`);
     const r = spawnSync(FFMPEG, ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', listFile,
       '-vf', 'fps=24,format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21',
       '-movflags', '+faststart', '-an', mp4], { encoding: 'utf8' });

@@ -1,17 +1,21 @@
 // Silent film: one card as a short silent movie. An opening title card, then each frame's picture followed by an
 // intertitle carrying its words, all in sepia, with gate weave, flicker, grain, scratches and dust at 8 steps a second.
 //   filmSvg()   self-playing looping SVG for the site (CSS animation only, no script)   -> /p/<slug>/motion.svg
-//   filmStill() one moment of the same film as a static SVG, for export-video.mjs to render into an MP4
+//   filmBase() / filmOverlay() / composite()  the same film in layers, for export-video.mjs to render into an MP4
 // Both are built from the same segments and the same effect table, so the site and the video match step for step.
+// Two layouts: SQUARE (1080x1080, the site) and VERTICAL (1080x1920, Reels/Stories/Shorts). In the vertical one the
+// picture sits as a film strip in the middle, inside the area Instagram's own buttons and captions leave free.
 
 export const FPS = 8; // silent-film cadence: every effect changes on these steps
 export const N = 12; // length of the effect cycle in steps (1.5 s)
 export const SCENE = 3.2; // seconds a picture is on screen
 export const TITLE = 3.5; // seconds for the opening title card
-const S = 1080;
+export const SQUARE = { w: 1080, h: 1080 };
+export const VERTICAL = { w: 1080, h: 1920 };
 const FONT = "Georgia, Gelasio, 'Times New Roman', 'Liberation Serif', serif";
 const CREAM = '#EFE6CF';
 const DARK = '#100E0B';
+const SITE = 'whatisparadox.com';
 
 // Intertitles stay up long enough to read: 2 s plus about a quarter second per word, at most 10 s, on whole steps.
 const steps = (sec) => Math.max(1, Math.round(sec * FPS));
@@ -78,9 +82,11 @@ function greedy(text, perLine) {
 
 const ornament = (y) =>
   `<path d="M430,${y} H515 M565,${y} H650" stroke="${CREAM}" stroke-width="2"/><path d="M540,${y - 11} L551,${y} L540,${y + 11} L529,${y} Z" fill="${CREAM}"/>`;
-const corners = [[64, 64], [1016, 64], [64, 1016], [1016, 1016]]
-  .map(([x, y]) => `<path d="M${x},${y - 12} L${x + 12},${y} L${x},${y + 12} L${x - 12},${y} Z" fill="${CREAM}"/>`).join('');
-const cardFrame = `<rect width="${S}" height="${S}" fill="${DARK}"/><rect x="64" y="64" width="952" height="952" fill="none" stroke="${CREAM}" stroke-width="4"/><rect x="82" y="82" width="916" height="916" fill="none" stroke="${CREAM}" stroke-width="1.5"/>${corners}`;
+function cardFrame({ w, h }) {
+  const corners = [[64, 64], [w - 64, 64], [64, h - 64], [w - 64, h - 64]]
+    .map(([x, y]) => `<path d="M${x},${y - 12} L${x + 12},${y} L${x},${y + 12} L${x - 12},${y} Z" fill="${CREAM}"/>`).join('');
+  return `<rect width="${w}" height="${h}" fill="${DARK}"/><rect x="64" y="64" width="${w - 128}" height="${h - 128}" fill="none" stroke="${CREAM}" stroke-width="4"/><rect x="82" y="82" width="${w - 164}" height="${h - 164}" fill="none" stroke="${CREAM}" stroke-width="1.5"/>${corners}`;
+}
 
 function textBlock(lines, size, cy, extra = '') {
   const lh = size * 1.32;
@@ -88,29 +94,53 @@ function textBlock(lines, size, cy, extra = '') {
   return lines.map((l, i) =>
     `<text x="540" y="${r2(y0 + i * lh)}" font-size="${size}" text-anchor="middle" fill="${CREAM}" font-family="${FONT}"${extra}>${esc(l)}</text>`).join('');
 }
+const smallText = (s, y, size = 30, extra = '') =>
+  `<text x="540" y="${y}" font-size="${size}" text-anchor="middle" fill="${CREAM}" font-family="${FONT}"${extra}>${esc(s)}</text>`;
 
-export function intertitle(text) {
+export function intertitle(text, L = SQUARE) {
   const len = text.length;
-  const size = len > 190 ? 42 : len > 140 ? 46 : len > 90 ? 52 : 58;
+  const tall = L.h > L.w;
+  // Vertical cards have room for bigger type: phones show the whole frame small.
+  const size = (len > 190 ? 42 : len > 140 ? 46 : len > 90 ? 52 : 58) + (tall ? 10 : 0);
   const lines = wrap(text, Math.floor(760 / (size * 0.5)));
-  return `${cardFrame}${ornament(190)}${textBlock(lines, size, 540)}${ornament(890)}`;
+  const cy = L.h / 2;
+  const gap = tall ? Math.max(350, (lines.length * size * 1.32) / 2 + 120) : 350;
+  return `${cardFrame(L)}${ornament(cy - gap)}${textBlock(lines, size, cy)}${ornament(cy + gap)}`;
 }
 
-function titleCard(title, brand, sub) {
+function titleCard(title, brand, sub, L) {
   const size = title.length > 26 ? 66 : 82;
   const lines = wrap(title, Math.floor(820 / (size * 0.52)));
-  return `${cardFrame}<text x="540" y="300" font-size="30" text-anchor="middle" fill="${CREAM}" font-family="${FONT}" letter-spacing="8">${esc(brand)}</text>${
-    ornament(360)}${textBlock(lines, size, 530, ' font-weight="700"')}${ornament(720)}${textBlock([sub], 36, 790, ' font-style="italic"')}`;
+  const d = (L.h - 1080) / 2; // the square design, centred
+  return `${cardFrame(L)}${smallText(brand, 300 + d, 30, ' letter-spacing="8"')}${
+    ornament(360 + d)}${textBlock(lines, size, 530 + d, ' font-weight="700"')}${ornament(720 + d)}${textBlock([sub], 36, 790 + d, ' font-style="italic"')}${
+    L.h > L.w ? smallText(SITE, 980 + d, 30, ' letter-spacing="3"') : ''}`; // above Instagram's caption area
+}
+
+// Vertical scene: the square picture as a frame of film, sprocket holes down both sides, the name above and the address below.
+function stripScene(svg, i, brand, L) {
+  const side = 64, size = L.w - 2 * side, top = Math.round((L.h - size) / 2);
+  const holes = [];
+  for (let y = 18; y < L.h; y += 92) {
+    for (const x of [16, L.w - 48]) holes.push(`<rect x="${x}" y="${y}" width="32" height="50" rx="7" fill="#D9CBA8" opacity="0.85"/>`);
+  }
+  return `<rect width="${L.w}" height="${L.h}" fill="${DARK}"/>${holes.join('')}` +
+    `<path d="M${side - 4},0 V${L.h} M${L.w - side + 4},0 V${L.h}" stroke="#2A241C" stroke-width="3"/>` +
+    smallText(brand, top - 70, 34, ' letter-spacing="8"') +
+    `<g transform="translate(${side} ${top}) scale(${r2(size / 1080 * 10000) / 10000})">${innerSvg(svg, i)}</g>` +
+    smallText(SITE, top + size + 92, 30, ' letter-spacing="3"');
 }
 
 // Segments: [{ steps, body }]. frames: [{ svg, text }]; a frame without text gets no intertitle.
-export function segments({ title, frames, brand = 'WHAT IS PARADOX?', sub = 'a paradox in seven scenes', closing }) {
-  const out = [{ steps: steps(TITLE), body: titleCard(title, brand, sub) }];
+export function segments({ title, frames, brand = 'WHAT IS PARADOX?', sub = 'a paradox in seven scenes', closing, layout = SQUARE }) {
+  const L = layout;
+  const tall = L.h > L.w;
+  const out = [{ steps: steps(TITLE), body: titleCard(title, brand, sub, L) }];
   frames.forEach((f, i) => {
-    out.push({ steps: steps(SCENE), body: innerSvg(f.svg, i) });
-    if (f.text) out.push({ steps: steps(readSecs(f.text)), body: intertitle(f.text) });
+    out.push({ steps: steps(SCENE), body: tall ? stripScene(f.svg, i, brand, L) : innerSvg(f.svg, i) });
+    if (f.text) out.push({ steps: steps(readSecs(f.text)), body: intertitle(f.text, L) });
   });
-  if (closing) out.push({ steps: steps(readSecs(closing) + 1), body: intertitle(closing) });
+  if (closing) out.push({ steps: steps(readSecs(closing) + 1), body: intertitle(closing, L) });
   return out;
 }
 
@@ -121,13 +151,17 @@ const defs = `<defs>
   GRAIN.map((g) => `<circle cx="${g.x}" cy="${g.y}" r="${g.r}" fill="${g.light ? '#FFF6E0' : '#2A2118'}" opacity="0.32"/>`).join('')}</pattern>
 </defs>`;
 
-const specks = (e) =>
-  e.scratches.map((s) => `<path d="M${s.x},${s.y0} L${s.x + 3},${s.y1}" stroke="#F4EBD6" stroke-width="${s.w}" opacity="${s.o}"/>`).join('') +
-  e.dust.map((d) => `<circle cx="${d.x}" cy="${d.y}" r="${d.r}" fill="${d.light ? '#F4EBD6' : '#0B0907'}" opacity="0.7"/>`).join('');
-const weaveT = ([dx, dy, r]) => `translate(${dx} ${dy}) rotate(${r} 540 540)`;
+// Scratches and dust are laid out on 1080x1080 and stretched to the frame height.
+const specks = (e, L) => {
+  const sy = L.h / 1080;
+  return e.scratches.map((s) => `<path d="M${s.x},${Math.round(s.y0 * sy)} L${s.x + 3},${Math.round(s.y1 * sy)}" stroke="#F4EBD6" stroke-width="${s.w}" opacity="${s.o}"/>`).join('') +
+    e.dust.map((d) => `<circle cx="${d.x}" cy="${Math.round(d.y * sy)}" r="${d.r}" fill="${d.light ? '#F4EBD6' : '#0B0907'}" opacity="0.7"/>`).join('');
+};
+const weaveT = ([dx, dy, r], L) => `translate(${dx} ${dy}) rotate(${r} ${L.w / 2} ${L.h / 2})`;
 
 // Site: the whole film as one looping SVG.
-export function filmSvg({ segs, title, label }) {
+export function filmSvg({ segs, title, label, layout = SQUARE }) {
+  const { w, h } = layout;
   const total = segs.reduce((a, s) => a + s.steps, 0);
   const T = r2(total / FPS);
   const P = r2(N / FPS);
@@ -141,59 +175,49 @@ export function filmSvg({ segs, title, label }) {
   const cyc = (prop, val) => EFFECTS.map((e, k) => `${pct(k / N)}%{${prop}:${val(e)}}`).join('');
   const css =
     `.q{opacity:0}.q0{opacity:1}${segCss}` +
-    `.wv{transform-origin:540px 540px;animation:wv ${P}s step-end infinite}@keyframes wv{${cyc('transform', (e) => `translate(${e.weave[0]}px,${e.weave[1]}px) rotate(${e.weave[2]}deg)`)}}` +
+    `.wv{transform-origin:${w / 2}px ${h / 2}px;animation:wv ${P}s step-end infinite}@keyframes wv{${cyc('transform', (e) => `translate(${e.weave[0]}px,${e.weave[1]}px) rotate(${e.weave[2]}deg)`)}}` +
     `.gr{animation:gr ${P}s step-end infinite}@keyframes gr{${cyc('transform', (e) => `translate(${-e.grain[0]}px,${-e.grain[1]}px)`)}}` +
     `.fl{opacity:0;animation:fl ${P}s step-end infinite}@keyframes fl{${cyc('opacity', (e) => e.flicker)}}` +
     `.k{opacity:0;animation:k ${P}s step-end infinite}@keyframes k{0%{opacity:1}${pct(1 / N)}%{opacity:0}100%{opacity:0}}` +
     EFFECTS.map((_, k) => (k ? `.k${k}{animation-delay:${r2(k / FPS - P)}s}` : '')).join('') +
     `@media (prefers-reduced-motion:reduce){.wv,.gr,.fl,.k{animation:none}}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" role="img" aria-label="${esc(label ?? title)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${esc(label ?? title)}">
 <title>${esc(title)}</title>
 ${defs}
 <style>${css}</style>
-<rect width="${S}" height="${S}" fill="${DARK}"/>
+<rect width="${w}" height="${h}" fill="${DARK}"/>
 <g filter="url(#sepia)"><g class="wv">
 ${segs.map((s, j) => `<g class="q q${j}">${s.body}</g>`).join('\n')}
 </g></g>
-<rect width="${S}" height="${S}" fill="url(#vig)"/>
-<rect class="gr" width="${S + 216}" height="${S + 216}" fill="url(#grain)"/>
-${EFFECTS.map((e, k) => `<g class="k k${k}">${specks(e)}</g>`).join('')}
-<rect class="fl" width="${S}" height="${S}" fill="#000"/>
+<rect width="${w}" height="${h}" fill="url(#vig)"/>
+<rect class="gr" width="${w + 216}" height="${h + 216}" fill="url(#grain)"/>
+${EFFECTS.map((e, k) => `<g class="k k${k}">${specks(e, layout)}</g>`).join('')}
+<rect class="fl" width="${w}" height="${h}" fill="#000"/>
 </svg>
 `;
 }
 
 // Video, in layers (fast): the sepia picture of segment j once, the effect overlay of step k once,
-// then each moment is the picture moved by that step's weave with the overlay on top (see composite()).
-export function filmBase(segs, j) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}">${defs}
+// then each moment is the picture moved by that step's weave with the overlay on top.
+export function filmBase(segs, j, layout = SQUARE) {
+  const { w, h } = layout;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${defs}
 <g filter="url(#sepia)">${segs[j].body}</g></svg>`;
 }
-export function filmOverlay(k) {
+export function filmOverlay(k, layout = SQUARE) {
+  const { w, h } = layout;
   const e = EFFECTS[k];
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}">${defs}
-<rect width="${S}" height="${S}" fill="url(#vig)"/>
-<rect width="${S + 216}" height="${S + 216}" fill="url(#grain)" transform="translate(${-e.grain[0]} ${-e.grain[1]})"/>
-${specks(e)}
-<rect width="${S}" height="${S}" fill="#000" opacity="${e.flicker}"/>
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${defs}
+<rect width="${w}" height="${h}" fill="url(#vig)"/>
+<rect width="${w + 216}" height="${h + 216}" fill="url(#grain)" transform="translate(${-e.grain[0]} ${-e.grain[1]})"/>
+${specks(e, layout)}
+<rect width="${w}" height="${h}" fill="#000" opacity="${e.flicker}"/>
 </svg>`;
 }
-export function composite(baseHref, overlayHref, k) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}">
-<rect width="${S}" height="${S}" fill="${DARK}"/>
-<image width="${S}" height="${S}" xlink:href="${baseHref}" transform="${weaveT(EFFECTS[k].weave)}"/>
-<image width="${S}" height="${S}" xlink:href="${overlayHref}"/></svg>`;
-}
-
-// Video: segment j at effect step k, as a single still (slower; same picture as the layered path).
-export function filmStill(segs, j, k) {
-  const e = EFFECTS[k];
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}">${defs}
-<rect width="${S}" height="${S}" fill="${DARK}"/>
-<g filter="url(#sepia)"><g transform="${weaveT(e.weave)}">${segs[j].body}</g></g>
-<rect width="${S}" height="${S}" fill="url(#vig)"/>
-<rect width="${S + 216}" height="${S + 216}" fill="url(#grain)" transform="translate(${-e.grain[0]} ${-e.grain[1]})"/>
-${specks(e)}
-<rect width="${S}" height="${S}" fill="#000" opacity="${e.flicker}"/>
-</svg>`;
+export function composite(baseHref, overlayHref, k, layout = SQUARE) {
+  const { w, h } = layout;
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">
+<rect width="${w}" height="${h}" fill="${DARK}"/>
+<image width="${w}" height="${h}" xlink:href="${baseHref}" transform="${weaveT(EFFECTS[k].weave, layout)}"/>
+<image width="${w}" height="${h}" xlink:href="${overlayHref}"/></svg>`;
 }

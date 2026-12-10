@@ -59,6 +59,24 @@ export function innerSvg(svg, i) {
     .replace(/\sid="([^"]+)"/g, ` id="s${i}-$1"`);
 }
 
+// A scene is a picture, not a page: the film drops the swipe card's header (title, badge, category, "3 / 7" and its
+// rules, all above y=135) and any caption sentence in the drawing, since the intertitle that follows says it. Short
+// labels that belong to the drawing stay (door numbers, "1/2?", "3 / 8 = 0.375", "a white shoe"): a text is dropped
+// only when it has four or more real words. The view is then cropped to the drawing's frame, slightly larger.
+const words = (s) => (s.replace(/<[^>]+>/g, '').match(/\p{L}{2,}/gu) ?? []).length;
+export function sceneArt(svg) {
+  return svg
+    .replace(/<text\b[^>]*class="ttl"[^>]*>[\s\S]*?<\/text>/g, '')
+    .replace(/<g class="meta">[\s\S]*?<\/g>/g, '')
+    .replace(/<text\b[^>]*\by="(\d+(?:\.\d+)?)"[^>]*>[\s\S]*?<\/text>/g, (m, y) => (+y <= 135 ? '' : m))
+    .replace(/<path d="M\d+,1\d\d L\d+,1\d\d" stroke-width="3"\s*\/>/g, (m) => {
+      const ys = [...m.matchAll(/,(\d+)/g)].map((x) => +x[1]);
+      return ys.every((y) => y <= 135) ? '' : m;
+    })
+    .replace(/<text\b[^>]*>[\s\S]*?<\/text>/g, (m) => (words(m) >= 4 ? '' : m))
+    .replace(/viewBox="0 0 1080 1080"/, 'viewBox="70 100 940 940"');
+}
+
 // Balanced wrap: as few lines as the width allows, then the narrowest width that keeps that count (no lone last word).
 function wrap(text, perLine) {
   const lines = greedy(text, perLine);
@@ -137,7 +155,7 @@ export function segments({ title, frames, brand = 'WHAT IS PARADOX?', sub = 'a p
   const tall = L.h > L.w;
   const out = [{ steps: steps(TITLE), body: titleCard(title, brand, sub, L) }];
   frames.forEach((f, i) => {
-    out.push({ steps: steps(SCENE), body: tall ? stripScene(f.svg, i, brand, L) : innerSvg(f.svg, i) });
+    out.push({ steps: steps(SCENE), body: tall ? stripScene(sceneArt(f.svg), i, brand, L) : innerSvg(sceneArt(f.svg), i) });
     if (f.text) out.push({ steps: steps(readSecs(f.text)), body: intertitle(f.text, L) });
   });
   if (closing) out.push({ steps: steps(readSecs(closing) + 1), body: intertitle(closing, L) });

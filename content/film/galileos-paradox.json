@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Some numbers are squares: 1, 4, 9, 16. Most are not. Surely numbers outnumber squares?",
+      "Every square is a number, but 2, 3, 5 are not. So squares are fewer.",
+      "Pair numbers with squares: 1 with 1, 2 with 4, 3 with 9. None left.",
+      "Fewer, because squares are only some numbers. Equal, because they pair off. That is the paradox.",
+      "Galileo: less, equal and greater only work for finite collections. For infinite ones, they fail.",
+      "Cantor: same size means matched one to one. So numbers and squares match in size.",
+      "With Cantor's rule, nothing contradicts. Part of an infinite set can equal the whole."
+    ],
+    "closing": "Can you match every whole number with an even number, leaving nobody out?"
+  },
+  "tr": {
+    "frames": [
+      "Bazı sayılar kare: 1, 4, 9, 16. Çoğu değil. Sayılar karelerden fazla olmalı, değil mi?",
+      "Her kare bir sayı, ama 2, 3, 5 kare değil. O hâlde kareler daha az.",
+      "Sayıları karesiyle eşle: 1 ile 1, 2 ile 4, 3 ile 9. Kimse artmıyor.",
+      "Daha az, çünkü kareler sayıların bir kısmı. Eşit, çünkü birebir eşleşiyorlar. Paradoks bu.",
+      "Galileo: az, eşit, çok yalnızca sonlu topluluklarda işler. Sonsuzda anlamını yitirir.",
+      "Cantor: aynı büyüklük, birebir eşleşmek demek. Bu kurala göre sayılar ve kareler eşit.",
+      "Cantor'un kuralıyla çelişki yok. Sonsuz bir kümenin parçası bütünü kadar büyük olabilir."
+    ],
+    "closing": "Her doğal sayıyı bir çift sayıyla, kimseyi dışarıda bırakmadan eşleştirebilir misin?"
+  }
+}

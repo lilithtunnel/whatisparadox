@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "To test that all ravens are black, look at ravens. A white one would sink it.",
+      "All ravens are black means everything not black is not a raven.",
+      "Test that version on a white shoe. Not black, not a raven. It fits.",
+      "The shoe supports the second, which equals the first. Is a white shoe evidence about ravens?",
+      "Hempel described it in the 1940s. He accepted the conclusion, blaming unstated background knowledge.",
+      "Bayesians say a shoe helps only slightly. Non-black things vastly outnumber ravens. Others reject a premise.",
+      "Still debated. Philosophers disagree on which assumption to drop and how much a white shoe counts."
+    ],
+    "closing": "Which would you give up: that instances confirm, or that equivalent statements share evidence?"
+  },
+  "tr": {
+    "frames": [
+      "Bütün kargaların siyah olduğunu sınamak için kargalara bakarsın. Siyah karga destekler. Beyaz karga çürütür.",
+      "Mantıkça bu şuna eşit: siyah olmayan her şey karga değildir.",
+      "Aynı sağduyuyu buna uygula. Beyaz ayakkabı siyah değil, karga da değil. Uyuyor.",
+      "Demek ayakkabı, birincisiyle aynı anlama gelen ikinci ifadeyi destekliyor. Beyaz ayakkabı kargalar hakkında kanıt mı?",
+      "Carl Hempel bunu 1940'larda tarif etti, sonucu kabul etti. Tuhaflığı dile getirilmemiş arka plan bilgisine bağladı.",
+      "Bayesçilere göre ayakkabı pek az yardım eder. Siyah olmayanlar kargalardan çok fazla. Kimi öncülü reddeder.",
+      "Paradoks hâlâ tartışılıyor. Filozoflar hangi varsayımdan vazgeçileceğinde ve beyaz ayakkabının ne kadar sayılacağında ayrışıyor."
+    ],
+    "closing": "Hangi varsayımdan vazgeçerdin: örneklerin doğruladığından mı, eşdeğer ifadelerin kanıtı paylaştığından mı?"
+  }
+}

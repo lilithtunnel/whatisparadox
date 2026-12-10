@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "On average, your friends have more friends than you. It sounds rude. It is just counting.",
+      "Five people. Mia knows the other four. Mia has four friends. Everyone else has one.",
+      "Ask each person. Four of the five have a friend with more friends.",
+      "The average person has 1.6 friends. The average friend has 2.5.",
+      "Popular people appear on more lists. So friends are not a fair sample.",
+      "It is an average, not a rule. It says nothing about you.",
+      "Researchers watched students' friends. Their flu peaked two weeks earlier. A counting quirk became a warning."
+    ],
+    "closing": "Do you think your friends have more friends than you? Guess!"
+  },
+  "tr": {
+    "frames": [
+      "Ortalamada arkadaşlarının arkadaş sayısı seninkinden fazla. Hakaret gibi. Oysa yalnızca sayma.",
+      "Beş kişi. Mia diğer dördüyle arkadaş. Mia'nın dört arkadaşı var. Diğerlerinin birer.",
+      "Herkese arkadaşlarını sor. Beş kişiden dördünün, kendisinden daha çok arkadaşı olan bir arkadaşı var.",
+      "Ortalama kişinin 1,6 arkadaşı var. Ortalama arkadaşın 2,5 arkadaşı var.",
+      "Popüler insanlar daha çok listede yer alır. Arkadaşların adil bir örnek değil.",
+      "Bu bir ortalama, kural değil. Senin hakkında hiçbir şey ölçmüyor.",
+      "Araştırmacılar öğrencilerin arkadaşlarını izledi. Onların gribi iki hafta önce zirve yaptı. Sayma tuhaflığı erken uyarı oldu."
+    ],
+    "closing": "Arkadaşlarının senden çok arkadaşı olduğunu düşünüyor musun? Bir tahmin yap!"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Two children, at least one a boy. Chance both are boys? Most say one in two.",
+      "List the families: boy-boy, boy-girl, girl-boy, girl-girl. All equally likely.",
+      "At least one is a boy. Girl-girl is out. Three equally likely families remain.",
+      "Only one of those three has two boys. So the chance is one in three.",
+      "Instead, meet a random child: a boy. Now the other is a boy half the time.",
+      "Martin Gardner posed it in 1959. He later admitted the wording was ambiguous.",
+      "State the procedure and maths settles it. Filter: one in three. Random child: one in two."
+    ],
+    "closing": "Did your first answer change as you read? Which frame convinced you?"
+  },
+  "tr": {
+    "frames": [
+      "İki çocuk, en az biri oğlan. İkisi de oğlan olma şansı? Çoğu kişi ikide bir der.",
+      "Aileleri sırala: oğlan-oğlan, oğlan-kız, kız-oğlan, kız-kız. Hepsi eşit olasılıklı.",
+      "En az biri oğlan. Kız-kız eleniyor. Eşit olasılıklı üç aile kalıyor.",
+      "Kalan üç aileden yalnızca birinde iki oğlan var. Yani şans üçte bir, ikide bir değil.",
+      "Bunun yerine rastgele bir çocukla tanıştın ve o oğlan. Şimdi öbür çocuk yarı yarıya oğlan.",
+      "Martin Gardner bunu 1959'da sordu. Sonra ifadenin belirsiz olduğunu kabul etti.",
+      "Yöntem belirtilince matematik kesin. Süzgeçte üçte bir, rastgele çocukta ikide bir."
+    ],
+    "closing": "Okurken ilk yanıtın değişti mi? Hangi kare seni ikna etti?"
+  }
+}

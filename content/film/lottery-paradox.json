@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A fair lottery: a thousand tickets, one winner. You hold ticket one. It will lose, surely.",
+      "Kyburg, 1961: accept what is overwhelmingly likely. So accept that ticket one will lose.",
+      "Every ticket is alike. For each one you accept: it will lose.",
+      "Join them: you accept all tickets lose, yet you know one wins. A contradiction.",
+      "Three principles clash: accept the likely, avoid contradiction, accept your beliefs joined together.",
+      "Something must go. Kyburg dropped the joining rule. Others reject the first principle.",
+      "No agreed solution exists. It is central in epistemology. Its cousin is the preface paradox."
+    ],
+    "closing": "Will ticket one lose? Will all tickets lose? How do you decide?"
+  },
+  "tr": {
+    "frames": [
+      "Adil piyango: bin bilet, bir kazanan. Elinde bir numaralı bilet var. Kaybeder, değil mi?",
+      "Kyburg, 1961: ezici biçimde olası olanı kabul etmek makul. O hâlde bir numaralı bilet kaybeder.",
+      "Piyango adil, her bilet aynı durumda. Her biri için kabul ediyorsun: kaybedecek.",
+      "Birleştir: hepsinin kaybedeceğini kabul ediyorsun, ama birinin kazanacağını biliyorsun. Çelişki.",
+      "Üç ilke çatışıyor: çok olası olanı kabul et, çelişkiyi kabul etme, kabullerini birleştir.",
+      "Bir şey gitmeli. Kyburg birleştirme kuralını bıraktı. Başkaları ilk ilkeyi reddediyor.",
+      "Uzlaşılmış çözüm yok. Piyango paradoksu epistemolojinin merkezî konusu. Akrabası önsöz paradoksu."
+    ],
+    "closing": "Bir numaralı bilet kaybeder mi? Hepsi kaybeder mi? Nasıl karar veriyorsun?"
+  }
+}

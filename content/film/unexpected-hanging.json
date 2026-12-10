@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A teacher announces a surprise test on one weekday next week. Nobody will know that morning.",
+      "Friday? If it hasn't come by Thursday night, no surprise. So not Friday.",
+      "Now Thursday is last, so it is out. Then Wednesday, Tuesday, Monday. All crossed out.",
+      "The student feels clever. A surprise test is impossible, so the teacher must be wrong.",
+      "Then on Wednesday morning the teacher hands out the test. The student is completely surprised.",
+      "The proof seems fine step by step. Yet the test was a surprise. What is wrong?",
+      "Some say the student assumes too much, others that the announcement cites itself. No agreement."
+    ],
+    "closing": "If nothing happens Monday to Thursday, would a Friday test still surprise you?"
+  },
+  "tr": {
+    "frames": [
+      "Öğretmen gelecek hafta Pazartesi ile Cuma arasında sürpriz bir sınav olacağını söylüyor. Sabahı kimse bilemeyecek.",
+      "Cuma olabilir mi? Perşembe gecesine kadar gelmediyse sürpriz olmaz. Yani Cuma olamaz.",
+      "Şimdi son gün Perşembe, o da çıkıyor. Sonra Çarşamba, Salı, Pazartesi. Hepsi çizildi.",
+      "Öğrenci kendini zeki hissediyor. Sürpriz sınav imkânsız, öğretmen yanılıyor olmalı. Rahatlama zamanı.",
+      "Çarşamba sabahı öğretmen sınavı dağıtıyor. Öğrenci tamamen şaşırıyor. Duyuru gerçek oldu.",
+      "Kanıt adım adım sağlam görünüyor. Yine de sınav bir sürpriz oldu. Yanlış olan ne?",
+      "Kimi öğrencinin fazla şey varsaydığını söylüyor, kimi duyurunun kendinden söz ettiğini. Anlaşılmış bir cevap yok."
+    ],
+    "closing": "Pazartesi'den Perşembe'ye hiçbir şey olmazsa Cuma sınavı yine şaşırtır mıydı?"
+  }
+}

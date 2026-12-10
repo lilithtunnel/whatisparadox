@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Endless stars would fill every sight line. The sky should blaze. Yet it is dark.",
+      "Kepler discussed it around 1610. Halley and Cheseaux sharpened it. Olbers wrote of it in 1823.",
+      "In a vast forest, every sight line ends on a trunk. Endless stars should too.",
+      "Maybe stars run out. Maybe far light is too faint. Maybe light has not arrived yet.",
+      "The universe has a finite age. Light has finite speed. Only nearby starlight has arrived.",
+      "Expansion only dims the glow about three to four times. Finite age matters most.",
+      "The sky is dark because stars have not shone forever. Darkness is a cosmic clue."
+    ],
+    "closing": "Which answer would you have guessed: stars run out, too faint, or no time?"
+  },
+  "tr": {
+    "frames": [
+      "Sonsuz yıldızlı evrende her görüş hattı bir yıldıza çarpardı. Gökyüzü kavururdu. Oysa karanlık.",
+      "Kepler 1610 dolaylarında tartıştı. Halley ve Cheseaux keskinleştirdi. Olbers 1823'te yazdı.",
+      "Kocaman bir ormanda her görüş hattı bir gövdede biter. Sonsuz yıldızlı evren de öyle olmalı.",
+      "Belki yıldızlar bitiyor. Belki uzak ışık çok sönük. Belki ışığın ulaşmasına zaman olmadı.",
+      "Evrenin yaşı sonlu, ışığın hızı da sonlu. Yalnız yakın yıldızların ışığı ulaştı.",
+      "Genişleme parıltıyı yalnızca üç dört kat azaltıyor. Asıl önemli olan sonlu yaş.",
+      "Gökyüzü karanlık, çünkü yıldızlar sonsuza dek parlamadı. Karanlık gece, evrenin tarihine bir ipucu."
+    ],
+    "closing": "Hangisini tahmin ederdin: yıldızlar bitiyor, ışık sönük, ya da zaman yok?"
+  }
+}

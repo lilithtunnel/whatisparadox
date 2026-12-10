@@ -10,12 +10,12 @@
 // Needs, outside the project dependencies (so the Cloudflare build never installs them):
 //   npm install --no-save @resvg/resvg-js      and ffmpeg on PATH (or FFMPEG=<path to ffmpeg>)
 
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, mkdtempSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, mkdtempSync, existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
-import { FPS, N, SQUARE, VERTICAL, segments, filmBase, filmOverlay, composite } from './motion.mjs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { FPS, N, SQUARE, VERTICAL, segments, filmBase, filmOverlay, composite, filmText } from './motion.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -51,7 +51,12 @@ if (unknown.length) {
   process.exit(1);
 }
 
-const font = { loadSystemFonts: true, defaultFontFamily: process.env.IG_FONT || (process.platform === 'linux' ? 'Gelasio' : 'Georgia') };
+// Loading every system font costs more than a render, so point resvg at Georgia's files directly when they exist.
+const GEORGIA = ['georgia.ttf', 'georgiab.ttf', 'georgiai.ttf', 'georgiaz.ttf'].map((f) => join(process.env.WINDIR ?? 'C:/Windows', 'Fonts', f)).filter(existsSync);
+const font = GEORGIA.length && !process.env.IG_FONT
+  ? { fontFiles: GEORGIA, loadSystemFonts: false, defaultFontFamily: 'Georgia' }
+  : { loadSystemFonts: true, defaultFontFamily: process.env.IG_FONT || (process.platform === 'linux' ? 'Gelasio' : 'Georgia') };
+const SCENES = join(ROOT, 'content/scenes');
 
 const render = (svg) => new Resvg(svg, { fitTo: { mode: 'width', value: LAYOUT.w }, font }).render().asPng();
 const png = (svg) => `data:image/png;base64,${render(svg).toString('base64')}`;
@@ -61,28 +66,37 @@ let done = 0;
 const problems = [];
 for (const c of cards) {
   const tr = LANG === 'tr' ? c.tr : null;
-  const frames = c.frames.map((f, i) => ({ svg: tr?.frames?.[i]?.svg ?? f.svg, text: tr?.frames?.[i]?.text_ig ?? f.text_ig }));
+  // Short intertitles written for the film, where they exist (content/film/<slug>.json); else the card's Instagram text.
+  const film = filmText(join(ROOT, 'content/film'), c.slug, LANG);
+  const frames = c.frames.map((f, i) => ({ svg: tr?.frames?.[i]?.svg ?? f.svg, text: film?.frames?.[i] ?? tr?.frames?.[i]?.text_ig ?? f.text_ig }));
   if (frames.some((f) => !f.svg)) { problems.push(`${c.slug}: a frame has no art`); continue; }
   const segs = segments({
     title: tr?.title ?? c.title,
     sub: SUB[LANG] ?? SUB.en,
     frames,
-    closing: tr?.engagement?.question ?? c.engagement?.question,
-    layout: LAYOUT
+    closing: film?.closing ?? tr?.engagement?.question ?? c.engagement?.question,
+    layout: LAYOUT,
+    staged: existsSync(join(SCENES, `${c.slug}.mjs`)) ? (await import(pathToFileURL(join(SCENES, `${c.slug}.mjs`)).href)).default(LANG) : []
   });
 
   const tmp = mkdtempSync(join(tmpdir(), `wip-${c.slug}-`));
   try {
     // Layers: each segment's sepia picture once, each effect overlay once (shared by all cards), then one quick
     // composite per (segment, effect step) actually used; the timeline points at those, 1/FPS each.
-    const base = segs.map((_, j) => png(filmBase(segs, j, LAYOUT)));
+    // Still segments have one picture; staged scenes (actors that move) have one per step.
+    const bases = new Map();
+    const base = (j, t) => {
+      const key = segs[j].at ? `${j}.${t}` : `${j}`;
+      if (!bases.has(key)) bases.set(key, png(filmBase(segs, j, LAYOUT, t)));
+      return bases.get(key);
+    };
     const made = new Map();
-    const still = (j, k) => {
-      const key = `${j}-${k}`;
+    const still = (j, k, t) => {
+      const key = segs[j].at ? `${j}.${t}-${k}` : `${j}-${k}`;
       if (!made.has(key)) {
         const file = join(tmp, `${key}.png`);
-        // No text in a composite: skip loading system fonts, which costs more than the render itself.
-        writeFileSync(file, new Resvg(composite(base[j], OVERLAY[k], k, LAYOUT), { font: { loadSystemFonts: false } }).render().asPng());
+        // No text in a composite: skip loading fonts, which costs more than the render itself.
+        writeFileSync(file, new Resvg(composite(base(j, t), OVERLAY[k], k, LAYOUT), { font: { loadSystemFonts: false } }).render().asPng());
         made.set(key, file.replace(/\\/g, '/'));
       }
       return made.get(key);
@@ -90,7 +104,7 @@ for (const c of cards) {
     const list = [];
     let g = 0, last = '';
     segs.forEach((s, j) => {
-      for (let t = 0; t < s.steps; t++, g++) { last = still(j, g % N); list.push(`file '${last}'\nduration ${1 / FPS}`); }
+      for (let t = 0; t < s.steps; t++, g++) { last = still(j, g % N, t); list.push(`file '${last}'\nduration ${1 / FPS}`); }
     });
     list.push(`file '${last}'`); // concat needs the last file twice
     const listFile = join(tmp, 'list.txt');

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A hotel with infinitely many rooms. Tonight, every room is taken.",
+      "A traveller asks for a room. The clerk has an idea.",
+      "Everyone moves one room along: 1 to 2, 2 to 3. Room 1 is free.",
+      "Infinitely many travellers arrive. Everyone moves to double their room number. Odd rooms are free.",
+      "Infinitely many buses, each with infinite passengers? Clever room assignments still exist.",
+      "Same size means paired off with none left over. So odd rooms equal all rooms.",
+      "No contradiction. Our idea of full comes from finite things. Infinite rooms change it."
+    ],
+    "closing": "Which feels most wrong: the move, the odd rooms, or the buses?"
+  },
+  "tr": {
+    "frames": [
+      "Sonsuz odalı bir otel. Bu gece her oda dolu.",
+      "Bir yolcu oda istiyor. Görevlinin bir fikri var.",
+      "Herkes bir oda ileri geçiyor: 1'den 2'ye, 2'den 3'e. 1 numara boş.",
+      "Sonsuz yolcu geliyor. Herkes oda numarasının iki katına geçiyor. Tek odalar boş.",
+      "Sonsuz otobüs, her birinde sonsuz yolcu? Yine de herkese oda vermenin yolları var.",
+      "Aynı büyüklük, artan kalmadan eşleşmek demek. Tek odalar, bütün odalar kadar çok.",
+      "Çelişki yok. Dolu hakkındaki alışkanlıklarımız sonlu şeylerden geliyor. Sonsuzda anlam değişir."
+    ],
+    "closing": "Sana en yanlış gelen hangisi: oda değiştirme, tek odalar, otobüsler?"
+  }
+}

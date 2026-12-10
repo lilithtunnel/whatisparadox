@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "One town barber shaves exactly the men who do not shave themselves. Who shaves him?",
+      "Say he shaves himself. But he shaves only men who do not. So he cannot.",
+      "Say he does not. Then the rule says he shaves himself. Another contradiction.",
+      "So no such barber can exist. No one can follow that rule.",
+      "Russell found the same loop in collections. Gather those not containing themselves. Does it contain itself?",
+      "Mathematicians changed how collections are built. Russell used levels. Zermelo wrote new rules in 1908.",
+      "The barber's answer: he does not exist. The deeper puzzle has more than one answer."
+    ],
+    "closing": "Can you invent a rule no one could ever follow?"
+  },
+  "tr": {
+    "frames": [
+      "Kasabada tek berber var. Kendini tıraş etmeyenleri tıraş ediyor, başkasını etmiyor. Berberi kim tıraş ediyor?",
+      "Diyelim kendini tıraş ediyor. Ama o yalnızca kendini tıraş etmeyenleri tıraş ediyor. Olamaz.",
+      "Diyelim etmiyor. O zaman kural gereği kendini tıraş etmesi gerekir. Yine çelişki.",
+      "Sade cevap: böyle bir berber var olamaz. Bu kuralı kimse izleyemez.",
+      "Russell aynı döngüyü kümelerde buldu. Kendini içermeyen tüm kümeleri topla. Bu küme kendini içeriyor mu?",
+      "Matematikçiler küme kurma kurallarını değiştirdi. Russell seviyeler kullandı. Zermelo 1908'de yeni kurallar yazdı.",
+      "Berberin cevabı kısa: yok. Daha derin bulmacanın birden fazla cevabı var."
+    ],
+    "closing": "Berberinki gibi kimsenin izleyemeyeceği bir kural uydurabilir misin?"
+  }
+}

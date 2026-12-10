@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A page says it is intentionally left blank. Then what is that sentence doing there?",
+      "Blank pages are not mistakes. Chapters often start on right-hand pages.",
+      "A short notice tells readers the emptiness is deliberate. Nothing is missing.",
+      "The notice is printed on the page. Now the page is not blank.",
+      "It depends on the word blank. If blank means nothing printed, the notice is false.",
+      "Writers play with it. One comedian printed unintentionally left blank.",
+      "Self-reference alone is no paradox. Say what blank covers, and the tension fades."
+    ],
+    "closing": "Have you ever found a page saying it is intentionally left blank?"
+  },
+  "tr": {
+    "frames": [
+      "Bir sayfa bilerek boş bırakıldığını söylüyor. O cümle orada ne yapıyor?",
+      "Boş sayfalar hata değil. Bölümler sık sık sağ sayfada başlar.",
+      "Kısa bir not boşluğun kasıtlı olduğunu söyler. Hiçbir şey eksik değil.",
+      "Not, anlattığı sayfaya basılmış. Artık sayfa boş değil.",
+      "Belki bir sözcüğe bağlı. Hiçbir şey basılmamış demekse boş, not yanlış.",
+      "Yazarlar bununla oynuyor. Bir komedyen istemeden boş bırakılmıştır yazdı.",
+      "Kendine atıf tek başına paradoks yapmaz. Boşun kapsamını söyleyince gerilim sönüyor."
+    ],
+    "closing": "Hiç bilerek boş bırakıldığını söyleyen bir sayfa buldun mu?"
+  }
+}

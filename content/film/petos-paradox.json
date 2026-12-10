@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A whale has 1,000 times your cells. One bad cell starts cancer. Why aren't whales sicker?",
+      "Each division can copy badly. More cells and years mean more divisions, so more risk.",
+      "Peto compared mice and people: 1,000 times the cells, 30 times the lifespan. Similar cancer risk.",
+      "A 2015 study of 36 mammals found no size link to cancer. This is Peto's paradox.",
+      "Elephants have twenty copies of gene TP53. Humans have one. Damaged elephant cells self-destruct more.",
+      "It is not one trick. Whales seem to lack extra TP53. Mole rats use other defences.",
+      "Bigger species do get more cancer, but less than size predicts. Evolution found many fixes."
+    ],
+    "closing": "What defences would you give the cells of a very large animal?"
+  },
+  "tr": {
+    "frames": [
+      "Balinanın hücresi senden 1.000 kat fazla. Kanser tek hücreyle başlar. Balinalar neden daha çok kanser olmuyor?",
+      "Her bölünmede kopyalama hatası olabilir. Hücre ve yıl arttıkça bölünme, yani risk artar.",
+      "Peto fareyle insanı kıyasladı: 1.000 kat hücre, 30 kat ömür. Kanser riski benzer.",
+      "Hayvanat bahçesindeki 36 memeliyle 2015'te yapılan çalışma büyüklükle kanser arasında bağ bulmadı. Buna Peto paradoksu dendi.",
+      "Fillerde TP53 geninden yirmi kopya var. İnsanda bir. Hasarlı fil hücreleri daha sık kendini yok eder.",
+      "Tek numara yok. Balinalarda fazladan TP53 kopyası yok gibi. Köstebek fareleri başka savunmalar kullanıyor.",
+      "Yeni veriler: büyük türlerde kanser daha çok, ama büyüklüğün öngördüğünden az. Evrim birçok çözüm bulmuş."
+    ],
+    "closing": "Çok büyük bir hayvan tasarlasan hücrelerine hangi savunmaları verirdin?"
+  }
+}

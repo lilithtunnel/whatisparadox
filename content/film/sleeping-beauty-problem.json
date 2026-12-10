@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Sunday: a fair coin is tossed. Heads, she wakes Monday. Tails, she wakes Monday and Tuesday.",
+      "Her memory is wiped between wakings. Each time she's asked: how likely is heads?",
+      "Halfers say one half. The coin is fair, and waking taught her nothing. Lewis defended this.",
+      "Thirders say one third. Three wakings: heads Monday, tails Monday, tails Tuesday. Only one is heads.",
+      "Each side has a strong argument. Thirders count wakings. Halfers respect the fair coin.",
+      "Elga made it famous in 2000. Lewis replied in 2001. Most published views are thirders.",
+      "The problem is still open. Both one third and one half have careful defenders."
+    ],
+    "closing": "You wake up and are asked. What is your answer, and why?"
+  },
+  "tr": {
+    "frames": [
+      "Pazar: adil bir para atılıyor. Tura gelirse Pazartesi, yazı gelirse Pazartesi ve Salı uyandırılıyor.",
+      "Uyanmalar arasında belleği siliniyor. Her uyanışta paranın tura geldiğine dair inanç derecesi soruluyor.",
+      "Yarımcılar yarım diyor. Para adil, uyanmak ona bir şey öğretmedi. David Lewis savundu.",
+      "Üçtebirciler üçte bir diyor. Üç uyanış: tura Pazartesi, yazı Pazartesi, yazı Salı. Yalnızca biri tura.",
+      "Her tarafın güçlü bir argümanı var. Üçtebirciler uyanışları sayıyor. Yarımcılar adil parayı koruyor.",
+      "Elga bunu 2000'de ünlü yaptı. Lewis 2001'de yanıtladı. Yayımlanmış görüşlerin çoğu üçtebirci.",
+      "Problem hâlâ açık. Üçte birin de yarımın da özenli savunucuları var."
+    ],
+    "closing": "Deneyde uyanıp soruluyorsun. Yanıtın ne ve en iyi nedenin ne?"
+  }
+}

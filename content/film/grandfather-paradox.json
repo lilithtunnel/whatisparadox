@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Travel back in time. You arrive before your parents were born.",
+      "Two young people who have not met. They are your grandparents.",
+      "Stop them ever meeting. Your parent is never born. Neither are you.",
+      "But then you could not have travelled back. They would meet after all.",
+      "One answer: the past cannot change. You were always part of what happened.",
+      "Another: you enter a different branch of history. Yours stays untouched.",
+      "A third view: going back is impossible. Each answer has a price."
+    ],
+    "closing": "Which convinces you: fixed past, another branch, or going back is impossible?"
+  },
+  "tr": {
+    "frames": [
+      "Zamanda geriye gidiyorsun. Anne babanın doğumundan çok önce varıyorsun.",
+      "Henüz tanışmamış iki genç. Onlar senin büyükanne ve büyükbaban.",
+      "Onların tanışmasını engellediğini varsay. Ebeveynin hiç doğmuyor. Sen de doğmuyorsun.",
+      "Ama doğmasaydın geriye gidemezdin. O zaman yine tanışırlardı.",
+      "Bir cevap: geçmiş değişmez. Sen her zaman olanın parçasıydın.",
+      "Başka cevap: tarihin farklı bir dalına giriyorsun. Seninki olduğu gibi kalıyor.",
+      "Üçüncü görüş: geriye gitmek imkânsız. Her cevabın bir bedeli var."
+    ],
+    "closing": "Hangisi seni ikna ediyor: geçmiş değişmez, başka dal, ya da geriye gitmek imkânsız?"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A cat's fate hangs on one atom. The atom is decayed and not. The cat too?",
+      "Schrödinger imagined this in 1935. A decay breaks a poison flask. No decay, the cat lives.",
+      "Before measuring, the atom is a mix of both outcomes. So the cat seems mixed too.",
+      "Schrödinger meant it as an absurd result. Where do the quantum rules stop?",
+      "Physicists differ. One outcome, or separate branches, or collapse before anyone looks.",
+      "A tuning fork of ten trillion atoms was superposed. Nothing close to a cat yet.",
+      "No one agrees which reading is right. The measurement problem is still unsolved."
+    ],
+    "closing": "Which reading seems most natural: one outcome, many branches, or early collapse?"
+  },
+  "tr": {
+    "frames": [
+      "Bir kedinin kaderi tek bir atoma bağlı. Atom hem bozunmuş hem bozunmamış. Kedi de mi?",
+      "Schrödinger bunu 1935'te kurguladı. Sayaç bozunma yakalarsa zehir şişesi kırılır. Yakalamazsa kedi yaşar.",
+      "Ölçümden önce atom iki sonucun karışımıdır. Zehre bağlanınca kedi de karışmış görünür.",
+      "Schrödinger kedinin ikisi birden olabileceğini düşünmedi. Bunu saçma bir sonuç diye sundu. Kuantum kuralları nerede bitiyor?",
+      "Fizikçiler ayrışıyor. Ölçümde tek sonuç, ayrı dallarda iki sonuç ya da kimse bakmadan çöküş.",
+      "Deneyler iyonları, devreleri ve on trilyon atomluk bir diyapazonu süperpozisyona soktu. Kediye yakın hiçbir şey yok.",
+      "Hangi yorumun doğru olduğunda anlaşma yok. Ölçüm problemi hâlâ çözülmedi."
+    ],
+    "closing": "Kedinin hangi yorumu sana en doğal geliyor: tek sonuç, çok dal, erken çöküş?"
+  }
+}

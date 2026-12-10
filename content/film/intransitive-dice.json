@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Four odd dice. Higher roll wins. Whichever you pick, they can pick one that beats it.",
+      "A: 4,4,4,4,0,0. B: 3,3,3,3,3,3. C: 6,6,2,2,2,2. D: 5,5,5,1,1,1.",
+      "A against B: A rolls four on four faces of six. A wins two in three.",
+      "B against C: C's four twos lose to three. B wins two in three.",
+      "C against D: sixes always win, twos beat ones. C wins two in three.",
+      "D against A: fives always win, ones beat zeros. D wins two in three.",
+      "A beats B, B beats C, C beats D, D beats A. No die is best."
+    ],
+    "closing": "You choose first, but you must pick one. Which die, and why?"
+  },
+  "tr": {
+    "frames": [
+      "Dört garip zar. Yüksek atış kazanır. Hangisini seçersen seç, rakip onu yenen birini seçer.",
+      "A: 4,4,4,4,0,0. B: 3,3,3,3,3,3. C: 6,6,2,2,2,2. D: 5,5,5,1,1,1.",
+      "A–B: B hep üç atar. A altı yüzün dördünde dört atar. A üçte iki kazanır.",
+      "B–C: C'nin dört yüzündeki ikiler üçe yenilir. B üçte iki kazanır.",
+      "C–D: altılar hep kazanır, ikiler birleri yener. C üçte iki kazanır.",
+      "D–A: beşler hep kazanır, birler sıfırı yener. D üçte iki kazanır.",
+      "A, B'yi yener, B, C'yi, C, D'yi, D, A'yı. En iyi zar yok."
+    ],
+    "closing": "Önce sen seçersin ama bir zar seçmelisin. Hangisini ve neden?"
+  }
+}

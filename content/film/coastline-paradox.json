@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "How long is a coastline? Lay a ruler end to end and count the steps.",
+      "A big ruler jumps over every small bay. Count its steps for a first answer.",
+      "A smaller ruler hugs the shore. The coast is unchanged, yet the answer is longer.",
+      "Smaller still, and the answer grows again. Length is not fixed: it depends on the ruler.",
+      "A smooth circle settles to one length. A coast keeps growing as the ruler shrinks.",
+      "An endlessly jagged curve has unlimited length. Real coasts act a little like that.",
+      "Real coasts are not jagged forever. There is no single true length, only one per ruler."
+    ],
+    "closing": "Two people measure one coast with different rulers. Who is right?"
+  },
+  "tr": {
+    "frames": [
+      "Bir kıyı ne kadar uzun? Bir cetveli ucu ucuna diz, adımları say.",
+      "Büyük cetvel her küçük koyun üstünden atlıyor. İlk cevap için adımları say.",
+      "Daha küçük cetvel kıyıyı daha yakından izliyor. Kıyı değişmedi ama cevap uzadı.",
+      "Daha da küçük cetvel, cevap yine büyüyor. Uzunluk sabit değil, cetvelin boyuna bağlı.",
+      "Daire gibi pürüzsüz bir eğride cevaplar oturur. Kıyıda cetvel küçüldükçe yükselmeye devam eder.",
+      "Pürüzsüz eğri tek uzunlukta oturur. Sonsuz girintili eğrinin uzunluğu sınırsız büyür. Kıyılar biraz öyle.",
+      "Gerçek kıyı küçük ölçekte pürüzsüzleşir. Tek gerçek uzunluk yok, cetvele göre uzunluk var."
+    ],
+    "closing": "İki kişi aynı kıyıyı farklı cetvelle ölçüyor. Kim haklı?"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "One twin stays on Earth. The other flies off near light speed and returns. Same age?",
+      "Relativity says the traveller returns younger. A fast-moving clock runs slow, as seen from home.",
+      "But motion is relative. The traveller says Earth moved, so home is younger. Who is right?",
+      "The twins are not equal. Only one turns around and switches frames. That breaks the symmetry.",
+      "Each twin feels time pass normally. The gap shows only when they meet and compare clocks.",
+      "In 1971, atomic clocks flew twice around the world on airliners. They differed as relativity predicted.",
+      "Solved: the journeys differ and the clocks match relativity. The debate is about explanation, not result."
+    ],
+    "closing": "One twin flies off near light speed and returns. Who is younger?"
+  },
+  "tr": {
+    "frames": [
+      "Özdeş ikizlerden biri Dünya'da kalıyor. Öbürü ışık hızına yakın uçup dönüyor. Hâlâ aynı yaştalar mı?",
+      "Görelilik, yolcu ikizin eve daha genç döndüğünü söylüyor. Hızlı giden saat, geride kalana göre yavaş işler.",
+      "Ama hareket göreli. Yolcu Dünya'nın uzaklaştığını söyleyebilir, o zaman evdeki ikiz daha genç. Kim haklı?",
+      "İkizler eşit değil. Yalnızca biri dönüp çerçeve değiştirmek zorunda. Bu simetriyi bozuyor.",
+      "Her ikiz zamanın normal aktığını hissediyor. Fark ancak buluşup saatleri karşılaştırınca görünüyor.",
+      "1971'de atom saatleri yolcu uçaklarıyla dünyanın çevresinde iki kez uçtu. Yer saatlerinden göreliliğin öngördüğü kadar farklıydılar.",
+      "Çözüldü: yolculuklar farklı, saatler görelilikle uyuşuyor. Tartışma sonuçta değil, en iyi açıklamada."
+    ],
+    "closing": "Bir ikiz ışık hızına yakın uçup dönüyor. Kim daha genç?"
+  }
+}

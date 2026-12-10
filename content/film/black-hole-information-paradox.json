@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Throw a book into a black hole. Information should never vanish. Where does it go?",
+      "Hawking showed black holes give off a faint glow. Over vast time they shrink and fade.",
+      "The glow looks the same whatever fell in. If the hole vanishes, information seems destroyed.",
+      "Page's test: the glow's information should rise, then fall. That hump is the Page curve.",
+      "In 2019, replica wormholes reproduced the Page curve. A major step, though in simplified settings.",
+      "Information may leak out, stay in a remnant, or be lost. Physicists disagree.",
+      "This is an active research area. Progress is real, but the book's fate is still debated."
+    ],
+    "closing": "Does information escape, stay in a remnant, or vanish? What do you believe?"
+  },
+  "tr": {
+    "frames": [
+      "Bir kitabı kara deliğe at. Kuantum kuralları bilginin asla yok olmaması gerektiğini söylüyor. Nereye gidiyor?",
+      "Hawking kara deliklerin soluk bir parıltı yaydığını gösterdi. Çok uzun sürede küçülüp sönüyorlar.",
+      "Parıltı içeri ne düşerse düşsün aynı görünüyor. Kara delik yok olursa bilgi de yok olmuş gibi.",
+      "Page'in testi: parıltının bilgisi artmalı, sonra düşmeli. Bu tümsek Page eğrisi.",
+      "2019'da kopya solucan delikleri Page eğrisini yeniden üretti. Büyük adım, ama basitleştirilmiş ayarlarda.",
+      "Bilgi sızabilir, bir kalıntıda kalabilir ya da kaybolabilir. Fizikçiler aynı fikirde değil.",
+      "Paradoks etkin bir araştırma alanı. İlerleme gerçek, ama kitaba ne olduğu hâlâ tartışılıyor."
+    ],
+    "closing": "Hangisi daha inandırıcı: bilgi kaçıyor, kalıntıda kalıyor ya da kayboluyor?"
+  }
+}

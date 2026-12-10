@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A room of 23 people. Would you bet two share a birthday? Many say no.",
+      "We ask about our own birthday. That is 22 chances. But any pair counts.",
+      "Count pairs: 22, then 21, then 20, and so on. In all, 253 pairs.",
+      "23 people make 253 pairs. Pairs grow faster than people. So matches come sooner.",
+      "Flip it: no match at all. Each newcomer avoids earlier birthdays. At 23, under half.",
+      "With 23 people, a match is about 50.7 percent likely. With 70, about 99.9 percent.",
+      "The maths is settled, and anyone can check it. Our intuition counted the wrong thing."
+    ],
+    "closing": "How many people make a shared birthday 99 percent likely? Guess first."
+  },
+  "tr": {
+    "frames": [
+      "23 kişilik bir oda. İkisinin doğum günü aynı olur mu, bahse girer miydin? Çoğumuz hayır derdi.",
+      "Genelde birinin bizim doğum günümüzü paylaşıp paylaşmadığını soruyoruz. Bu yalnızca 22 şans. Herhangi iki kişi sayılır.",
+      "Çiftleri say: 22, sonra 21, sonra 20, böyle sürüyor. Toplam 253 çift.",
+      "23 kişi, 253 çift. Çiftler insanlardan çok daha hızlı artıyor. Eşleşme şansı hızla yükseliyor.",
+      "Tersinden say: hiç eşleşmeme şansı. Her yeni kişi öncekilerden kaçınmalı. 23 kişide bu yarının biraz altında.",
+      "23 kişide ortak doğum günü şansı yaklaşık yüzde 50,7. 70 kişide yaklaşık yüzde 99,9.",
+      "Hesap kesin, herkes kontrol edebilir. Sezgimiz yanlış şeyi saydı. Dengesizlik eşleşmeyi artırır."
+    ],
+    "closing": "Bakmadan tahmin et: kaç kişi ortak doğum gününü yüzde 99 kesin yapar?"
+  }
+}

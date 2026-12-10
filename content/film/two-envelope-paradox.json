@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Two sealed envelopes. One holds twice the other. You pick one, then may swap.",
+      "Call your amount x. The other holds 2x or x/2. Each looks equally likely.",
+      "Average: half of 2x plus half of x/2 is 1.25x. So swapping seems to pay.",
+      "The same argument works for the other envelope. So swap back, then swap again, forever.",
+      "One diagnosis: x changes meaning. If yours is smaller, the other is 2x. If larger, x/2.",
+      "Another: the argument needs unlimited amounts and infinite expected value. Real money has a smallest coin.",
+      "Is it solved? Not everyone agrees which step fails. A 2025 paper separates four versions."
+    ],
+    "closing": "Would you swap? And what goes wrong in the argument that says yes?"
+  },
+  "tr": {
+    "frames": [
+      "İki mühürlü zarf. Birinde ötekinin iki katı para var. Birini seçiyorsun, sonra değiştirebilirsin.",
+      "Miktarına x de. Öbüründe 2x ya da x/2 var. Körlemesine seçtin, iki durum eşit olası görünüyor.",
+      "Ortalama: 2x'in yarısı artı x/2'nin yarısı, 1,25x. Bu x'ten fazla, takas kârlı görünüyor.",
+      "Aynı argüman öbür zarf için de geçerli. Geri takas et, sonra yine, sonsuza dek.",
+      "Bir teşhis: x anlam değiştiriyor. Seninki küçükse öbürü 2x, büyükse x/2. Durumlar farklı.",
+      "Başka teşhis: argüman sınırsız miktar, sonsuz beklenen değer istiyor. Gerçek paranın en küçük birimi var.",
+      "Çözüldü mü? Hangi adımın başarısız olduğunda anlaşma yok. 2025 tarihli bir makale argümanın dört sürümünü ayırıyor."
+    ],
+    "closing": "Zarfları takas eder miydin? Evet diyen argümanda sence ne yanlış?"
+  }
+}

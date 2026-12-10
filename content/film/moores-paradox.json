@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Say it: it is raining, but I do not believe it. Absurd, yet not contradictory.",
+      "Moore spotted it, Wittgenstein named it. P is true, and I do not believe P.",
+      "The content is consistent: rain and no belief can coexist. Yet it sounds absurd. Why?",
+      "Change tense or speaker and it is fine: I did not believe it. He does not.",
+      "Second form: it is raining, but I believe it is not. Call them omissive and commissive.",
+      "Explanations compete. Asserting suggests belief. Believing both is inconsistent. Assertion signals you have grounds.",
+      "No single account has won. The puzzle still shapes work on how saying links to believing."
+    ],
+    "closing": "Why does “it is raining but I do not believe it” sound absurd?"
+  },
+  "tr": {
+    "frames": [
+      "Söylemeyi dene: yağmur yağıyor, ama buna inanmıyorum. Saçma, yine de düz bir çelişki değil.",
+      "Moore fark etti, Wittgenstein adlandırdı. Örüntü: P doğrudur ve ben P'ye inanmıyorum.",
+      "İçerik tutarlı: yağmur yağabilir, ben inanmıyor olabilirim. Yine de birlikte söylemek saçma. Neden?",
+      "Zamanı ya da konuşanı değiştir, sorun kalmaz: inanmıyordum. O inanmıyor.",
+      "İkinci biçim: yağmur yağıyor, ama yağmadığına inanıyorum. Filozoflar bunlara ihmal ve üstlenme diyor.",
+      "Açıklamalar yarışıyor. İleri sürmek inancı düşündürür. İkisine inanmak tutarsız. İleri sürmek dayanağı gösterir.",
+      "Hiçbir açıklama kazanmadı. Bulmaca, söylemenin inanmakla bağını inceleyen çalışmaları hâlâ sürüklüyor."
+    ],
+    "closing": "Yağmur yağıyor ama buna inanmıyorum demek neden saçma geliyor?"
+  }
+}

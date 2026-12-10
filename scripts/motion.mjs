@@ -6,10 +6,15 @@
 // Two layouts: SQUARE (1080x1080, the site) and VERTICAL (1080x1920, Reels/Stories/Shorts). In the vertical one the
 // picture sits as a film strip in the middle, inside the area Instagram's own buttons and captions leave free.
 
+import { play } from './stage.mjs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
 export const FPS = 8; // silent-film cadence: every effect changes on these steps
 export const N = 12; // length of the effect cycle in steps (1.5 s)
-export const SCENE = 3.2; // seconds a picture is on screen
-export const TITLE = 3.5; // seconds for the opening title card
+export const SCENE = 5; // seconds a scene is on screen (staged scenes are timed to fit)
+export const TITLE = 2.5; // seconds for the opening title card
+export const MAX = 90; // the whole film fits in this many seconds: intertitles give way if it would not
 export const SQUARE = { w: 1080, h: 1080 };
 export const VERTICAL = { w: 1080, h: 1920 };
 const FONT = "Georgia, Gelasio, 'Times New Roman', 'Liberation Serif', serif";
@@ -19,7 +24,15 @@ const SITE = 'whatisparadox.com';
 
 // Intertitles stay up long enough to read: 2 s plus about a quarter second per word, at most 10 s, on whole steps.
 const steps = (sec) => Math.max(1, Math.round(sec * FPS));
-export const readSecs = (text) => steps(Math.min(10, 2 + text.trim().split(/\s+/).length * 0.27)) / FPS;
+export const readSecs = (text) => steps(Math.min(8, 1.5 + text.trim().split(/\s+/).length * 0.3)) / FPS;
+// Intertitles put every sentence on a line of its own (a long sentence wraps within its own lines).
+export const sentences = (text) => text.trim().split(/(?<=[.?!…])\s+/).filter(Boolean);
+
+// Short intertitles written for the film (content/film/<slug>.json): { en: { frames: [7], closing }, tr: {...} }.
+export function filmText(dir, slug, lang = 'en') {
+  const f = join(dir, `${slug}.json`);
+  return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8'))[lang] ?? null : null;
+}
 
 const r2 = (x) => Math.round(x * 100) / 100;
 const pct = (x) => Math.round(x * 100000) / 1000;
@@ -120,10 +133,14 @@ export function intertitle(text, L = SQUARE) {
   const tall = L.h > L.w;
   // Vertical cards have room for bigger type: phones show the whole frame small.
   const size = (len > 190 ? 42 : len > 140 ? 46 : len > 90 ? 52 : 58) + (tall ? 10 : 0);
-  const lines = wrap(text, Math.floor(760 / (size * 0.5)));
+  const groups = sentences(text).map((t) => wrap(t, Math.floor((tall ? 880 : 760) / (size * 0.5))));
+  const lh = size * 1.32, sg = size * 0.5; // line height, extra space between sentences
+  const height = groups.reduce((a, g) => a + g.length, 0) * lh - lh + (groups.length - 1) * sg;
   const cy = L.h / 2;
-  const gap = tall ? Math.max(350, (lines.length * size * 1.32) / 2 + 120) : 350;
-  return `${cardFrame(L)}${ornament(cy - gap)}${textBlock(lines, size, cy)}${ornament(cy + gap)}`;
+  let y = cy - height / 2 + size * 0.34;
+  const body = groups.map((g) => g.map((l) => { const t = `<text x="${L.w / 2}" y="${r2(y)}" font-size="${size}" text-anchor="middle" fill="${CREAM}" font-family="${FONT}">${esc(l)}</text>`; y += lh; return t; }).join('') + ((y += sg), '')).join('');
+  const gap = tall ? Math.max(350, height / 2 + size + 120) : Math.max(350, height / 2 + size + 60);
+  return `${cardFrame(L)}${ornament(cy - gap)}${body}${ornament(cy + gap)}`;
 }
 
 function titleCard(title, brand, sub, L) {
@@ -136,7 +153,7 @@ function titleCard(title, brand, sub, L) {
 }
 
 // Vertical scene: the square picture as a frame of film, sprocket holes down both sides, the name above and the address below.
-function stripScene(svg, i, brand, L) {
+function stripScene(art, brand, L) {
   const side = 64, size = L.w - 2 * side, top = Math.round((L.h - size) / 2);
   const holes = [];
   for (let y = 18; y < L.h; y += 92) {
@@ -145,20 +162,31 @@ function stripScene(svg, i, brand, L) {
   return `<rect width="${L.w}" height="${L.h}" fill="${DARK}"/>${holes.join('')}` +
     `<path d="M${side - 4},0 V${L.h} M${L.w - side + 4},0 V${L.h}" stroke="#2A241C" stroke-width="3"/>` +
     smallText(brand, top - 70, 34, ' letter-spacing="8"') +
-    `<g transform="translate(${side} ${top}) scale(${r2(size / 1080 * 10000) / 10000})">${innerSvg(svg, i)}</g>` +
+    `<g transform="translate(${side} ${top}) scale(${r2(size / 1080 * 10000) / 10000})">${art}</g>` +
     smallText(SITE, top + size + 92, 30, ' letter-spacing="3"');
 }
 
-// Segments: [{ steps, body }]. frames: [{ svg, text }]; a frame without text gets no intertitle.
-export function segments({ title, frames, brand = 'WHAT IS PARADOX?', sub = 'a paradox in seven scenes', closing, layout = SQUARE }) {
+// Segments: [{ steps, body, at?, anim? }]. frames: [{ svg, text }]; a frame without text gets no intertitle.
+// staged: optional hand-written scenes (content/scenes/<slug>.mjs, see stage.mjs), one per frame or null; a staged
+// scene replaces the still drawing with actors that move, and carries its own length.
+export function segments({ title, frames, brand = 'WHAT IS PARADOX?', sub = 'a paradox in seven scenes', closing, layout = SQUARE, staged = [] }) {
   const L = layout;
   const tall = L.h > L.w;
+  const place = (art) => (tall ? stripScene(art, brand, L) : art);
   const out = [{ steps: steps(TITLE), body: titleCard(title, brand, sub, L) }];
   frames.forEach((f, i) => {
-    out.push({ steps: steps(SCENE), body: tall ? stripScene(sceneArt(f.svg), i, brand, L) : innerSvg(sceneArt(f.svg), i) });
-    if (f.text) out.push({ steps: steps(readSecs(f.text)), body: intertitle(f.text, L) });
+    if (staged[i]) {
+      const p = play(staged[i], `a${out.length}`, steps(SCENE));
+      out.push({ steps: p.steps, body: place(p.body), at: (t) => place(p.at(t)), anim: p.anim });
+    } else out.push({ steps: steps(SCENE), body: place(innerSvg(sceneArt(f.svg), i)) });
+    if (f.text) out.push({ steps: steps(readSecs(f.text)), body: intertitle(f.text, L), read: true });
   });
-  if (closing) out.push({ steps: steps(readSecs(closing) + 1), body: intertitle(closing, L) });
+  if (closing) out.push({ steps: steps(readSecs(closing) + 1), body: intertitle(closing, L), read: true });
+  // Too long for MAX: shorten the intertitles evenly, never below 3 seconds.
+  const fixed = out.filter((s) => !s.read).reduce((a, s) => a + s.steps, 0);
+  const read = out.filter((s) => s.read).reduce((a, s) => a + s.steps, 0);
+  const room = steps(MAX) - fixed;
+  if (read > room) for (const s of out) if (s.read) s.steps = Math.max(steps(3), Math.floor((s.steps * room) / read));
   return out;
 }
 
@@ -184,11 +212,21 @@ export function filmSvg({ segs, title, label, layout = SQUARE }) {
   const T = r2(total / FPS);
   const P = r2(N / FPS);
   let at = 0;
+  // Staged actors: one keyframe per step where the pose changes, placed on the film's whole timeline.
+  const actorCss = (s, start) => (s.anim ?? []).map(({ cls, steps: poses }) => {
+    let last = '', k = '';
+    poses.forEach((p, t) => {
+      const v = `transform:${p.tr};opacity:${p.o}`;
+      if (v !== last) { k += `${pct((start + t) / total)}%{${v}}`; last = v; }
+    });
+    return `.${cls}{transform-origin:0 0;transform-box:view-box;animation:${cls} ${T}s step-end infinite}@keyframes ${cls}{${k}}`;
+  }).join('');
   const segCss = segs.map((s, j) => {
     const a = pct(at / total), b = pct((at + s.steps) / total);
+    const ac = actorCss(s, at);
     at += s.steps;
     const keys = j === 0 ? `0%{opacity:1}${b}%{opacity:0}` : `0%{opacity:0}${a}%{opacity:1}${b < 100 ? `${b}%{opacity:0}` : ''}`;
-    return `.q${j}{animation:q${j} ${T}s step-end infinite}@keyframes q${j}{${keys}}`;
+    return `.q${j}{animation:q${j} ${T}s step-end infinite}@keyframes q${j}{${keys}}${ac}`;
   }).join('');
   const cyc = (prop, val) => EFFECTS.map((e, k) => `${pct(k / N)}%{${prop}:${val(e)}}`).join('');
   const css =
@@ -217,10 +255,11 @@ ${EFFECTS.map((e, k) => `<g class="k k${k}">${specks(e, layout)}</g>`).join('')}
 
 // Video, in layers (fast): the sepia picture of segment j once, the effect overlay of step k once,
 // then each moment is the picture moved by that step's weave with the overlay on top.
-export function filmBase(segs, j, layout = SQUARE) {
+// t: the step within a staged scene (ignored for still segments).
+export function filmBase(segs, j, layout = SQUARE, t = 0) {
   const { w, h } = layout;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}">${defs}
-<g filter="url(#sepia)">${segs[j].body}</g></svg>`;
+<g filter="url(#sepia)">${segs[j].at ? segs[j].at(t) : segs[j].body}</g></svg>`;
 }
 export function filmOverlay(k, layout = SQUARE) {
   const { w, h } = layout;

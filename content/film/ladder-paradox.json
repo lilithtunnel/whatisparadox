@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A 50-foot ladder, a 45-foot garage. At three fifths light speed, moving things shrink.",
+      "Garage's view: the ladder shrinks to forty feet. It fits. Both doors can shut.",
+      "Ladder's view: the garage shrinks to thirty-six feet. The ladder does not fit.",
+      "One says it fits. The other says it cannot. Both are correct. Can both be right?",
+      "Fits means both ends inside at once. But what counts as once depends on the observer.",
+      "Garage view: both doors shut together. Ladder view: one shuts first. Same facts, different order.",
+      "Settled. Whether it fits depends on your frame. Neither observer is mistaken."
+    ],
+    "closing": "Which is harder to accept: the shrinking ladder, or observers disagreeing about fitting?"
+  },
+  "tr": {
+    "frames": [
+      "50 fitlik merdiven, 45 fitlik garaj. Merdiven ışık hızının beşte üçüyle geçerse, hareket yönünde kısalır.",
+      "Garajın bakışında merdiven kırk fite kısalıyor. Sığıyor. İki kapı da kapanabilir.",
+      "Merdivenin bakışında garaj otuz altı fite kısalıyor. Elli fitlik merdiven sığmıyor.",
+      "Biri sığdığını söylüyor, öbürü sığmadığını. İki hesap da doğru. İkisi de haklı olabilir mi?",
+      "Sığmak, iki ucun aynı anda içeride olması demek. Ama aynı an, kimin baktığına bağlı.",
+      "Garaja göre iki kapı birlikte kapanıyor. Merdivene göre biri önce kapanıyor. Aynı olgular, farklı sıra.",
+      "Bulmaca çözüldü. Sığıp sığmaması ölçtüğün çerçeveye bağlı. İki gözlemci de yanılmıyor."
+    ],
+    "closing": "Hangisini kabul etmek daha zordu: merdivenin kısalması mı, gözlemcilerin anlaşamaması mı?"
+  }
+}

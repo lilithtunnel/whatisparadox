@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A film made you cry. Its people never existed. Yet the tears were real.",
+      "First claim: we truly feel for made-up people. We fear and grieve for them.",
+      "Second claim: normally, we pity or fear because we believe someone really suffers.",
+      "Third claim: we know characters are invented. So we do not believe they are real.",
+      "Together, the three clash. Any two fit, but not all three. One must give way.",
+      "Some doubt the feelings are real. Some say imagining stirs real ones. Some say we half-believe.",
+      "Each answer has critics. Philosophers still disagree. No answer is agreed."
+    ],
+    "closing": "Which film or book scene moved you most, though you knew it was invented?"
+  },
+  "tr": {
+    "frames": [
+      "Bir film seni ağlattı. İçindeki insanlar hiç var olmadı, bunu biliyordun. Gözyaşların yine de gerçekti.",
+      "Birinci iddia: uydurma insanlar için gerçekten bir şeyler hissederiz. Korkarız, yas tutarız.",
+      "İkinci iddia: normalde acırız ya da korkarız, çünkü birinin gerçekten acı çektiğine inanırız.",
+      "Üçüncü iddia: karakterlerin uydurma olduğunu biliriz. Bu yüzden gerçek olduklarına inanmayız.",
+      "Üçü birlikte çatışıyor. Herhangi ikisi uyar, üçü birden doğru olamaz. Biri geri çekilmeli.",
+      "Kimi duygular tam gerçek değil der. Kimi hayalin gerçek duygu uyandırdığını der. Kimi yarı inandığımızı der.",
+      "Her cevabın eleştirmenleri var. Filozoflar hâlâ ayrışıyor. Bulmaca tartışmalı kalıyor."
+    ],
+    "closing": "Uydurma olduğunu bildiğin hâlde hangi film ya da kitap sahnesi seni en çok etkiledi?"
+  }
+}

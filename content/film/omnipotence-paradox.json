@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Imagine an all-powerful being. It sounds clear. Then a stone causes trouble.",
+      "Could it make a stone it cannot lift? Yes or no? Each answer seems costly.",
+      "Suppose yes. It makes the stone, then cannot lift it. So it is not all-powerful.",
+      "Suppose no. Then there is a stone it cannot make. Again, it is not all-powerful.",
+      "One reply: power means doing what is logically possible. Such a stone is a square circle.",
+      "Some say it could limit itself. Some say power outruns logic. Some redefine the word.",
+      "Each reply has a price. It narrows the idea, changes it, or bends logic. Still debated."
+    ],
+    "closing": "Which reply convinces you: muddled question, self-limiting being, or power beyond logic?"
+  },
+  "tr": {
+    "frames": [
+      "Her şeye gücü yeten bir varlık düşün. Açık görünüyor. Sonra bir taş işi bozuyor.",
+      "Kendisinin kaldıramayacağı bir taş yaratabilir mi? Evet ya da hayır. Her cevap bir şeyi eksiltiyor.",
+      "Evet olsun. Taşı yaratıyor ama kaldıramıyor, yani her şeye gücü yetmiyor.",
+      "Hayır olsun. O zaman yaratamayacağı bir taş var. Yine her şeye gücü yetmiyor.",
+      "Bir cevap: her şeye gücü yetmek, mantıken mümkün olanı yapabilmektir. Böyle bir taş kare daire gibi.",
+      "Kimi kendini sınırlayabilir der. Kimi gücün mantığı da aşar der. Kimi sözcüğü yeniden tanımlar.",
+      "Her cevabın bir bedeli var. Fikri daraltıyor, değiştiriyor ya da mantığı esnetiyor. Tartışma sürüyor."
+    ],
+    "closing": "Hangi cevap seni ikna ediyor: soru karışık, varlık kendini sınırlar, güç mantığı aşar?"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A wooden boy's nose grows exactly when he says something false. True words leave it alone.",
+      "Now Pinocchio says “My nose grows now”. Does it grow, or not?",
+      "If true, his nose grows. But it grows only for lies. So it is false.",
+      "If false, his nose stays. But false sentences make it grow. So it is true.",
+      "True leads to false. False leads to true. The loop has no exit.",
+      "It never says “true” or “false”. Some say that counts against fixes that ban those words.",
+      "Some say no paradox: a prediction is no lie. Others see a real problem."
+    ],
+    "closing": "If Pinocchio says “My nose grows now”, what happens to his nose?"
+  },
+  "tr": {
+    "frames": [
+      "Tahta çocuğun burnu, yalnızca yanlış bir şey söylediği anda uzuyor. Doğru söylerse aynı kalıyor.",
+      "Pinokyo diyor ki: “Burnum şimdi uzuyor”. Burnu şimdi uzuyor mu, uzamıyor mu?",
+      "Doğruysa burnu şimdi uzuyor. Ama burun yalnızca yanlış cümlede uzar. Yani yanlış.",
+      "Yanlışsa burnu şimdi uzamıyor. Ama yanlış cümle burnu uzatır. Yani doğru.",
+      "Doğru yanlışa çıkıyor. Yanlış doğruya çıkıyor. Döngünün çıkışı yok.",
+      "Cümlede “doğru” ya da “yanlış” yok. Bazılarına göre bu, o sözcükleri yasaklayan çözümlere karşı delil.",
+      "Kimi paradoks değil der, çünkü öngörü yalan değildir. Kimi gerçek sorun görür. Çözüm üzerinde anlaşılmadı."
+    ],
+    "closing": "Pinokyo “Burnum şimdi uzuyor” derse sence burnuna ne olur?"
+  }
+}

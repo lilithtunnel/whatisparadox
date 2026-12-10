@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Two people sit in separate rooms. Each can speak against the other, or stay silent.",
+      "Both stay silent: 1 year each. One speaks: free, other gets 5. Both speak: 3 each.",
+      "Whatever the other does, speaking leaves me better off. So speaking looks like the clear choice.",
+      "Both reason alike and get 3 years, not 1. Each choice makes sense. Together, both lose.",
+      "Repeat the game and cooperation can pay. A copycat strategy did well in tournaments.",
+      "Is speaking really rational? Some say yes. Others point to trust, promises or morality.",
+      "Nobody is tricked. What is best for each and for both can come apart. Still debated."
+    ],
+    "closing": "In the one-shot game, would you stay silent or speak? Why?"
+  },
+  "tr": {
+    "frames": [
+      "İki kişi ayrı odalarda sorguda. Her biri ya diğerinin aleyhine konuşur ya da susar.",
+      "İkisi susarsa herkese 1 yıl. Biri konuşursa o serbest, öteki 5 alır. İkisi konuşursa 3 yıl.",
+      "Öteki ne yaparsa yapsın, konuşmak benim için daha iyi. Konuşmak açık seçim gibi görünüyor.",
+      "İkisi aynı düşünüp 3 yıl alır. Susmak 1 olurdu. Tek tek mantıklı, birlikte ikisi de kaybeder.",
+      "Tekrar tekrar karşılaşırsanız işbirliği kazandırabilir. Taklitçi strateji turnuvalarda iyi çıktı.",
+      "Konuşmak gerçekten mantıklı mı? Kimi evet der. Kimi güveni, sözü ya da ahlakı gösterir.",
+      "Burada kimse kandırılmıyor. Tek tek en iyi olanla ikisi için en iyi olan ayrışabilir. Tartışma sürüyor."
+    ],
+    "closing": "Tek turluk oyunda susar mıydın, konuşur muydun? Neden?"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "You pick door 1. Host opens door 3: goat. Stay, or switch to door 2?",
+      "Two doors feels like 1/2 each. But how did the host pick door 3?",
+      "The host knows the car. He always opens a goat door you did not pick.",
+      "Your door had a 1/3 chance. The host always shows a goat, so it stays 1/3.",
+      "100 doors: you pick one, 1/100. The host opens 98 goats. The other door: 99/100. Switch?",
+      "Switching wins when your first pick was wrong: 2/3 of the time. Staying wins 1/3.",
+      "It depends on the host's knowledge. A random door showing a goat gives 1/2."
+    ],
+    "closing": "If the host picked randomly, would your answer change? Yes or no?"
+  },
+  "tr": {
+    "frames": [
+      "1 numaralı kapıyı seçtin. Sunucu 3 numarayı açıyor: keçi. Kalır mısın, 2'ye geçer misin?",
+      "İki kapı, bir araba: her biri 1/2 gibi. Ama sunucu 3 numarayı nasıl seçti?",
+      "Sunucu arabanın yerini biliyor. Senin seçmediğin bir keçi kapısını hep açıyor.",
+      "Kapının 1/3 şansı vardı. Sunucu hep keçi kapısı açabilir, yani seçimin 1/3 kalır.",
+      "100 kapı: birini seçiyorsun, 1/100. Sunucu 98 keçi kapısı açıyor. Öbür kapı 99/100. Geçer miydin?",
+      "Geçmek, ilk seçim yanlışsa kazandırır. Bu 2/3 ihtimal. Geçersen 2/3, kalırsan 1/3 kazanırsın.",
+      "Hepsi sunucuya bağlı. Rastgele açıp keçi çıksaydı cevap 1/2 olurdu. Anahtar onun bilgisi."
+    ],
+    "closing": "Sunucu kapıyı rastgele açsaydı cevabın değişir miydi? Evet mi hayır mı?"
+  }
+}

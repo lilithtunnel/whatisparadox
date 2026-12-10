@@ -13,7 +13,8 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { filmSvg, segments as filmSegments } from './motion.mjs';
+import { filmSvg, segments as filmSegments, filmText } from './motion.mjs';
+import { pathToFileURL } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PREVIEW = process.env.PREVIEW === '1' || process.argv.includes('--preview');
@@ -692,6 +693,15 @@ main:has(.igrow){max-width:1180px}
 @media (min-width:52rem){.cols{grid-template-columns:repeat(3,1fr)}main,.top,.foot{max-width:62rem}.frames,article,.hero{max-width:42rem}.grid{grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr))}}
 `;
 
+// Hand-staged scenes for the silent film: content/scenes/<slug>.mjs, default export (lang) => [scene per frame].
+const SCENES = {};
+const scenesDir = join(ROOT, 'content/scenes');
+if (existsSync(scenesDir)) {
+  for (const f of readdirSync(scenesDir).filter((f) => f.endsWith('.mjs'))) {
+    SCENES[f.slice(0, -4)] = (await import(pathToFileURL(join(scenesDir, f)).href)).default;
+  }
+}
+
 // ---------- write ----------
 rmSync(DIST, { recursive: true, force: true });
 const out = (rel, data) => {
@@ -715,7 +725,7 @@ function renderSite() {
   for (const c of visible) if (hasMotion(c)) emit(`p/${c.slug}/motion.svg`, filmSvg({
     title: c.title,
     label: ui.motionLabel.replace('{title}', c.title),
-    segs: filmSegments({ title: c.title, sub: ui.filmSub, frames: c.frames.map((f) => ({ svg: f.svg, text: f.text_ig })) })
+    segs: filmSegments({ title: c.title, sub: ui.filmSub, frames: c.frames.map((f, i) => ({ svg: f.svg, text: filmText(join(ROOT, 'content/film'), c.slug, LANG)?.frames?.[i] ?? f.text_ig })), staged: SCENES[c.slug]?.(LANG) ?? [] })
   }));
   for (const c of visible) searchIndex[LANG][c.slug] = [...c.frames.map((f) => f.text_site), c.badge_reason].filter(Boolean).join(' ').replace(/\s+/g, ' ').toLowerCase();
   if (pageVisible(site.meaning)) emit('meaning/index.html', textPage('meaning', '/meaning/'));

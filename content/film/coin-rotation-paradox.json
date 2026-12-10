@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Two identical coins. One rolls around the other, without slipping. How many times does it turn?",
+      "Most say once. The edge it rolls along equals its own edge.",
+      "Try an arrow. Halfway round, it points as it began. Back at the start, two turns.",
+      "Its centre travels a circle twice as wide. That path is twice its edge: two turns.",
+      "Roll along a straight line instead, and it turns once. The curve adds a turn.",
+      "Edges that fit around the other coin, plus one. Twice as wide: three turns.",
+      "Solved by geometry. Rolling around an equal coin gives two turns."
+    ],
+    "closing": "A coin rolls once around one three times as wide. How many turns?"
+  },
+  "tr": {
+    "frames": [
+      "İki özdeş madeni para. Biri ötekinin etrafında kaymadan yuvarlanıyor. Kaç kez dönüyor?",
+      "Çoğu kişi bir kez diyor. Yuvarlandığı kenar kendi kenarı kadar uzun.",
+      "Bir okla dene. Yarı yolda ok başladığı yöne bakıyor. Başa dönünce iki kez dönmüş.",
+      "Paranın ortası iki kat geniş bir daire çiziyor. Bu yol kenarının iki katı, yani iki dönüş.",
+      "Öteki kenarı çizgiye aç, para bir kez döner. Bir dönüşü ekleyen eğrilik.",
+      "Kenarının ötekine kaç kez sığdığını say, bir ekle. İki kat geniş paranın etrafında üç dönüş.",
+      "Çözülmüş: bu geometri. Eşit bir paranın etrafında bir tur, iki dönüş."
+    ],
+    "closing": "Bir para, kendinden üç kat geniş paranın etrafında dönüyor. Kaç kez döner?"
+  }
+}

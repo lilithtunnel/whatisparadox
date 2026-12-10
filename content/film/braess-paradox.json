@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "4000 drivers go Start to End. Will a new road speed trips? Not always.",
+      "Two routes, through A or B. Each has a traffic road and a 45-minute road.",
+      "Drivers split evenly: 2000 each. Each trip takes 20 plus 45, so 65 minutes.",
+      "A new zero-time road joins A and B. Drivers can skip both 45-minute roads.",
+      "All 4000 take the shortcut. Slow roads now take 40 minutes. Trips take 80, not 65.",
+      "Each driver chooses well, yet all are slower. Skipping the new road restores 65 minutes.",
+      "The mathematics is settled. New roads do not always hurt. Self-interested choices can cause this."
+    ],
+    "closing": "Would you take the shortcut, even if everyone else did too?"
+  },
+  "tr": {
+    "frames": [
+      "4000 sürücü Başlangıç'tan Varış'a gidiyor. Yeni yol yolculuğu hızlandırır mı? Her zaman değil.",
+      "İki rota: A ya da B. Her birinde trafikle yavaşlayan yol ve 45 dakikalık yol var.",
+      "Sürücüler eşit bölünüyor: her rotada 2000. Yolculuk 20 artı 45, yani 65 dakika.",
+      "A ile B'yi sıfır süreli yeni bir yol birleştiriyor. Sürücüler iki 45 dakikalık yolu da atlayabilir.",
+      "4000 sürücü de kestirmeyi alıyor. Yavaş yollar 40 dakika sürüyor. Yolculuk 65 değil 80 dakika.",
+      "Her sürücü en iyisini seçiyor, yine de hepsi yavaşlıyor. Hepsi yeni yolu atlasa yine 65 dakika.",
+      "Matematik kesin. Yeni yollar her zaman zarar vermez. Sürücüler kendi çıkarına seçince bu olabilir."
+    ],
+    "closing": "Herkes alsa bile kestirmeyi alır mıydın?"
+  }
+}

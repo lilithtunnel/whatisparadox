@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "One grain is no heap. A million is. Where does a pile become one?",
+      "Two grains are no heap. One grain is surely too small a difference.",
+      "Rule: no heap plus one grain is still no heap. It sounds fair.",
+      "One isn't a heap, so two aren't. Two aren't, so three aren't. The steps never stop.",
+      "Follow it to a million grains. The rule says no heap. That is plainly wrong.",
+      "Maybe one special grain changes everything. But which one? No single grain looks special.",
+      "Heap and bald have blurry edges. Some say a hidden line, some degrees. No agreement."
+    ],
+    "closing": "How many grains does it take to make a heap? Your number?"
+  },
+  "tr": {
+    "frames": [
+      "Bir buğday tanesi yığın değil. Bir milyon tane yığın. Küme nerede yığına dönüşüyor?",
+      "Bir tane eklemek, iki taneyi yığın yapmaz. Bu kadar küçük fark bir şeyi değiştirmez.",
+      "Kural: yığın olmayan kümeye bir tane eklemek onu yığın yapmaz. Adil görünüyor.",
+      "Kuralı tekrarla. Bir tane yığın değil, öyleyse iki de değil. İki değil, öyleyse üç de değil.",
+      "Bir milyon taneye kadar izle. Kural yine yığın değil diyor. Oysa bir milyon açıkça yığın.",
+      "Belki özel bir tane her şeyi değiştiriyor. Ama hangisi? Hiçbir tane özel görünmüyor.",
+      "Yığın ve kel sözcüklerinin kenarı bulanık. Kimi gizli bir çizgi, kimi derece diyor. Anlaşma yok."
+    ],
+    "closing": "Sence yığın olmak için kaç tane gerekir? Sayın kaç?"
+  }
+}

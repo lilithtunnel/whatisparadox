@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "“This sentence is false.” True or false? It looks harmless. It is not.",
+      "If true, then what it says holds. It says it is false. So true means false.",
+      "If false, it is true. False means true. A loop with no exit.",
+      "Maybe it is neither true nor false? A gap between them. The loop stalls.",
+      "“This sentence is not true.” In the gap, it is not true. So it is true.",
+      "Several fixes exist. Each has a cost. Each faces a stronger version. None convinces everyone.",
+      "Nobody is cheating. The loop comes from a sentence about its own truth. Still unsolved."
+    ],
+    "closing": "Is “This sentence is false” true, false, or neither? Why?"
+  },
+  "tr": {
+    "frames": [
+      "“Bu cümle yanlıştır.” Doğru mu, yanlış mı? Zararsız görünüyor. Değil.",
+      "Doğruysa söylediği geçerli, o da yanlış olduğunu söylüyor. Yani doğru demek yanlış demek.",
+      "Yanlışsa söylediği geçersiz, yani doğru. Yanlış demek doğru demek. Çıkışsız bir döngü.",
+      "Belki ne doğru ne yanlıştır? İkisinin arasında bir boşluk. Döngünün dönecek yeri kalmaz.",
+      "“Bu cümle doğru değildir.” Boşlukta doğru değil. Cümle de bunu söylüyor. Yani doğru.",
+      "Birkaç çözüm önerildi. Her birinin bedeli var. Hiçbiri herkesi ikna etmedi.",
+      "Kimse kimseyi kandırmıyor. Döngü, kendi doğruluğundan söz eden cümleden çıkıyor. Soru hâlâ açık."
+    ],
+    "closing": "“Bu cümle yanlıştır.” için ne dersin: doğru, yanlış, ya da hiçbiri? Neden?"
+  }
+}

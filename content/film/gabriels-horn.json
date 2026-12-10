@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Spin the curve one over x around the axis. The horn thins forever.",
+      "Its inside holds pi cubic units, about 3.14. Finite paint fills it.",
+      "Now the surface area, the skin to paint. It grows without bound. It is infinite.",
+      "Finite paint fills it. Yet no finite paint coats it. How can both be true?",
+      "Coating needs fixed thickness. Filling does not. Far along, the paint is thinner than a molecule.",
+      "Torricelli studied it in the 1640s. Some thinkers objected to infinity claims.",
+      "The maths is settled. Finite volume, infinite surface. The paradox comes from imagining real paint."
+    ],
+    "closing": "Describe this horn to a friend in one sentence. What would you say?"
+  },
+  "tr": {
+    "frames": [
+      "Bir bölü x eğrisini eksen etrafında döndür. Boru sonsuza dek incelir.",
+      "İçindeki yer pi birim küp, yaklaşık 3,14. Sonlu boya onu doldurur.",
+      "Şimdi yüzey alanı, boyanacak kabuk. Hesap sınırsız büyüyor. Sonsuz.",
+      "Sonlu boya doldurur, ama hiçbir sonlu boya kaplayamaz. İkisi birden nasıl doğru?",
+      "Kaplamak sabit kalınlık ister, doldurmak istemez. Uzakta boya katmanı bir molekülden ince olurdu.",
+      "Torricelli bunu 1640'larda inceledi. Bazı düşünürler sonsuzluk iddialarına itiraz etti.",
+      "Matematik kesin. Sonlu hacim, sonsuz yüzey alanı mümkün. Paradoks gerçek boyayı hayal etmekten geliyor."
+    ],
+    "closing": "Bu boruyu bir arkadaşına tek cümleyle anlatsan ne derdin?"
+  }
+}

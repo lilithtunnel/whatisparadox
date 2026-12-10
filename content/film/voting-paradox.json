@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Three friends rank three restaurants. Each ranking is sensible. Yet group majorities can go in circles.",
+      "Friend one: A, B, C. Friend two: C, A, B. Friend three: B, C, A.",
+      "A against B: friends one and two prefer A. A wins two to one.",
+      "B against C: friends one and three prefer B. B wins. Does A beat C?",
+      "Two and three prefer C over A. A beats B, B beats C, C beats A.",
+      "Condorcet studied these cycles in the 1700s. The loop is in the group, not any voter.",
+      "Majority rule can cycle. That maths is settled. How often it happens is disputed."
+    ],
+    "closing": "Every option loses to another. What rule would you use to pick one?"
+  },
+  "tr": {
+    "frames": [
+      "Üç arkadaş üç restoranı sıralıyor. Her sıralama makul. Ama çoğunluk seçimleri döngüye girebiliyor.",
+      "Birinci arkadaş: A, B, C. İkinci: C, A, B. Üçüncü: B, C, A.",
+      "A'ya karşı B: birinci ve ikinci A'yı seviyor. A ikiye bir kazanıyor.",
+      "B'ye karşı C: birinci ve üçüncü B'yi seviyor. B kazanıyor. Peki A, C'yi yener mi?",
+      "C'ye karşı A: ikinci ve üçüncü C'yi seviyor. A B'yi, B C'yi, C A'yı yeniyor.",
+      "Condorcet on sekizinci yüzyılda bu döngüleri inceledi. Döngü tek seçmende değil, grubun kendisinde.",
+      "Matematik belli: çoğunluk kuralı döngü yapabilir. Gerçek seçimlerde ne sıklıkla olduğu tartışmalı."
+    ],
+    "closing": "Her seçenek bir başkasına yeniliyor. Birini seçmek için hangi kuralı kullanırdın?"
+  }
+}

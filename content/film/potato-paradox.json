@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "100 kilograms of potatoes, 99 percent water. Only 1 kilogram is solid. Remember these numbers.",
+      "Let them dry. Some water escapes. Now they are 98 percent water, not 99.",
+      "Weight now? A quick guess says 98 or 99 kilograms. What is yours?",
+      "The answer is 50 kilograms. Half the weight is gone. Yet water changed one point.",
+      "Only water left the potatoes. The solid part stays at 1 kilogram.",
+      "The same 1 kilogram is now 2 percent. So the whole is 50 kilograms.",
+      "Just arithmetic. The solid share doubled from 1 to 2 percent, so the whole halved."
+    ],
+    "closing": "If 200 kilograms at 99 percent water dry to 98, what do they weigh?"
+  },
+  "tr": {
+    "frames": [
+      "100 kilogram patates, yüzde 99 su. Katı kısım yalnızca 1 kilogram. Bu sayıları aklında tut.",
+      "Kurumaya bırak. Biraz su uçuyor. Şimdi yüzde 99 değil, yüzde 98 su var.",
+      "Şimdi kaç kilogram? Hızlı tahmin 98 ya da 99 diyor. Senin tahminin ne?",
+      "Cevap 50 kilogram. Ağırlığın yarısı gitti. Oysa su payı yalnızca bir puan değişti.",
+      "Giden yalnızca su. Katı kısım, 1 kilogram, olduğu gibi duruyor.",
+      "Aynı 1 kilogram artık ağırlığın yüzde 2'si. 1 kilogram yüzde 2 ise bütün 50 kilogram.",
+      "Çözüm aritmetik. Katı payı yüzde 1'den yüzde 2'ye çıktı, bu yüzden bütün yarıya indi."
+    ],
+    "closing": "200 kilogram patates yüzde 99 sudan yüzde 98 suya kurursa kaç kilogram gelir?"
+  }
+}

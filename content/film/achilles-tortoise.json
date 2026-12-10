@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Achilles races a slow tortoise with a head start. Zeno says he never wins.",
+      "The tortoise starts 100 metres ahead. Achilles runs 10 metres a second. The tortoise crawls 1.",
+      "Achilles runs 100 metres in 10 seconds. The tortoise is now 10 metres ahead.",
+      "Step two: 10 metres, 1 second. Tortoise 1 metre ahead. Step three: 1 metre, 0.1 seconds.",
+      "The steps never end. Zeno said no one finishes infinite steps. So Achilles never catches up.",
+      "Times shrink: 10, 1, 0.1, 0.01. They sum to about 11.1 seconds. Infinite steps, finite time.",
+      "The maths answers the race. Philosophers still ask what motion and time really are."
+    ],
+    "closing": "After how many seconds does Achilles catch the tortoise? Take a guess."
+  },
+  "tr": {
+    "frames": [
+      "Hızlı Akhilleus yavaş kaplumbağayla yarışıyor. Zenon, asla yetişemeyeceğini savundu.",
+      "Kaplumbağa 100 metre önde başlıyor. Akhilleus saniyede 10 metre koşuyor. Kaplumbağa saniyede 1 metre sürünüyor.",
+      "Akhilleus 100 metreyi 10 saniyede koşuyor. Kaplumbağa artık 10 metre önde.",
+      "İkinci adım: 10 metre, 1 saniye. Kaplumbağa 1 metre önde. Üçüncü adım: 1 metre, 0,1 saniye.",
+      "Adımlar hiç bitmiyor. Zenon, sonsuz adımı kimse bitiremez dedi. Akhilleus asla yetişemez.",
+      "Süreler küçülüyor: 10 saniye, 1, 0,1, 0,01. Toplamı yaklaşık 11,1 saniye. Sonsuz adım, sonlu süre.",
+      "Standart matematik yarışı yanıtlıyor. Filozoflar hareketin ve zamanın ne olduğunu hâlâ soruyor."
+    ],
+    "closing": "Akhilleus kaplumbağayı kaç saniyede yakalar? Tahmin et."
+  }
+}

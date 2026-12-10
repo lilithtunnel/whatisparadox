@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A predictor is almost always right about people. Tonight it guessed about you.",
+      "Box A: a thousand dollars. Box B: a million, or nothing. B alone, or both?",
+      "It guessed first. If it guessed B alone, B holds a million. Otherwise, B is empty.",
+      "Take only B. The predictor is almost always right. So B-takers find a million.",
+      "Take both! The boxes are already filled. Either way, both gives you a thousand dollars more.",
+      "Both sound sensible, yet disagree. One weighs usual outcomes. One weighs what you can change.",
+      "Philosophers still disagree. In a 2020 survey, about 39% chose both boxes, 31% one box."
+    ],
+    "closing": "Would you take Box B alone, or both boxes?"
+  },
+  "tr": {
+    "frames": [
+      "Bir tahminci insanların seçimini neredeyse hep bilir. Bu gece seni de tahmin etti.",
+      "A kutusunda bin dolar. B'de milyon dolar ya da hiçbir şey. Yalnız B mi, ikisi mi?",
+      "Tahminci sen gelmeden tahmin etti. Yalnız B'yi alacağını sandıysa B'de milyon var. Yoksa B boş.",
+      "Yalnız B'yi al. Tahminci neredeyse hep haklı. Yani yalnız B alanlar neredeyse hep milyon buluyor.",
+      "İkisini de al! Kutular çoktan dolu. B'de ne varsa, ikisi sana bin dolar fazla verir.",
+      "İkisi de mantıklı, ama cevapları zıt. Biri olağan sonuca bakar. Öbürü değiştirebileceğine bakar.",
+      "Filozoflar hâlâ ayrışıyor. 2020 anketinde yüzde 39 iki kutuyu, yüzde 31 tek kutuyu seçti."
+    ],
+    "closing": "Yalnız B'yi mi alırdın, ikisini birden mi?"
+  }
+}

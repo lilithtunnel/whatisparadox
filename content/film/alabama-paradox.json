@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Seats are divided by population. Numbers rarely divide evenly, so rounding rules matter.",
+      "Hamilton's rule: give each state its whole share. Leftover seats go to the largest fractions.",
+      "In 1880, 299 seats gave Alabama eight. 300 gave seven. Add a seat, lose one.",
+      "Four seats: shares 2.22, 1.33, 0.44. Wholes give 2, 1, 0. C wins the spare seat.",
+      "Five seats: shares 2.78, 1.67, 0.56. A and B win the spares. C loses its seat.",
+      "The Alabama paradox got Hamilton's method dropped. More seats should never cost a state one.",
+      "Hamilton's method can do this. Other methods avoid it. Fair-looking rules can hide odd behaviour."
+    ],
+    "closing": "Can you think of another fair-looking rounding rule that behaves strangely?"
+  },
+  "tr": {
+    "frames": [
+      "Koltuklar nüfusa göre paylaştırılıyor. Sayılar nadiren tam bölünür, bu yüzden yuvarlama kuralları önemli.",
+      "Hamilton kuralı: her eyalete payının tam kısmını ver. Artan koltuklar en büyük kesirlere gider.",
+      "1880'de 299 koltuk Alabama'ya sekiz verdi. 300 koltuk yedi verdi. Koltuk ekle, koltuk kaybet.",
+      "Dört koltuk: paylar 2,22, 1,33, 0,44. Tam kısımlar 2, 1, 0. Artan koltuğu C alıyor.",
+      "Beş koltuk: paylar 2,78, 1,67, 0,56. Artanları A ve B alıyor. C koltuğunu kaybediyor.",
+      "Alabama paradoksu Hamilton yönteminin bırakılmasına yol açtı. Daha çok koltuk, eyalete koltuk kaybettirmemeli.",
+      "Matematik kesin. Hamilton yöntemi bunu yapabiliyor, başkaları önlüyor. Adil görünen kural tuhaflık gizleyebilir."
+    ],
+    "closing": "Adil hissettiren ama tuhaf davranan başka bir yuvarlama kuralı bulabilir misin?"
+  }
+}

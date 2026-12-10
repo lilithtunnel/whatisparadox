@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Two kidney stone treatments, A and B, were compared. Which works better? The numbers will disagree.",
+      "Small stones: A helped 93 percent, B 87 percent. A leads.",
+      "Large stones: A helped 73 percent, B 69 percent. A wins again. Surely A wins overall.",
+      "Together: A 78 percent, B about 83 percent. A won every group, yet B wins overall.",
+      "A mostly treated large stones, B small ones. Large stones succeed less. A's total drops.",
+      "A: 273 of 350, 78 percent. B: 289 of 350, 83 percent.",
+      "Solved: the arithmetic is understood. Stone size affected both treatment and result. Compare within each size."
+    ],
+    "closing": "In the study, which treatment looks better for large stones, A or B?"
+  },
+  "tr": {
+    "frames": [
+      "Böbrek taşı için iki tedavi, A ve B, karşılaştırıldı. Hangisi daha iyi? Sayılar çelişecek.",
+      "Küçük taşlar: A'nın başarısı yüzde 93, B'nin yüzde 87. A önde.",
+      "Büyük taşlar: A'nın başarısı yüzde 73, B'nin yüzde 69. A yine önde. Genelde de kazanmalı.",
+      "Hepsini topla: A yüzde 78, B yaklaşık yüzde 83. A her grubu aldı, toplamda B önde.",
+      "A çoğunlukla büyük taşları, B küçükleri tedavi etti. Büyük taşlarda başarı düşük. A'nın toplamı düşüyor.",
+      "A: 350 içinden 273, yüzde 78. B: 350 içinden 289, yüzde 83.",
+      "Çözülmüş: aritmetik anlaşılmış. Taş büyüklüğü hem tedaviyi hem sonucu etkiledi. Her boyutu kendi içinde karşılaştır."
+    ],
+    "closing": "Çalışmaya göre büyük taşlarda hangi tedavi daha iyi görünüyor, A mı B mi?"
+  }
+}

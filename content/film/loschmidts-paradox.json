@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A cup shatters but never reassembles. The laws of motion work backwards too. Why one way?",
+      "In the 1870s Boltzmann explained why gas spreads. Bumping molecules fill the box evenly.",
+      "Loschmidt objected in 1876: reverse every velocity and the gas retraces. Why never seen?",
+      "Boltzmann replied in 1877: it is about odds. Spread-out states vastly outnumber squeezed ones.",
+      "But odds alone say the past was messy too. The universe must have started very tidy.",
+      "Why so tidy? Ideas exist, none settled. Inflation may explain part.",
+      "Laws plus odds explain growing mess, if the start was tidy. Why was it?"
+    ],
+    "closing": "Which process would you film and play backwards to show the arrow of time?"
+  },
+  "tr": {
+    "frames": [
+      "Fincan kırılıyor, parçalar kendiliğinden birleşmiyor. Oysa hareket yasaları geriye de işliyor. Neden tek yön?",
+      "1870'lerde Boltzmann gazın neden yayıldığını açıkladı. Çarpışan moleküller kutuyu eşit doldurur.",
+      "1876'da Loschmidt itiraz etti: her hızı ters çevir, gaz izini geri sürer. Neden hiç görülmüyor?",
+      "Boltzmann 1877'de yanıtladı: mesele olasılık. Yayılmış düzenler sıkışmışlardan çok daha fazla.",
+      "Ama yalnızca olasılık geçmişin de dağınık olduğunu söyler. Evren çok düzenli başlamış olmalı.",
+      "Başlangıç neden bu kadar düzenliydi? Fikirler var, hiçbiri kesin değil. Şişme bir kısmını açıklayabilir.",
+      "Tersine çevrilebilir yasalar ve olasılık, başlangıç düzenliyse karmaşanın büyümesini açıklar. Evren neden öyle başladı?"
+    ],
+    "closing": "Zamanın okunu göstermek için hangi süreci filme alıp geriye oynatırdın?"
+  }
+}

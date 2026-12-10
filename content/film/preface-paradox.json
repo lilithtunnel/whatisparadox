@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "An author finishes a book of hundreds of researched claims. She believes each one.",
+      "In the preface she writes: errors are mine. She believes at least one slipped in.",
+      "She believes each claim is true. She believes at least one is false. Both cannot hold.",
+      "David Makinson described it in 1965. She seems rational, yet her beliefs together are inconsistent.",
+      "At 99% sure per claim, enough claims make an error very likely. Each belief is reasonable.",
+      "Replies differ: reject joining beliefs, weaken her belief, or rethink what belief is.",
+      "A cousin of the lottery paradox. No answer is agreed. How should fallible people believe?"
+    ],
+    "closing": "Would you believe each claim in your book, yet that it holds a mistake?"
+  },
+  "tr": {
+    "frames": [
+      "Bir yazar yüzlerce iddialı bir tarih kitabını bitiriyor. Hepsini dikkatle araştırdı. Her birine inanıyor.",
+      "Önsözde yazıyor: kalan hatalar benimdir. Daha önce düzeltildi, bu yüzden en az bir hatanın kaçtığına inanıyor.",
+      "Her iddianın doğru olduğuna inanıyor. En az birinin yanlış olduğuna da inanıyor. İkisi birden olmaz.",
+      "David Makinson bunu 1965'te tarif etti. Yazar rasyonel görünüyor, ama inançları bir arada tutarsız.",
+      "Her iddiadan yüzde 99 emin olsa da, yeterince iddiayla hata çok olası. Her inanç makul.",
+      "Yanıtlar farklı: inançları birleştirmeyi reddetmek, yazarın inancını zayıflatmak ya da inancı yeniden düşünmek.",
+      "Piyango paradoksunun akrabası. Uzlaşılmış çözüm yok. Hata yapabilen biri nasıl rasyonel biçimde inanmalı?"
+    ],
+    "closing": "Bir kitap yazsan, her iddiasına inanır ama içinde hata olduğuna da inanır mıydın?"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Plato's Meno asks: how can you search for what you do not know at all?",
+      "Socrates restates it: you cannot search for what you know. Nor for what you do not.",
+      "Worse: if you stumbled on the answer, how would you know it was the one?",
+      "So inquiry is unnecessary or impossible. Yet people plainly learn and discover every day.",
+      "Plato's reply is recollection. The soul knew things before birth, and learning is recalling.",
+      "Knowing what you seek can mean knowing the question, not the answer. The dilemma may fail.",
+      "Does that settle it? Scholars still debate what Plato meant, and whether recollection answers it."
+    ],
+    "closing": "How do you start learning something you know nothing about?"
+  },
+  "tr": {
+    "frames": [
+      "Platon'un Menon'u soruyor: hiç bilmediğin bir şeyi nasıl arayacaksın?",
+      "Sokrates yeniden kuruyor: bildiğini arayamazsın, bilmediğini de arayamazsın.",
+      "Yanıta rastlasan bile, aradığın şey bu mu, nasıl bilirsin?",
+      "Yani soruşturma ya gereksiz ya imkânsız. Yine de insanlar her gün öğreniyor ve keşfediyor.",
+      "Platon'un yanıtı anımsama: ruh doğumdan önce biliyordu, öğrenmek hatırlamaktır.",
+      "Aradığını bilmek, soruyu bilmek olabilir, yanıtı değil. İkilem çökebilir.",
+      "Bu işi bitiriyor mu? Bilginler Platon'un ne demek istediğini hâlâ tartışıyor."
+    ],
+    "closing": "Hakkında hiçbir şey bilmediğin bir şeyi öğrenmeye nasıl başlıyorsun?"
+  }
+}

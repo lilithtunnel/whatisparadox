@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Plank by plank, a ship's rotten wood is replaced. Is it still the same ship?",
+      "Old wood out, new wood in. No single day shows a change. The ship still sails.",
+      "One day, no original plank remains. Every piece is new. Same harbour, shape and name.",
+      "The same ship? Yes, it was only repaired. No, nothing original remains.",
+      "Old planks were kept and rebuilt into a ship. Now two exist: repaired and rebuilt.",
+      "By journey and shape, the repaired ship. By parts, the rebuilt one. They disagree.",
+      "Philosophers disagree about what keeps a thing the same over time. Each theory has a price."
+    ],
+    "closing": "Which ship is Theseus's: the repaired, the rebuilt, both, or neither?"
+  },
+  "tr": {
+    "frames": [
+      "Gemide tahtalar çürüyor, tek tek yenileniyor. Hâlâ aynı gemi mi?",
+      "Eski odun çıkıyor, yenisi giriyor. Hiçbir günde fark yok. Gemi hâlâ yelken açıyor.",
+      "Bir gün özgün tahtalardan hiçbiri kalmıyor. Her parça yeni. Aynı liman, aynı biçim, aynı ad.",
+      "Aynı gemi mi? Evet, yalnızca onarıldı. Hayır, özgün hiçbir şey kalmadı.",
+      "Eski tahtalar saklandı, biri onlardan gemi kuruyor. Şimdi iki gemi var: onarılan ve yeniden kurulan.",
+      "Yolculuk ve biçime bakarsan onarılan gemi. Parçalara bakarsan yeniden kurulan. İkisi uyuşmuyor.",
+      "Bir şeyi zaman içinde aynı kılan nedir? Filozoflar hâlâ ayrışıyor. Her kuramın bedeli var."
+    ],
+    "closing": "Theseus'un gemisi hangisi: onarılan, yeniden kurulan, ikisi ya da hiçbiri?"
+  }
+}

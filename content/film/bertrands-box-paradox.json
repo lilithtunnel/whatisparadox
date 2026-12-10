@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Three boxes: two gold, two silver, or one of each. You draw gold.",
+      "Is the other coin gold? The tempting answer is one in two.",
+      "Count coins, not boxes. Six coins, three gold. Yours is one of three.",
+      "Two of those gold coins sit in the gold-gold box. So drawing gold favours that box.",
+      "In two of three cases, the other coin is gold. The answer is two in three.",
+      "Bertrand posed this in 1889. Counting possibilities is not enough. Weigh how likely each is.",
+      "Two in three, not one in two. Like Monty Hall, new information shifts the odds."
+    ],
+    "closing": "Did you guess one in two at first? Why did it feel right?"
+  },
+  "tr": {
+    "frames": [
+      "Üç kutu: iki altın, iki gümüş ya da birer tane. Rastgele birinden altın para çektin.",
+      "Diğer para altın mı? Akla gelen cevap ikide bir. İki kutu kaldı.",
+      "Kutuları değil paraları say. Altı para, üç altın. Çektiğin para bu üçünden biri.",
+      "Üç altından ikisi iki altınlı kutuda. Altın çekmek o kutuyu daha olası kılıyor.",
+      "Eşit olasılıklı üç durumun ikisinde diğer para altın. Cevap üçte iki, ikide bir değil.",
+      "Joseph Bertrand bunu 1889'da sordu. Olasılıkları saymak yetmez. Her birinin ne kadar olası olduğunu tart.",
+      "Cevap üçte iki. Monty Hall'ın akrabası: yeni bilgi olasılıkları sessizce kaydırıyor."
+    ],
+    "closing": "Önce ikide bir mi tahmin ettin? Sana doğru gelen neydi?"
+  }
+}

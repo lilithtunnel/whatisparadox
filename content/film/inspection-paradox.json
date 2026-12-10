@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Buses come every ten minutes on average. Surely you wait five? It often feels longer.",
+      "Perfectly regular buses, ten minutes apart: five minutes is right.",
+      "Gaps alternate four and twelve minutes. Average gap: eight. Naive guess: wait four.",
+      "Long gaps take more clock time. A random arrival lands in one three times in four.",
+      "Three in four wait six minutes. The rest wait two. Average wait: five.",
+      "Ask students their class size: the average beats the school's. Big classes hold more students.",
+      "The bus company is fine. Unless buses are regular, you wait longer than half the gap."
+    ],
+    "closing": "Where else do you notice this: crowded trains, long queues, busy restaurants?"
+  },
+  "tr": {
+    "frames": [
+      "Otobüsler ortalama on dakikada bir geliyor. Elbette beş dakika beklersin? Çoğu zaman daha uzun.",
+      "Tam on dakika arayla gelselerdi beş dakika doğru olurdu.",
+      "Aralıklar dört ile on iki dakika arasında dönüşüyor. Ortalama sekiz. Safça tahmin: dört.",
+      "Uzun aralık saatin daha çoğunu kaplar. Rastgele varış ona düşer, dörtte üç.",
+      "Dört kişiden üçü altı dakika bekler. Biri iki. Ortalama bekleme beş.",
+      "Öğrencilere sınıf büyüklüğünü sor: ortalama okulunkini aşar. Büyük sınıflarda daha çok öğrenci var.",
+      "Şirkette sorun yok. Otobüsler kusursuz düzenli değilse aralığın yarısından uzun beklersin."
+    ],
+    "closing": "Denetim paradoksunu başka nerede görüyorsun: kalabalık trenler, kuyruklar, dolu restoranlar?"
+  }
+}

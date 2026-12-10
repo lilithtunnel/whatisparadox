@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "Hot and cold water go in a freezer. Cold should freeze first. Can hot win?",
+      "In the 1960s Tanzanian schoolboy Erasto Mpemba saw hot ice cream mix freeze first.",
+      "Hot water first cools to the cold water's start. To win, it needs a speed-up.",
+      "Explanations abound: evaporation, dissolved gas, frost, bonds. Each assumes the effect is real.",
+      "In 2016 Burridge and Linden found details matter. A thermometer a centimetre off can fake it.",
+      "In 2020 a glass bead in a laser valley settled faster when hotter. Not water, though.",
+      "Whether hot water freezes faster is still debated. Clearest evidence comes from other systems."
+    ],
+    "closing": "Running the freezer test at home, what would you keep identical to be fair?"
+  },
+  "tr": {
+    "frames": [
+      "Sıcak ve soğuk su dondurucuda. Sağduyu soğuğun önce donacağını söyler. Sıcak kazanabilir mi?",
+      "1960'larda Tanzanyalı öğrenci Erasto Mpemba, sıcak dondurma karışımının önce donduğunu fark etti.",
+      "Sıcak su önce soğuk suyun başladığı sıcaklığa inmeli. Kazanmak için soğuması hızlanmalı.",
+      "Açıklamalar çok: buharlaşma, çözünmüş gaz, kırağı, moleküler bağlar. Hepsi etkinin gerçek olduğunu varsayıyor.",
+      "2016'da Burridge ve Linden ayrıntıların önemli olduğunu buldu. Bir santim kayan termometre sahte etki yaratabilir.",
+      "2020'de lazerle yapılmış vadide cam boncuk, sıcak başlayınca daha hızlı yerleşti. Ama bu su değil.",
+      "Sıcak suyun daha hızlı donup donmadığı hâlâ tartışılıyor. En net kanıt başka sistemlerden geliyor."
+    ],
+    "closing": "Dondurucu testini evde yapsan adil olması için neyi aynı tutardın?"
+  }
+}

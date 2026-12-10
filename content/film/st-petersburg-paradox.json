@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A casino flips a fair coin until heads, then pays. What is a fair price?",
+      "Heads first pays $2, one tails $4, two tails $8. Each tails doubles the prize.",
+      "Each ending: half as likely, twice the prize. Each adds $1. The average is infinite.",
+      "An infinite average suggests an infinite price. Yet most would pay little. Sums and gut disagree.",
+      "Daniel Bernoulli, in 1738, said an extra dollar matters less the richer you are.",
+      "A casino with a million dollars gives an average near $20. Others cite risk aversion.",
+      "The sums are settled. Their meaning is not. Every answer has critics."
+    ],
+    "closing": "How much would you pay to play once, and why?"
+  },
+  "tr": {
+    "frames": [
+      "Bir kumarhane tura gelene kadar para atıyor, sonra ödeme yapıyor. Oynamanın adil fiyatı ne?",
+      "Önce tura 2 dolar, bir yazı 4, iki yazı 8 öder. Her yazı ödülü ikiye katlıyor.",
+      "Her sonuç yarı kadar olası, iki kat ödüyor. Her biri ortalamaya 1 dolar ekliyor. Ortalama sonsuz.",
+      "Sonsuz ortalama sonsuz fiyat demek gibi. Oysa çoğu kişi az öderdi. Hesap ve sezgi uyuşmuyor.",
+      "Daniel Bernoulli 1738'de şöyle dedi: ne kadar zenginsen fazladan bir dolar o kadar az önemli.",
+      "Bir milyon doları olan kumarhanede ortalama ödül yaklaşık 20 dolar. Diğerleri riskten kaçınmayı gösteriyor.",
+      "Hesaplar belli. Anlamı değil. Her cevabın eleştirmeni var."
+    ],
+    "closing": "Bu oyunu bir kez oynamak için ne kadar öderdin ve neden?"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "en": {
+    "frames": [
+      "A new engine burns less coal per job. Surely less coal overall? It seems obvious.",
+      "Jevons wrote The Coal Question in 1865. He argued efficiency does not cut consumption.",
+      "A cheaper engine attracts more users. Coal per job falls, but jobs can rise more.",
+      "Rebound under 100 percent keeps some savings. Over 100 percent is backfire: the Jevons paradox.",
+      "An efficient car costs less per mile. So owners may drive more, and savings shrink.",
+      "Economists agree some rebound exists. Whether it becomes backfire, and how often, is disputed.",
+      "Efficiency still helps when demand grows slower than savings. The question is how large."
+    ],
+    "closing": "Has something got cheaper or more efficient, and you used more of it?"
+  },
+  "tr": {
+    "frames": [
+      "Fabrika iş başına daha az kömür yakan makine takıyor. Toplamda da az yakar, değil mi?",
+      "1865'te Jevons Kömür Sorunu'nu yazdı. Verimli kullanım tüketimi azaltmaz, dedi.",
+      "Ucuz makineyi daha çok kişi kullanır. İş başına kömür düşer, ama iş sayısı daha çok artabilir.",
+      "Yüzde yüzün altındaki geri tepme tasarrufu kısmen korur. Yüzde yüzün üstü backfire, yani Jevons paradoksu.",
+      "Verimli araba mil başına daha ucuz. Sahibi daha çok sürebilir, tasarruf küçülür.",
+      "İktisatçılar bir miktar geri tepmede hemfikir. Backfire olup olmadığı ve ne sıklıkla olduğu tartışmalı.",
+      "Talep tasarruftan yavaş artarsa verimlilik yine yardımcı olur. Asıl soru etkinin büyüklüğü."
+    ],
+    "closing": "Bir şey verimli ya da ucuz olunca onu daha çok kullandığın oldu mu?"
+  }
+}
